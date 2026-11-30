@@ -1,5 +1,33 @@
 [
   {
+    "id": "7cb2a5db-ab1f-48f8-b57f-af9611fbbded",
+    "slug": "net-11-runtime-async",
+    "title": ".NET 11 runtime async",
+    "tldr": "the runtime takes over await from the compiler",
+    "bodyHtml": "<p><strong>C# Digest:</strong> the runtime takes over await from the compiler</p>",
+    "tags": [
+      "csharp",
+      "newsletter"
+    ],
+    "sources": [
+      {
+        "sourceId": "612edc942ee0",
+        "siteName": "C# Digest",
+        "url": "https://csharpdigest.net/newsletters/2418-net-11-runtime-async",
+        "title": ".NET 11 runtime async",
+        "publishedAt": "2026-11-29T19:35:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-11-30T13:17:22.419Z",
+    "updatedAt": "2026-11-30T13:17:22.419Z",
+    "publishedAt": "2026-11-29T19:35:00.000Z",
+    "runId": "24a55ee8-2022-4040-af24-15f1b0273999"
+  },
+  {
     "id": "d518b578-e0e6-4a1c-a309-4062d84f5046",
     "slug": "i-gave-claude-code-its-own-vps-and-locked-it-in-a-sandbox",
     "title": "I Gave Claude Code Its Own VPS and Locked It in a Sandbox",
@@ -12344,36 +12372,5 @@
     "updatedAt": "2026-11-28T11:33:30.202Z",
     "publishedAt": "2026-08-03T00:00:00.000Z",
     "runId": "24ca6e95-0b9c-4096-bccc-665547d0b04c"
-  },
-  {
-    "id": "5ae3d746-f7c9-48e0-bb1e-41c740154c9b",
-    "slug": "give-your-angular-modal-a-url-three-router-based-approaches",
-    "title": "Give Your Angular Modal a URL: Three Router-Based Approaches",
-    "tldr": "Synchronizing modals with the Angular Router ensures dialog state survives refreshes, back/forward navigation, and deep linking. Developers can manage modal state either through query parameters or nested child routes.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Treating the URL as the single source of truth ensures modal open and close actions are driven exclusively by navigation events.</li><li>Using query parameters suits optional UI states over existing views and preserves standard browser history behavior.</li><li>Employing replaceUrl when closing a modal prevents cluttering the browser history with redundant close steps.</li><li>Child routes provide explicit URLs and isolated component lifecycles for complex modal interactions like editing entities.</li></ul><h3>Why it matters</h3><p>Routing modals makes complex dialog flows bookmarkable, compatible with standard browser navigation, and easier to track in analytics.</p>",
-    "tags": [
-      "angular",
-      "community",
-      "routing",
-      "ui components",
-      "architecture"
-    ],
-    "sources": [
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/give-your-angular-modal-a-url-three-router-based-approaches/",
-        "title": "Give Your Angular Modal a URL: Three Router-Based Approaches",
-        "publishedAt": "2026-08-02T00:00:00.000Z"
-      }
-    ],
-    "relevance": 5,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-26T08:44:24.936Z",
-    "updatedAt": "2026-10-26T08:44:24.936Z",
-    "publishedAt": "2026-08-02T00:00:00.000Z",
-    "runId": "70dc8a98-8b0e-4a27-9dda-5a0b2560802b"
   }
 ]
