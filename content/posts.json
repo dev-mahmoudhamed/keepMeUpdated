@@ -1,13 +1,177 @@
 [
   {
+    "id": "5330e299-d8df-4297-975c-cbda8327895a",
+    "slug": "build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry",
+    "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
+    "tldr": "Microsoft-Decision-1.1 enables developers to build .NET agents for discrete decision tasks without requiring a conversational chat model. Hosted via Microsoft Foundry, the agent outputs structured C# results while keeping rationales deterministic.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Microsoft-Decision-1.1 introduces multimodal support (images and text) and targets bounded decision tasks instead of free-form conversation.</li><li>The model evaluates states against defined questions, returning choice selections and probability distributions rather than generated prose.</li><li>Implementation leverages Microsoft Agent Framework's AIAgent to interface directly with IDecisionClient instead of IChatClient.</li><li>Deterministic templates are used for text answers, eliminating extra inference calls and avoiding ungrounded rationales.</li></ul><h3>Why it matters</h3><p>It allows developers to implement classification and routing logic with predictable schemas and minimal overhead, bypassing the token costs and latency of generative conversational LLMs.</p>",
+    "tags": [
+      ".net",
+      "ai",
+      "foundry",
+      "agents",
+      "microsoft foundry",
+      "c#"
+    ],
+    "sources": [
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/",
+        "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
+        "publishedAt": "2026-12-01T18:00:00.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-01T20:45:45.768Z",
+    "updatedAt": "2026-12-01T20:45:45.768Z",
+    "publishedAt": "2026-12-01T18:00:00.000Z",
+    "runId": "56cb888e-6862-497b-a442-d981006068b2"
+  },
+  {
+    "id": "2616b041-dc24-4c5f-a442-141789169693",
+    "slug": "dotinsights-december-2026",
+    "title": "dotInsights | December 2026",
+    "tldr": "The December 2026 dotInsights edition highlights key developer updates including .NET 11, C# 15 features, and JetBrains IDE releases. It also addresses asynchronous operations and modern tooling workflows across the ecosystem.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>JetBrains tools such as Rider 2026.3 and ReSharper 2026.3 launch support for .NET 11 and C# 15 alongside integrated AI agents like Claude Agent and Codex.</li><li>Community highlights focus on C# 15 union types, closed hierarchies, and modern .NET MAUI 11 architecture patterns.</li><li>A Java4Shell security alert urges users to patch JetBrains IDEs, ReSharper, and related .NET tools.</li></ul><h3>Why it matters</h3><p>It aggregates significant ecosystem movements across language updates, frameworks, and developer environments to keep .NET developers aligned with best practices and tooling upgrades.</p>",
+    "tags": [
+      ".net",
+      "csharp",
+      "community",
+      "c#",
+      "jetbrains",
+      "rider",
+      "resharper"
+    ],
+    "sources": [
+      {
+        "sourceId": "b2ecdce82e12",
+        "siteName": "JetBrains .NET Blog",
+        "url": "https://blog.jetbrains.com/dotnet/2026/12/01/dotinsights-december-2026/",
+        "title": "dotInsights | December 2026",
+        "publishedAt": "2026-12-01T15:39:01.000Z"
+      }
+    ],
+    "relevance": 4,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-01T20:45:45.768Z",
+    "updatedAt": "2026-12-01T20:45:45.768Z",
+    "publishedAt": "2026-12-01T15:39:01.000Z",
+    "runId": "56cb888e-6862-497b-a442-d981006068b2"
+  },
+  {
+    "id": "7eee6b1a-2598-4236-bbe6-e85925067561",
+    "slug": "onboarding-a-new-github-enterprise-ghe-team-organisation-using-entra-id-groups",
+    "title": "Onboarding a new GitHub enterprise (GHE) team organisation using Entra ID groups",
+    "tldr": "This guide outlines the process of onboarding GitHub Enterprise organizations using Microsoft Entra ID groups and SCIM. Centralizing access synchronization streamlines permissions management and prepares environments for Azure DevOps integration.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Entra ID security groups are added to the GitHub Enterprise application to enable automatic SCIM-based provisioning.</li><li>SCIM synchronization status must be verified under the enterprise External Groups interface before linking teams.</li><li>New GitHub Enterprise organizations link teams directly to synchronized IdP groups to automate membership addition and removal.</li><li>Permissions and team roles are assigned at the group level to avoid manual account and access maintenance.</li></ul><h3>Why it matters</h3><p>Automating organization access through IdP synchronization simplifies administrative overhead and ensures security policies remain uniform across enterprise development repositories.</p>",
+    "tags": [
+      "github",
+      "entra id",
+      "devops",
+      "security",
+      "identity"
+    ],
+    "sources": [
+      {
+        "sourceId": "6752279e1d66",
+        "siteName": "Damien Bowden",
+        "url": "https://damienbod.com/2026/12/01/onboarding-a-new-ghe-team-organisation-using-entra-id-groups/",
+        "title": "Onboarding a new GitHub enterprise (GHE) team organisation using Entra ID groups",
+        "publishedAt": "2026-12-01T13:55:41.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-01T20:45:45.768Z",
+    "updatedAt": "2026-12-01T20:45:45.768Z",
+    "publishedAt": "2026-12-01T13:55:41.000Z",
+    "runId": "56cb888e-6862-497b-a442-d981006068b2"
+  },
+  {
+    "id": "4cd1ad8a-e6de-4e45-888f-187fa8ec45d7",
+    "slug": "mcp-vs-function-calling-what-s-the-difference",
+    "title": "MCP vs Function calling: What's the difference?",
+    "tldr": "Function calling and the Model Context Protocol (MCP) offer distinct architectures for enabling LLMs to execute external tools. Function calling executes tools internally within an application, while MCP offloads tools to standardized external servers.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Function calling requires the consuming application to define tool schemas, handle execution, and pass results back to the LLM.</li><li>MCP standardizes tool hosting across separate servers, allowing multiple clients to discover and execute shared tools independently of the LLM provider.</li><li>Function calling is best suited for single-model apps with tight authorization needs and predictable execution boundaries.</li><li>MCP reduces code duplication by decoupling tool definitions and updates from individual consuming applications.</li></ul><h3>Why it matters</h3><p>Understanding the architectural division between internal function calling and externalized MCP servers helps developers choose the right pattern for scale, maintenance, and security.</p>",
+    "tags": [
+      ".net",
+      "ai",
+      "mcp",
+      "llm",
+      "architecture"
+    ],
+    "sources": [
+      {
+        "sourceId": "4ed3c18fe2b2",
+        "siteName": "elmah.io blog",
+        "url": "https://blog.elmah.io/mcp-vs-function-calling-whats-the-difference/",
+        "title": "MCP vs Function calling: What's the difference?",
+        "publishedAt": "2026-12-01T07:28:03.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-01T20:45:45.768Z",
+    "updatedAt": "2026-12-01T20:45:45.768Z",
+    "publishedAt": "2026-12-01T07:28:03.000Z",
+    "runId": "56cb888e-6862-497b-a442-d981006068b2"
+  },
+  {
+    "id": "83972d4e-3eb2-4f0a-beb3-5c5e86176f13",
+    "slug": "build-for-what-s-next-a-new-compatibility-model-for-visual-studio-extensions",
+    "title": "Build for What’s Next: A New Compatibility Model for Visual Studio Extensions",
+    "tldr": "Visual Studio 2026 version 18.12 introduces a new compatibility model enabling extension authors to publish multiple SDK-targeted payloads under a single Marketplace entry. Visual Studio automatically resolves and installs the matching version for the user's IDE.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Targeting multiple versions requires declaring multiple top-level SDKs and target framework monikers within a single project file.</li><li>Visual Studio Marketplace consolidates multiple version-specific payloads under a single extension listing for users.</li><li>The Visual Studio Installer handles acquisition by automatically selecting the appropriate payload matching the user's installed Visual Studio version.</li><li>Version 18.12 releases new 18.x SDKs supporting updated APIs for common controls and the unified settings experience.</li></ul><h3>Why it matters</h3><p>Extension authors can adopt modern Visual Studio APIs without fragmenting their Marketplace presence or breaking compatibility for developers on older supported versions.</p>",
+    "tags": [
+      "visual studio",
+      "extensions",
+      "tooling",
+      "vsix",
+      "sdk",
+      "devops"
+    ],
+    "sources": [
+      {
+        "sourceId": "73520d89a9de",
+        "siteName": "Visual Studio Blog",
+        "url": "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/",
+        "title": "Build for What’s Next: A New Compatibility Model for Visual Studio Extensions",
+        "publishedAt": "2026-11-30T16:00:00.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-01T20:45:45.768Z",
+    "updatedAt": "2026-12-01T20:45:45.768Z",
+    "publishedAt": "2026-11-30T16:00:00.000Z",
+    "runId": "56cb888e-6862-497b-a442-d981006068b2"
+  },
+  {
     "id": "7cb2a5db-ab1f-48f8-b57f-af9611fbbded",
     "slug": "net-11-runtime-async",
     "title": ".NET 11 runtime async",
-    "tldr": "the runtime takes over await from the compiler",
-    "bodyHtml": "<p><strong>C# Digest:</strong> the runtime takes over await from the compiler</p>",
+    "tldr": ".NET 11 moves asynchronous method handling from compiler-generated state machines directly into the runtime. This preview feature reduces output size, simplifies stack traces, and removes infrastructure frames during suspension and resumption.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>The .NET 11 runtime directly manages suspending and resuming async methods instead of relying on compiler-generated MoveNext state machines.</li><li>Async stack traces show individual methods cleanly without extraneous state machine infrastructure frames.</li><li>The runtime async feature is currently in preview and requires explicit activation via a project property.</li></ul><h3>Why it matters</h3><p>Runtime-managed async reduces generated assembly sizes and substantially improves debugging experiences by delivering clean, readable call stacks during asynchronous operations.</p>",
     "tags": [
       "csharp",
-      "newsletter"
+      "newsletter",
+      ".net 11",
+      "c#",
+      "async",
+      "runtime",
+      "performance"
     ],
     "sources": [
       {
@@ -21,9 +185,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-11-30T13:17:22.419Z",
-    "updatedAt": "2026-11-30T13:17:22.419Z",
+    "updatedAt": "2026-12-01T20:45:45.768Z",
     "publishedAt": "2026-11-29T19:35:00.000Z",
     "runId": "24a55ee8-2022-4040-af24-15f1b0273999"
   },
@@ -581,8 +745,8 @@
     "id": "3f522bb2-ade3-4012-940d-2af7cbaec644",
     "slug": "visual-studio-november-update-faster-workflows-better-reviews",
     "title": "Visual Studio November Update – Faster Workflows, Better Reviews",
-    "tldr": "The Visual Studio November update improves large-solution performance, adds MSBuild Restore for Open Folder, and introduces a revamped Copilot Chat engine. It also adds CSS color previews and Change Groups for pull request reviews.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Large-solution loading and closing overhead is reduced by reusing project-directory info and batching source-control icon updates.</li><li>Open Folder workflows now support MSBuild Restore directly on project and solution files.</li><li>Copilot Chat runs on the Microsoft Copilot SDK with drag-and-drop file attachments, Autopilot mode, and mid-task instruction steering.</li><li>Change Groups organizes large pull requests with summaries and review guidance, and CSS editing adds color swatches.</li></ul><h3>Why it matters</h3><p>The update reduces IDE latency during heavy development workflows and improves AI productivity with mid-generation control and better pull request organization.</p>",
+    "tldr": "The Visual Studio November update focuses on large-solution performance enhancements, MSBuild support in Open Folder, and improved Copilot integrations. Key additions include Change Groups for pull request reviews and inline CSS color previews.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Large-solution load times are improved by eliminating redundant telemetry queries and reusing project-directory info for C++ comment tasks.</li><li>Closing solutions and handling Solution Explorer status updates now utilize bounded batches and fewer document scans to maintain UI responsiveness.</li><li>Open Folder mode adds direct MSBuild dependency restoration without requiring an existing solution file.</li><li>The updated Copilot Chat engine is enabled by default, featuring drag-and-drop file inputs, per-session tab persistence, and Change Groups to organize complex PR reviews.</li></ul><h3>Why it matters</h3><p>These changes reduce IDE latency during common high-friction activities like opening projects, navigating massive codebases, and conducting pull request reviews.</p>",
     "tags": [
       "visualstudio",
       "dotnet",
@@ -599,6 +763,13 @@
         "url": "https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/",
         "title": "Visual Studio November Update – Faster Workflows, Better Reviews",
         "publishedAt": "2026-11-24T17:00:00.000Z"
+      },
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/11/30/visual-studio-november-update-adds-copilot-autopilot-grouped-pr-reviews.aspx",
+        "title": "Visual Studio November Update Adds Copilot Autopilot, Grouped PR Reviews",
+        "publishedAt": "2026-11-30T18:30:00.000Z"
       }
     ],
     "relevance": 5,
@@ -606,7 +777,7 @@
     "origin": "auto",
     "aiPending": false,
     "createdAt": "2026-11-25T12:28:15.938Z",
-    "updatedAt": "2026-11-25T12:28:15.938Z",
+    "updatedAt": "2026-12-01T20:45:45.768Z",
     "publishedAt": "2026-11-24T17:00:00.000Z",
     "runId": "cf6978c2-6add-4d8f-aaf5-da5cdf22eec2"
   },
@@ -9148,6 +9319,37 @@
     "runId": "1a7ac32b-3a42-492a-84fb-4d9af6a48766"
   },
   {
+    "id": "570aac3f-d29f-432e-8e52-ee1d2fd34c1b",
+    "slug": "microsoft-is-updating-its-author-signing-certificate-starting-september-23-2026",
+    "title": "Microsoft is updating its author-signing certificate starting September 23, 2026",
+    "tldr": "Starting September 23, 2026, Microsoft is transitioning to a new author-signing certificate for all NuGet packages. Teams using strict verification policies or manual fingerprint validation must update their configurations to prevent installation failures.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Existing packages signed under the legacy certificate remain valid, but newly released packages will use the updated certificate after September 23, 2026.</li><li>Teams enforcing trusted signer policies in nuget.config must add the new certificate to their allow list to prevent NU3034 build errors.</li><li>CI pipelines and systems relying on dotnet nuget verify must append the new SHA-256 fingerprint while retaining earlier fingerprints for backwards compatibility.</li><li>The update can be applied directly using the dotnet nuget trust command in .NET 6 SDK and newer.</li></ul><h3>Why it matters</h3><p>Failure to update trusted signers or package verification fingerprints will block dependencies from restoring or installing once Microsoft starts signing with the new certificate.</p>",
+    "tags": [
+      ".net",
+      "nuget",
+      "security",
+      "ci/cd",
+      "certificates"
+    ],
+    "sources": [
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/microsoft-author-signing-certificate-update-2026/",
+        "title": "Microsoft is updating its author-signing certificate starting September 23, 2026",
+        "publishedAt": "2026-09-23T20:00:00.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-01T20:45:45.768Z",
+    "updatedAt": "2026-12-01T20:45:45.768Z",
+    "publishedAt": "2026-09-23T20:00:00.000Z",
+    "runId": "56cb888e-6862-497b-a442-d981006068b2"
+  },
+  {
     "id": "27e9fd2d-a872-451f-90a4-96dd24228840",
     "slug": "vs-code-1-139-expands-remote-agents-drops-copilot-generated-disclaimer",
     "title": "VS Code 1.139 Expands Remote Agents, Drops Copilot-Generated Disclaimer",
@@ -12294,83 +12496,5 @@
     "updatedAt": "2026-10-24T17:34:52.694Z",
     "publishedAt": "2026-08-04T07:11:23.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "d992b51d-dbb5-41a0-8a7e-87ef54dcf4c4",
-    "slug": "microsoft-is-updating-its-author-signing-certificate-starting-september-23-2026",
-    "title": "Microsoft is updating its author-signing certificate starting September 23, 2026",
-    "tldr": "Microsoft announced an update to its NuGet author-signing certificate by September 2026 and shorter API key lifetimes.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>A new author-signing certificate takes effect on September 23, 2026</li><li>New API keys will be limited to a 30-day maximum duration starting August 17, 2026</li><li>Older API keys will expire on November 1, 2026</li></ul><h3>Why it matters</h3><p>These changes require developers to update trust policies and migrate to secure publishing workflows like OpenID Connect.</p>",
-    "tags": [
-      "nuget",
-      "security",
-      "certificates",
-      ".net",
-      "supply chain"
-    ],
-    "sources": [
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/microsoft-author-signing-certificate-update-2026/",
-        "title": "Microsoft is updating its author-signing certificate starting September 23, 2026",
-        "publishedAt": "2026-09-23T20:00:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/strengthening-nuget-supply-chain-security-reducing-api-key-lifetime/",
-        "title": "Strengthening NuGet Supply Chain Security: Reducing API Key Lifetime",
-        "publishedAt": "2026-08-03T18:10:00.000Z"
-      }
-    ],
-    "relevance": 8,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-03T18:10:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "091412de-76da-4187-a87d-b03db454f9d3",
-    "slug": "copilotkit-for-angular-the-missing-link-for-agentic-ui",
-    "title": "CopilotKit for Angular: The Missing Link for Agentic UI",
-    "tldr": "CopilotKit for Angular bridges client-side applications and agentic AI systems by handling event streaming, client tool execution, and UI rendering. It enables Angular frontends to interact with emerging open standards without binding the client to specific backend agent frameworks.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Frontend agent consumption requires processing event streams like text fragments, tool calls, results, user approvals, and errors.</li><li>AG-UI provides an open protocol that decouples client interfaces from backend platforms like LangChain, LangGraph, Mastra, Spring AI, or Microsoft Agent Framework.</li><li>Complementary emerging specifications include A2UI for declarative UI component responses and MCP Apps for integrating third-party visualizations via the Model Context Protocol.</li><li>Official SDKs for these standards are low-level, creating a need for higher-level client libraries like CopilotKit to prevent infrastructure code from polluting application logic.</li></ul><h3>Why it matters</h3><p>Frontends integrating AI agents often suffer from repetitive infrastructure code to parse streams and coordinate UI rendering. A specialized client library simplifies integrating varied backend frameworks and combines standards like AG-UI, A2UI, and MCP Apps into a uniform programming model.</p>",
-    "tags": [
-      "angular",
-      "architecture",
-      "community",
-      "copilotkit",
-      "agentic ai",
-      "frontend",
-      "ag-ui"
-    ],
-    "sources": [
-      {
-        "sourceId": "6b4f9823bf00",
-        "siteName": "Angular Architects",
-        "url": "https://www.angulararchitects.io/en/blog/copilotkit-the-missing-link-for-agentic-ui-with-angular/",
-        "title": "CopilotKit for Angular: The Missing Link for Agentic UI",
-        "publishedAt": "2026-08-03T16:44:30.000Z"
-      },
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/copilotkit-f-r-angular-der-missing-link-f-r-agentic-ui/",
-        "title": "CopilotKit für Angular: Der Missing Link für Agentic UI",
-        "publishedAt": "2026-08-03T00:00:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-11-27T11:57:29.119Z",
-    "updatedAt": "2026-11-28T11:33:30.202Z",
-    "publishedAt": "2026-08-03T00:00:00.000Z",
-    "runId": "24ca6e95-0b9c-4096-bccc-665547d0b04c"
   }
 ]
