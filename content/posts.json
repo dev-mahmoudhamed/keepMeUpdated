@@ -1,10 +1,197 @@
 [
   {
+    "id": "a6223791-6b40-434a-ae38-de4915b2314c",
+    "slug": "make-your-next-learning-decision-count-with-pluralsight",
+    "title": "Make your next learning decision count with Pluralsight",
+    "tldr": "Eligible Visual Studio subscribers can use Pluralsight Skill IQ Discovery assessments to identify technical skill gaps and guide learning priorities. Subscribers receive access to assessments, learning paths, and curated content based on their subscription tier.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Skill IQ Discovery assessments evaluate technical knowledge, such as Azure identity and security topics.</li><li>Assessment results can be compared against other test takers and used to pinpoint specific learning priorities like Azure RBAC.</li><li>Eligible Enterprise subscribers receive 12 months of Pluralsight access, while Professional subscribers receive 6 months.</li><li>Benefits are activated through the Visual Studio Subscriber Benefits portal under Professional Development.</li></ul><h3>Why it matters</h3><p>Developers can use objective assessments to choose the most relevant skills to strengthen rather than guessing where to allocate limited learning time.</p>",
+    "tags": [
+      "visualstudio",
+      "pluralsight",
+      "career",
+      "visual studio",
+      "azure",
+      "training"
+    ],
+    "sources": [
+      {
+        "sourceId": "73520d89a9de",
+        "siteName": "Visual Studio Blog",
+        "url": "https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight/",
+        "title": "Make your next learning decision count with Pluralsight",
+        "publishedAt": "2026-12-03T20:00:14.000Z"
+      }
+    ],
+    "relevance": 2,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-04T04:04:02.871Z",
+    "updatedAt": "2026-12-04T04:04:02.871Z",
+    "publishedAt": "2026-12-03T20:00:14.000Z",
+    "runId": "eafb7c64-3335-48d7-848c-64e2752083d0"
+  },
+  {
+    "id": "21636411-4af1-4385-804b-f77387875b7c",
+    "slug": "angular-22-updates",
+    "title": "Angular 22 updates",
+    "tldr": "Angular 22.3.0 has been released with updates to the compiler, routing, and template checks.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Introduces a performance-oriented Rust compiler.</li><li>Adds router error boundaries.</li><li>Implements stricter template diagnostics.</li></ul><h3>Why it matters</h3><p>The introduction of a Rust compiler and router error boundaries aims to improve build performance and runtime fault handling in Angular applications.</p>",
+    "tags": [
+      "angular",
+      "architecture",
+      "web development",
+      "frontend",
+      "angular 22",
+      "error boundaries",
+      "router resources",
+      "javascript",
+      "typescript",
+      "compilers"
+    ],
+    "sources": [
+      {
+        "sourceId": "56e621a08449",
+        "siteName": "Angular Training Blog",
+        "url": "https://blog.angulartraining.com/whats-new-in-angular-22-3-5ce5b645977d?source=rss----8725e60f0d54---4",
+        "title": "What’s new in Angular 22.3?",
+        "publishedAt": "2026-12-03T10:33:43.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.4.0-next.0",
+        "title": "Angular 22.4.0-next.0",
+        "publishedAt": "2026-12-01T22:10:48.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.2",
+        "title": "Angular 22.3.2",
+        "publishedAt": "2026-12-01T22:05:31.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.1",
+        "title": "Angular 22.3.1",
+        "publishedAt": "2026-11-25T18:37:21.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.0",
+        "title": "Angular 22.3.0",
+        "publishedAt": "2026-11-18T19:26:45.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.2.7",
+        "title": "Angular 22.2.7",
+        "publishedAt": "2026-11-18T19:14:30.000Z"
+      },
+      {
+        "sourceId": "73a4e84eff6d",
+        "siteName": "Ninja Squad",
+        "url": "https://blog.ninja-squad.com/2026/11/18/what-is-new-angular-22.3",
+        "title": "What's new in Angular 22.3?",
+        "publishedAt": "2026-11-18T00:00:00.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-rc.0",
+        "title": "Angular 22.3.0-rc.0",
+        "publishedAt": "2026-11-12T00:07:41.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.2.6",
+        "title": "Angular 22.2.6",
+        "publishedAt": "2026-11-12T00:01:30.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.2.5",
+        "title": "Angular 22.2.5",
+        "publishedAt": "2026-11-06T19:37:09.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-next.4",
+        "title": "Angular 22.3.0-next.4",
+        "publishedAt": "2026-11-05T23:00:46.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-next.3",
+        "title": "Angular 22.3.0-next.3",
+        "publishedAt": "2026-10-29T17:51:29.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.2.4",
+        "title": "Angular 22.2.4",
+        "publishedAt": "2026-10-29T17:41:23.000Z"
+      },
+      {
+        "sourceId": "6b4f9823bf00",
+        "siteName": "Angular Architects",
+        "url": "https://www.angulararchitects.io/en/blog/angular-22-2-error-boundaries-router-resources-and-more/",
+        "title": "Angular 22.2: Error Boundaries, Router Resources, and More",
+        "publishedAt": "2026-09-28T15:45:57.000Z"
+      },
+      {
+        "sourceId": "17470cea5951",
+        "siteName": "Angular in Depth",
+        "url": "https://angularindepth.com/article/angular-22-2-error-boundaries-router-resources-and-more/",
+        "title": "Angular 22.2: Error Boundaries, Router Resources, and More",
+        "publishedAt": "2026-09-28T00:00:00.000Z"
+      },
+      {
+        "sourceId": "73a4e84eff6d",
+        "siteName": "Ninja Squad",
+        "url": "https://blog.ninja-squad.com/2026/09/23/what-is-new-angular-22.2",
+        "title": "What's new in Angular 22.2?",
+        "publishedAt": "2026-09-23T00:00:00.000Z"
+      },
+      {
+        "sourceId": "56e621a08449",
+        "siteName": "Angular Training Blog",
+        "url": "https://blog.angulartraining.com/whats-new-in-angular-22-1-9468b36d8d55?source=rss----8725e60f0d54---4",
+        "title": "What’s new in Angular 22.1?",
+        "publishedAt": "2026-08-21T13:16:57.000Z"
+      },
+      {
+        "sourceId": "73a4e84eff6d",
+        "siteName": "Ninja Squad",
+        "url": "https://blog.ninja-squad.com/2026/07/29/what-is-new-angular-22.1",
+        "title": "What's new in Angular 22.1?",
+        "publishedAt": "2026-07-29T00:00:00.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-10-24T17:34:52.694Z",
+    "updatedAt": "2026-12-04T04:04:02.871Z",
+    "publishedAt": "2026-12-03T10:33:43.000Z",
+    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
+  },
+  {
     "id": "7e8377c1-bbd3-4aca-8da2-8a17358f0d74",
     "slug": "angular-20-updates",
     "title": "Angular 20 updates",
-    "tldr": "Angular 20.3.35 delivers an update to the component upgrade system.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Targets the Angular upgrade module.</li><li>Limits compilation strictly to the template contents of a downgraded component.</li></ul><h3>Why it matters</h3><p>It ensures stable, targeted template compilation in projects bridging older frameworks with Angular 20 components.</p>",
+    "tldr": "Angular 20.3.35 delivers an update targeted at the component upgrade system.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Angular version 20.3.35 has been released.</li><li>The release delivers an update focused on component upgrades.</li></ul><h3>Why it matters</h3><p>Ensures ongoing maintenance and stability for applications relying on the Angular 20.3 upgrade system.</p>",
     "tags": [
       "angular",
       "release",
@@ -30,9 +217,9 @@
     "relevance": 7,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-11-04T10:43:37.447Z",
-    "updatedAt": "2026-12-03T01:55:33.526Z",
+    "updatedAt": "2026-12-04T04:04:02.871Z",
     "publishedAt": "2026-12-02T16:05:23.000Z",
     "runId": "0db164d7-0e17-47da-becd-9b7e98ea55a1"
   },
@@ -40,8 +227,8 @@
     "id": "34e38a91-c765-43e1-b4e9-147a0ff4da21",
     "slug": "angular-21-updates",
     "title": "Angular 21 updates",
-    "tldr": "Angular 21.2.26 has been released with a fix to component upgrade behaviors.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Addresses the Angular upgrade package.</li><li>Restricts template compilation to only the template contents of a downgraded component.</li></ul><h3>Why it matters</h3><p>This patch prevents unnecessary compilation overhead and potential errors when integrating Angular components into legacy hybrid applications.</p>",
+    "tldr": "Angular 21.2.26 provides a fix focused on component upgrade behaviors.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Angular version 21.2.26 has been released.</li><li>The patch addresses component upgrade behaviors.</li></ul><h3>Why it matters</h3><p>Provides a bug fix for developers maintaining and upgrading components in Angular 21.</p>",
     "tags": [
       "angular",
       "release",
@@ -67,9 +254,9 @@
     "relevance": 7,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-11-04T10:43:37.447Z",
-    "updatedAt": "2026-12-03T01:55:33.526Z",
+    "updatedAt": "2026-12-04T04:04:02.871Z",
     "publishedAt": "2026-12-02T15:47:19.000Z",
     "runId": "0db164d7-0e17-47da-becd-9b7e98ea55a1"
   },
@@ -77,12 +264,13 @@
     "id": "7b4ede84-9578-4e12-b53c-21acf62407bd",
     "slug": "customize-visual-studio-with-our-latest-settings-updates",
     "title": "Customize Visual Studio with our latest settings updates!",
-    "tldr": "With Visual Studio 2026, we introduced a new settings experience that made it easier to find, understand, and change your settings, all within a more consistent and unified experience. Since then, we’ve continued building on it, and we’re excited to share some of the biggest customization updates y…",
-    "bodyHtml": "<p><strong>Visual Studio Blog:</strong> With Visual Studio 2026, we introduced a new settings experience that made it easier to find, understand, and change your settings, all within a more consistent and unified experience. Since then, we’ve continued building on it, and we’re excited to share some of the biggest customization updates yet. Fonts &amp; Colors is the first big […] The post Customize Visual Studio with our latest settings updates! appeared first on Visual Studio Blog.</p>",
+    "tldr": "Visual Studio has expanded its settings experience by introducing a unified Fonts & Colors interface and releasing a Keyboard Shortcuts manager in Insiders.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Fonts &amp; Colors is available to all users with the November update, backed by settings.json for direct inspection or UI synchronization.</li><li>Keyboard Shortcuts is now accessible in the latest Insiders release to view commands, manage bindings, and apply keyboard schemes.</li><li>Layout improvements were made to Fonts &amp; Colors to optimize screen real estate based on Insiders feedback.</li></ul><h3>Why it matters</h3><p>Moving configuration areas into a centralized settings.json-backed interface makes settings consistent, easier to back up, and scriptable for developers.</p>",
     "tags": [
       "visual studio",
       "ide",
-      "tooling"
+      "tooling",
+      "developer tools"
     ],
     "sources": [
       {
@@ -96,9 +284,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-03T01:55:33.526Z",
-    "updatedAt": "2026-12-03T01:55:33.526Z",
+    "updatedAt": "2026-12-04T04:04:02.871Z",
     "publishedAt": "2026-12-02T13:00:40.000Z",
     "runId": "cc9bbf59-a06a-4d04-86dd-0e8cf57777cc"
   },
@@ -106,8 +294,8 @@
     "id": "963a84b1-dcef-4d28-bd49-8385fc4a6e1d",
     "slug": "angular-components-22-updates",
     "title": "Angular components 22 updates",
-    "tldr": "Angular Components released versions 22.4.0-next.0 and maintenance patches across 22.3.x and 22.2.x. These releases deliver bug fixes and maintenance updates across Angular Material, CDK, and ARIA support.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Version 22.4.0-next.0 was released alongside patches for 22.3.x and 22.2.x series.</li><li>Updates include core component fixes for Angular Material and the Component Development Kit (CDK).</li><li>Targeted maintenance patches resolve accessibility and ARIA attribute behaviors across multiple components.</li></ul><h3>Why it matters</h3><p>These incremental releases maintain component library stability, accessibility compliance, and compatibility across active Angular version streams.</p>",
+    "tldr": "Angular Components released version 22.4.0-next.0 alongside maintenance releases across 22.3.x and 22.2.x.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Version 22.4.0-next.0 is released alongside 22.3.x and 22.2.x maintenance patches.</li><li>Updates include bug fixes across Angular Material, CDK, and ARIA support.</li></ul><h3>Why it matters</h3><p>Keeps Angular UI libraries stable and accessible across supported release lines.</p>",
     "tags": [
       "angular",
       "material",
@@ -272,158 +460,10 @@
     "relevance": 7,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-12-03T01:55:33.526Z",
+    "updatedAt": "2026-12-04T04:04:02.871Z",
     "publishedAt": "2026-12-02T09:55:55.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "21636411-4af1-4385-804b-f77387875b7c",
-    "slug": "angular-22-updates",
-    "title": "Angular 22 updates",
-    "tldr": "Angular release 22.3.0 introduces a performance-oriented Rust compiler, router error boundaries, and stricter template diagnostics.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Angular 22.3.0 incorporates a new Rust-based compiler to accelerate build times.</li><li>Router error boundaries and stricter template diagnostics were added to the core framework.</li><li>Unfinished prototypes for signal and selectorless components were removed from this release.</li></ul><h3>Why it matters</h3><p>The migration of the Angular compiler pipeline to Rust provides significant build-time optimizations and better compile-time error detection.</p>",
-    "tags": [
-      "angular",
-      "architecture",
-      "web development",
-      "frontend",
-      "angular 22",
-      "error boundaries",
-      "router resources",
-      "javascript",
-      "typescript",
-      "compilers"
-    ],
-    "sources": [
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.4.0-next.0",
-        "title": "Angular 22.4.0-next.0",
-        "publishedAt": "2026-12-01T22:10:48.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.2",
-        "title": "Angular 22.3.2",
-        "publishedAt": "2026-12-01T22:05:31.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.1",
-        "title": "Angular 22.3.1",
-        "publishedAt": "2026-11-25T18:37:21.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.0",
-        "title": "Angular 22.3.0",
-        "publishedAt": "2026-11-18T19:26:45.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.2.7",
-        "title": "Angular 22.2.7",
-        "publishedAt": "2026-11-18T19:14:30.000Z"
-      },
-      {
-        "sourceId": "73a4e84eff6d",
-        "siteName": "Ninja Squad",
-        "url": "https://blog.ninja-squad.com/2026/11/18/what-is-new-angular-22.3",
-        "title": "What's new in Angular 22.3?",
-        "publishedAt": "2026-11-18T00:00:00.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-rc.0",
-        "title": "Angular 22.3.0-rc.0",
-        "publishedAt": "2026-11-12T00:07:41.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.2.6",
-        "title": "Angular 22.2.6",
-        "publishedAt": "2026-11-12T00:01:30.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.2.5",
-        "title": "Angular 22.2.5",
-        "publishedAt": "2026-11-06T19:37:09.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-next.4",
-        "title": "Angular 22.3.0-next.4",
-        "publishedAt": "2026-11-05T23:00:46.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-next.3",
-        "title": "Angular 22.3.0-next.3",
-        "publishedAt": "2026-10-29T17:51:29.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.2.4",
-        "title": "Angular 22.2.4",
-        "publishedAt": "2026-10-29T17:41:23.000Z"
-      },
-      {
-        "sourceId": "6b4f9823bf00",
-        "siteName": "Angular Architects",
-        "url": "https://www.angulararchitects.io/en/blog/angular-22-2-error-boundaries-router-resources-and-more/",
-        "title": "Angular 22.2: Error Boundaries, Router Resources, and More",
-        "publishedAt": "2026-09-28T15:45:57.000Z"
-      },
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/angular-22-2-error-boundaries-router-resources-and-more/",
-        "title": "Angular 22.2: Error Boundaries, Router Resources, and More",
-        "publishedAt": "2026-09-28T00:00:00.000Z"
-      },
-      {
-        "sourceId": "73a4e84eff6d",
-        "siteName": "Ninja Squad",
-        "url": "https://blog.ninja-squad.com/2026/09/23/what-is-new-angular-22.2",
-        "title": "What's new in Angular 22.2?",
-        "publishedAt": "2026-09-23T00:00:00.000Z"
-      },
-      {
-        "sourceId": "56e621a08449",
-        "siteName": "Angular Training Blog",
-        "url": "https://blog.angulartraining.com/whats-new-in-angular-22-1-9468b36d8d55?source=rss----8725e60f0d54---4",
-        "title": "What’s new in Angular 22.1?",
-        "publishedAt": "2026-08-21T13:16:57.000Z"
-      },
-      {
-        "sourceId": "73a4e84eff6d",
-        "siteName": "Ninja Squad",
-        "url": "https://blog.ninja-squad.com/2026/07/29/what-is-new-angular-22.1",
-        "title": "What's new in Angular 22.1?",
-        "publishedAt": "2026-07-29T00:00:00.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": true,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-12-03T01:55:33.526Z",
-    "publishedAt": "2026-12-01T22:10:48.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
   {
@@ -8496,8 +8536,8 @@
     "id": "52e473a8-5126-4c4f-a9ab-34a8789bdbae",
     "slug": "are-you-getting-everything-you-can-from-your-visual-studio-subscription",
     "title": "Are you getting everything you can from Your Visual Studio Subscription?",
-    "tldr": "What if you could experiment with a new Azure service without requesting additional budget, prepare for your next technical certification using learning resources you already have, or build a dashboard without creating every UI component from scratch? If you’re a Visual Studio subscriber, you may a…",
-    "bodyHtml": "<p><strong>Visual Studio Blog:</strong> What if you could experiment with a new Azure service without requesting additional budget, prepare for your next technical certification using learning resources you already have, or build a dashboard without creating every UI component from scratch? If you’re a Visual Studio subscriber, you may already have benefits that can help you do all three. Here’s […] The post Are you getting everything you can from Your Visual Studio Subscription? appeared first on Visual Studio Blog.</p><p><strong>Visual Studio Blog:</strong> Maybe you’d deploy that .NET application you’ve been working on. Try a serverless architecture. Experiment with containers. Build a proof of concept. Or spend some time exploring an Azure service you haven’t used yet. If you’re an eligible Visual Studio subscriber, you may already have a personal Azure sandbox waiting for you. Many Visual Studio […] The post What would you build in Azure if you didn’t have to ask for a budget first? appeared first on Visual Studio Blog.</p>",
+    "tldr": "Visual Studio Subscriptions provide monthly Azure credits and access to training platforms like Pluralsight and Cloud Academy without requiring additional project budgets.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Eligible subscribers receive between 50 and 150 dollars in monthly Azure credits.</li><li>Monthly credits do not require a payment method; usage stops when credits are consumed until the next reset.</li><li>Subscriptions include access to training providers like Cloud Academy and Pluralsight for certification preparation.</li></ul><h3>Why it matters</h3><p>Developers can use included sandbox environments and training tools to test new cloud architectures, prototypes, and certifications at no extra expense.</p>",
     "tags": [
       "visual studio",
       "azure",
@@ -8522,9 +8562,9 @@
     "relevance": 2,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-03T01:55:33.526Z",
-    "updatedAt": "2026-12-03T01:55:33.526Z",
+    "updatedAt": "2026-12-04T04:04:02.871Z",
     "publishedAt": "2026-10-06T14:00:03.000Z",
     "runId": "cc9bbf59-a06a-4d04-86dd-0e8cf57777cc"
   },
@@ -8765,12 +8805,13 @@
     "id": "8645acd6-fb5a-4745-9c99-2bebf613b337",
     "slug": "how-to-use-error-boundaries-in-angular",
     "title": "How to use error boundaries in Angular?",
-    "tldr": "How to use error boundaries in Angular?",
-    "bodyHtml": "",
+    "tldr": "Resources and guidance have been published discussing the use of error boundaries in Angular.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Content addresses the implementation of error boundaries in Angular.</li></ul><h3>Why it matters</h3><p>Understanding error boundary patterns helps developers handle runtime errors cleanly within Angular component trees.</p>",
     "tags": [
       "angular",
       "frontend",
-      "typescript"
+      "typescript",
+      "error handling"
     ],
     "sources": [
       {
@@ -8784,9 +8825,9 @@
     "relevance": 6,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-03T01:55:33.526Z",
-    "updatedAt": "2026-12-03T01:55:33.526Z",
+    "updatedAt": "2026-12-04T04:04:02.871Z",
     "publishedAt": "2026-10-02T14:01:11.000Z",
     "runId": "cc9bbf59-a06a-4d04-86dd-0e8cf57777cc"
   },
@@ -12346,68 +12387,6 @@
     "createdAt": "2026-10-24T17:34:52.694Z",
     "updatedAt": "2026-10-24T17:34:52.694Z",
     "publishedAt": "2026-08-06T17:05:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "ff45aa9e-beda-4a14-a4f3-6a809d379413",
-    "slug": "ng-news-26-18-angular-annual-releases-copilotkit-integration",
-    "title": "Ng-News 26/18: Angular Annual Releases, CopilotKit Integration",
-    "tldr": "Angular is moving to a 12-month major release cycle, delaying Angular 23 to 2027, while CopilotKit has released official open-source Angular integration for agent-driven UIs.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Angular's major release frequency is changing from every six months to once per year to reduce maintenance burdens for enterprise users and library authors.</li><li>Angular 23 will not release in late 2026; it is scheduled for May or early June 2027, with minor releases handling ongoing feature additions.</li><li>CopilotKit has made its Angular implementation open source to support dynamic interfaces and agentic UI via the AG-UI protocol.</li><li>The CopilotKit Angular integration is maintained in partnership with Soverius AI and supports tool calling, A2UI, and generative UI.</li></ul><h3>Why it matters</h3><p>Teams gain a more predictable, annual upgrade schedule for breaking changes alongside native tooling to embed AI agent interfaces directly in Angular.</p>",
-    "tags": [
-      "angular",
-      "community",
-      "releases",
-      "copilotkit",
-      "agentic ai"
-    ],
-    "sources": [
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/ng-news-26-18-angular-annual-releases-copilotkit-integration/",
-        "title": "Ng-News 26/18: Angular Annual Releases, CopilotKit Integration",
-        "publishedAt": "2026-08-06T00:00:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-26T08:44:24.936Z",
-    "updatedAt": "2026-10-26T08:44:24.936Z",
-    "publishedAt": "2026-08-06T00:00:00.000Z",
-    "runId": "70dc8a98-8b0e-4a27-9dda-5a0b2560802b"
-  },
-  {
-    "id": "415cc0dd-c3ef-43de-b1a5-4b50a89f7f3e",
-    "slug": "vs-code-1-132-sharpens-agent-workflows-with-side-chats-browser-comments",
-    "title": "VS Code 1.132 Sharpens Agent Workflows with Side Chats, Browser Comments",
-    "tldr": "The latest VS Code release introduces side conversations and element-level web feedback for agents.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Added contextual side conversations for agent workflows</li><li>Introduced element-level web feedback</li></ul><h3>Why it matters</h3><p>These updates refine the developer experience when interacting with AI assistants inside the editor.</p>",
-    "tags": [
-      "vscode",
-      "ai",
-      "release",
-      "vs code",
-      "editor"
-    ],
-    "sources": [
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/08/05/vs-code-1-132-sharpens-agent-workflows-with-side-chats-browser-comments.aspx",
-        "title": "VS Code 1.132 Sharpens Agent Workflows with Side Chats, Browser Comments",
-        "publishedAt": "2026-08-05T16:13:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-05T16:13:00.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
