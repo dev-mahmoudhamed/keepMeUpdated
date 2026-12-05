@@ -1,5 +1,221 @@
 [
   {
+    "id": "7dd74d16-53b1-44e5-a273-c59645571b30",
+    "slug": "how-to-tell-if-two-modules-should-be-one",
+    "title": "How to Tell If Two Modules Should Be One",
+    "tldr": "Modular boundaries should be merged when features require shared transactions, continuous live reads, or simultaneous changes across both areas. Enforcing these boundaries in .NET requires combining compiled architecture checks with database permissions.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Modules should be unified if use cases require a single database transaction across both or if features consistently require live data reads rather than snapshot reads.</li><li>Frequent commits touching both modules in git history signal that the split provides little independence.</li><li>ArchUnitNET tests detect illegal cross-namespace references and DbContext misuse in compiled assemblies, but they miss raw SQL strings.</li><li>PostgreSQL schemas and dedicated roles per module block unauthorized cross-module SQL queries, but allow direct DbContext usage if schemas are not protected.</li></ul><h3>Why it matters</h3><p>Choosing arbitrary module boundaries leads to hidden database coupling and complex workarounds like outbox patterns. Combining static architecture analysis with database-level security ensures boundaries are verified across both application code and database queries.</p>",
+    "tags": [
+      "architecture",
+      "software design",
+      ".net",
+      "postgresql",
+      "database"
+    ],
+    "sources": [
+      {
+        "sourceId": "3958049ea454",
+        "siteName": "Milan Jovanović",
+        "url": "https://milanjovanovic.tech/blog/where-to-draw-module-boundaries",
+        "title": "How to Tell If Two Modules Should Be One",
+        "publishedAt": "2026-12-05T00:00:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-05T11:42:51.862Z",
+    "updatedAt": "2026-12-05T11:42:51.862Z",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "runId": "fd12389a-159a-4f51-ac74-9f84d5fd95c6"
+  },
+  {
+    "id": "4c2ab0a3-13a1-469b-898f-250cc94e13ed",
+    "slug": "typescript-7-1-beta-released",
+    "title": "TypeScript 7 updates",
+    "tldr": "TypeScript 7.1 RC follows the 7.1 Beta and the TypeScript 7.0 release, which introduced a Go-based native compiler offering 8x to 12x speedups. The latest updates bring ambient module import attributes, an experimental WebAssembly package, and new configuration flags.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>TypeScript 7.1 RC adds speed and memory improvements, content mapper refinements, the --disableDynamicImportExtensionRewriting flag, and an experimental WebAssembly package for browsers and WASI.</li><li>TypeScript 7.1 Beta introduced support for import attributes in ambient module declarations to help runtimes and bundlers interpret non-code imports like JSON or CSS.</li><li>TypeScript 7.0 was rewritten as a native port in Go, providing shared-memory multithreading and full build speedups between 8x and 12x alongside new Language Server Protocol support.</li></ul><h3>Why it matters</h3><p>The rewrite in Go significantly reduces compile and type-check times on large codebases. The 7.1 release stabilizes these native improvements and expands compiler support into WASI and browser environments.</p>",
+    "tags": [
+      "typescript",
+      "javascript",
+      "ecmascript",
+      "webassembly",
+      "release",
+      "compilers",
+      "go"
+    ],
+    "sources": [
+      {
+        "sourceId": "d9a755d55a6a",
+        "siteName": "TypeScript Blog",
+        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+        "title": "Announcing TypeScript 7.1 RC",
+        "publishedAt": "2026-12-04T18:47:44.000Z"
+      },
+      {
+        "sourceId": "d9a755d55a6a",
+        "siteName": "TypeScript Blog",
+        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/",
+        "title": "Announcing TypeScript 7.1 Beta",
+        "publishedAt": "2026-10-20T17:53:06.000Z"
+      },
+      {
+        "sourceId": "d9a755d55a6a",
+        "siteName": "TypeScript Blog",
+        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/",
+        "title": "Announcing TypeScript 7.0",
+        "publishedAt": "2026-07-08T15:58:29.000Z"
+      }
+    ],
+    "relevance": 8,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-10-21T08:26:19.447Z",
+    "updatedAt": "2026-12-05T11:42:51.862Z",
+    "publishedAt": "2026-12-04T18:47:44.000Z",
+    "runId": "9988a2d1-1fdb-433f-ac44-640f2fee54a9"
+  },
+  {
+    "id": "d10bba96-8e8f-4c6a-a3df-a2b92621ed37",
+    "slug": "visual-studio-adds-fonts-and-colors-grid-previews-shortcut-editor",
+    "title": "Visual Studio Adds Fonts and Colors Grid, Previews Shortcut Editor",
+    "tldr": "Visual Studio 2026 introduces a searchable, JSON-backed grid for font and color settings. Insiders also gain access to a unified page for editing keyboard shortcuts.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Visual Studio 2026 replaces legacy font and color dialogs with a searchable grid interface.</li><li>Font and color configuration data is now backed by JSON.</li><li>A unified key binding editor page is available in preview for Insiders.</li></ul><h3>Why it matters</h3><p>Backing configuration with JSON simplifies sharing and versioning development settings, while the updated grid improves discoverability for custom themes and shortcuts.</p>",
+    "tags": [
+      "visual studio",
+      "ide",
+      "tooling",
+      "developer tools",
+      "configuration"
+    ],
+    "sources": [
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/12/04/visual-studio-adds-fonts-and-colors-grid-previews-shortcut-editor.aspx",
+        "title": "Visual Studio Adds Fonts and Colors Grid, Previews Shortcut Editor",
+        "publishedAt": "2026-12-04T18:05:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-05T11:42:51.862Z",
+    "updatedAt": "2026-12-05T11:42:51.862Z",
+    "publishedAt": "2026-12-04T18:05:00.000Z",
+    "runId": "fd12389a-159a-4f51-ac74-9f84d5fd95c6"
+  },
+  {
+    "id": "2eedb5ab-3390-4f70-ac6a-cbe913399945",
+    "slug": "aspire-17-updates",
+    "title": "Aspire 17 updates",
+    "tldr": "Aspire 17.0.1 fixes AppHost updates, channel handling, and UI layout issues following Aspire 17.0. Aspire 17.0 brought a resource-first dashboard, preview Go AppHosts, and stabilized .NET project hosting while raising the minimum runtime to .NET 10.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Aspire 17.0.1 honors configured channels during updates, adds a --dry-run validation flag, surfaces NuGet/MSBuild diagnostics, and fixes layout switching for narrow dashboard views.</li><li>Aspire 17.0 introduced a resource-first observability dashboard with search, filtering, sparklines, and Mermaid diagram export.</li><li>Go AppHosts are supported in preview with launch, debugging, and SDK export tooling.</li><li>Aspire.Hosting.Dotnet graduated to stable, adding SDK-style C#, F#, and Visual Basic support alongside parallel project group builds.</li><li>The minimum required runtime for Aspire is updated to .NET 10.</li></ul><h3>Why it matters</h3><p>Aspire standardizes cloud-native orchestration and telemetry across multiple languages, moving beyond .NET to include Go and modern web frameworks.</p>",
+    "tags": [
+      "dotnet",
+      "aspire",
+      "release",
+      ".net",
+      "kubernetes",
+      "azure",
+      "cloud",
+      ".net 10",
+      "go",
+      "cloud native"
+    ],
+    "sources": [
+      {
+        "sourceId": "87b273ebaa32",
+        "siteName": "Aspire releases",
+        "url": "https://github.com/microsoft/aspire/releases/tag/v17.0.1",
+        "title": "Aspire 17.0.1",
+        "publishedAt": "2026-12-04T16:34:10.000Z"
+      },
+      {
+        "sourceId": "87b273ebaa32",
+        "siteName": "Aspire releases",
+        "url": "https://github.com/microsoft/aspire/releases/tag/v17.0.0",
+        "title": "Aspire 17.0.0",
+        "publishedAt": "2026-11-18T06:50:03.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-11-18T11:25:43.947Z",
+    "updatedAt": "2026-12-05T11:42:51.862Z",
+    "publishedAt": "2026-12-04T16:34:10.000Z",
+    "runId": "26a48a86-df81-4eb4-a2d2-21736c4ff1fc"
+  },
+  {
+    "id": "a20081f4-17bf-4922-830b-43c5a798d260",
+    "slug": "angular-cli-21-updates",
+    "title": "Angular CLI 21 updates",
+    "tldr": "Angular CLI has published patch updates in the 21.2 stream spanning versions 21.2.27 through 21.2.32. Version 21.2.27 includes an upgrade of the zod dependency to 4.6.6.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Angular CLI 21.2 release stream released versions 21.2.27, 21.2.29, 21.2.30, 21.2.31, and 21.2.32.</li><li>The 21.2.27 update bumps the zod dependency to version 4.6.6.</li><li>Releases include package updates across @angular/cli, @angular/ssr, @angular/build, and @ngtools/webpack.</li></ul><h3>Why it matters</h3><p>Tracking patch releases ensures build toolchains receive necessary dependency bumps and maintenance fixes for production Angular applications.</p>",
+    "tags": [
+      "angular",
+      "cli",
+      "release",
+      "releases",
+      "angular cli",
+      "dependencies",
+      "frontend",
+      "zod",
+      "javascript tools",
+      "javascript"
+    ],
+    "sources": [
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.32",
+        "title": "Angular CLI 21.2.32",
+        "publishedAt": "2026-12-04T14:46:39.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.31",
+        "title": "Angular CLI 21.2.31",
+        "publishedAt": "2026-11-23T10:15:50.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.30",
+        "title": "Angular CLI 21.2.30",
+        "publishedAt": "2026-11-12T14:33:04.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.29",
+        "title": "Angular CLI 21.2.29",
+        "publishedAt": "2026-10-28T09:54:13.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.27",
+        "title": "Angular CLI 21.2.27",
+        "publishedAt": "2026-10-15T02:50:17.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-10-24T17:34:52.694Z",
+    "updatedAt": "2026-12-05T11:42:51.862Z",
+    "publishedAt": "2026-12-04T14:46:39.000Z",
+    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
+  },
+  {
     "id": "a6223791-6b40-434a-ae38-de4915b2314c",
     "slug": "make-your-next-learning-decision-count-with-pluralsight",
     "title": "Make your next learning decision count with Pluralsight",
@@ -1083,62 +1299,6 @@
     "runId": "575ae6be-78f0-4f1a-996a-3284b5aaf9f8"
   },
   {
-    "id": "a20081f4-17bf-4922-830b-43c5a798d260",
-    "slug": "angular-cli-21-updates",
-    "title": "Angular CLI 21 updates",
-    "tldr": "Angular CLI release stream 21.2 has released updates, including versions 21.2.27, 21.2.29, 21.2.30, and 21.2.31. Version 21.2.27 bumps the zod dependency to 4.6.6.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>The Angular CLI 21.2 maintenance stream released versions 21.2.27, 21.2.29, 21.2.30, and 21.2.31.</li><li>Angular CLI 21.2.27 upgrades the project dependency on zod to version 4.6.6.</li></ul><h3>Why it matters</h3><p>Keeping maintenance dependencies updated ensures build tooling compatibility and addresses library vulnerabilities across Angular CLI projects.</p>",
-    "tags": [
-      "angular",
-      "cli",
-      "release",
-      "releases",
-      "angular cli",
-      "dependencies",
-      "frontend",
-      "zod",
-      "javascript tools"
-    ],
-    "sources": [
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.31",
-        "title": "Angular CLI 21.2.31",
-        "publishedAt": "2026-11-23T10:15:50.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.30",
-        "title": "Angular CLI 21.2.30",
-        "publishedAt": "2026-11-12T14:33:04.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.29",
-        "title": "Angular CLI 21.2.29",
-        "publishedAt": "2026-10-28T09:54:13.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.27",
-        "title": "Angular CLI 21.2.27",
-        "publishedAt": "2026-10-15T02:50:17.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-11-25T12:28:15.938Z",
-    "publishedAt": "2026-11-23T10:15:50.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
     "id": "6d0ecf98-3dbd-4396-8737-3d32e5c0cdf3",
     "slug": "adopt-net-11-without-surprises",
     "title": "Adopt .NET 11 without surprises",
@@ -1506,39 +1666,6 @@
     "updatedAt": "2026-11-19T11:24:02.296Z",
     "publishedAt": "2026-11-19T00:39:02.000Z",
     "runId": "1a7ac32b-3a42-492a-84fb-4d9af6a48766"
-  },
-  {
-    "id": "2eedb5ab-3390-4f70-ac6a-cbe913399945",
-    "slug": "aspire-17-updates",
-    "title": "Aspire 17 updates",
-    "tldr": "Aspire 17.0 introduces a resource-first observability dashboard, preview Go AppHost support, and stabilized hosting integrations for .NET and Kubernetes. The update raises the minimum required runtime to .NET 10.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>The dashboard now features a resource-first layout, pinnable metric cards, live sparklines, and Mermaid architecture graph exports.</li><li>Go AppHosts are available in preview without experimental feature flags, adding VS Code debugging and CLI support.</li><li>Aspire.Hosting.Dotnet and Kubernetes/AKS deployment packages have been graduated to stable.</li><li>Preview cloud integrations include Microsoft Entra ID and Azure API Management hosting models.</li><li>Aspire now requires a minimum of .NET 10, though orchestrated workloads are not required to retarget.</li></ul><h3>Why it matters</h3><p>Aspire is expanding beyond .NET-centric orchestrations by supporting Go and modernizing cloud deployment definitions across Azure and Kubernetes architectures.</p>",
-    "tags": [
-      "dotnet",
-      "aspire",
-      "release",
-      ".net",
-      "kubernetes",
-      "azure",
-      "cloud"
-    ],
-    "sources": [
-      {
-        "sourceId": "87b273ebaa32",
-        "siteName": "Aspire releases",
-        "url": "https://github.com/microsoft/aspire/releases/tag/v17.0.0",
-        "title": "Aspire 17.0.0",
-        "publishedAt": "2026-11-18T06:50:03.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-11-18T11:25:43.947Z",
-    "updatedAt": "2026-11-19T11:24:02.296Z",
-    "publishedAt": "2026-11-18T06:50:03.000Z",
-    "runId": "26a48a86-df81-4eb4-a2d2-21736c4ff1fc"
   },
   {
     "id": "c8560c99-5e50-4f56-8846-e06e1d4ad269",
@@ -7286,45 +7413,6 @@
     "runId": "70dc8a98-8b0e-4a27-9dda-5a0b2560802b"
   },
   {
-    "id": "4c2ab0a3-13a1-469b-898f-250cc94e13ed",
-    "slug": "typescript-7-1-beta-released",
-    "title": "TypeScript 7 updates",
-    "tldr": "TypeScript 7.1 Beta has been announced with import attributes in ambient modules and ECMAScript 2026 targets, following the major TypeScript 7 release built as a native port in Go.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>TypeScript 7.1 Beta adds support for import attributes in ambient modules and source phase imports.</li><li>TypeScript 7 introduced a 10x faster native port built in Go delivering performance speedups between 8x and 12x.</li><li>TypeScript 7 supports shared memory multithreading and language server protocol (LSP) editor integrations.</li></ul><h3>Why it matters</h3><p>The transition to a native Go implementation vastly accelerates build times and tool responsiveness across the ecosystem.</p>",
-    "tags": [
-      "typescript",
-      "javascript",
-      "ecmascript",
-      "webassembly",
-      "release",
-      "compilers"
-    ],
-    "sources": [
-      {
-        "sourceId": "d9a755d55a6a",
-        "siteName": "TypeScript Blog",
-        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/",
-        "title": "Announcing TypeScript 7.1 Beta",
-        "publishedAt": "2026-10-20T17:53:06.000Z"
-      },
-      {
-        "sourceId": "d9a755d55a6a",
-        "siteName": "TypeScript Blog",
-        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/",
-        "title": "Announcing TypeScript 7.0",
-        "publishedAt": "2026-07-08T15:58:29.000Z"
-      }
-    ],
-    "relevance": 8,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-21T08:26:19.447Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-10-20T17:53:06.000Z",
-    "runId": "9988a2d1-1fdb-433f-ac44-640f2fee54a9"
-  },
-  {
     "id": "476c981a-532d-47e3-9b0c-4cf6145b31e7",
     "slug": "forget-super-intelligence-github-announces-ambient-intelligence-with-a-keypad",
     "title": "Forget 'Super Intelligence,' GitHub Announces 'Ambient Intelligence' -- With a Keypad",
@@ -7906,15 +7994,16 @@
     "id": "59e9c2db-8c59-493d-87de-a568ad6a0012",
     "slug": "ng-news-26-22-typescript-7-1-angular-native-and-polymorpheus",
     "title": "Ng-News 26/22: TypeScript 7.1, Angular Native and Polymorpheus",
-    "tldr": "Angular's compiler is adapting to TypeScript 7.1's Go-based architecture by integrating the Rust-based Oxc tool, while community project Angular Native introduces native mobile rendering via React Native Fabric.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>TypeScript 7 ported the compiler to Go for up to 10x faster execution, requiring Angular to adapt its compiler across language boundaries for the TypeScript 7.1 programmatic API.</li><li>Angular will utilize Oxc, a Rust-based tool, to handle code analysis and transformations previously performed by TypeScript transformer APIs.</li><li>The compiler updates have merged into Angular's main branch and could arrive as early as Angular 22.3.</li><li>Angular Native is a community alpha project that bypasses WebViews by using React Native's Fabric rendering engine without running React's reconciler.</li><li>Angular Native supports Expo, Metro, Tailwind, the Angular Router, and allows embedding web components using a dom-component fallback.</li></ul><h3>Why it matters</h3><p>Adopting Oxc preserves compilation performance alongside TypeScript's Go rewrite, while Angular Native offers a viable path to direct native rendering outside WebView wrappers.</p>",
+    "tldr": "Angular's compiler is adopting the Rust-based Oxc tool to adapt to TypeScript 7.1's Go-based architecture. Concurrently, the community Angular Native project introduces mobile rendering using React Native Fabric.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>TypeScript 7 rewritten in Go lacked a programmatic API, while TypeScript 7.1 will introduce an interop API that lacks TypeScript's original transformer API.</li><li>Angular is integrating the Rust-based Oxc tool into its compilation pipelines to parse code and execute template type checking.</li><li>Oxc integration has merged into Angular's main branch and could arrive as early as Angular 22.3.</li><li>The Angular Native project provides native mobile application rendering on top of React Native Fabric.</li></ul><h3>Why it matters</h3><p>TypeScript's native Go rewrite is forcing downstream framework compilers to re-architect their compilation pipelines, leading Angular to adopt Rust-based tooling to retain high compilation speeds.</p>",
     "tags": [
       "angular",
       "community",
       "typescript",
       "angular native",
       "compilers",
-      "rust"
+      "rust",
+      "oxc"
     ],
     "sources": [
       {
@@ -7923,6 +8012,13 @@
         "url": "https://angularindepth.com/article/ng-news-26-22-typescript-7-1-angular-native-and-polymorpheus/",
         "title": "Ng-News 26/22: TypeScript 7.1, Angular Native and Polymorpheus",
         "publishedAt": "2026-10-15T00:00:00.000Z"
+      },
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/12/04/typescript-7-1-rc-brings-its-native-compiler-to-browsers.aspx",
+        "title": "TypeScript 7.1 RC Brings Its Native Compiler to Browsers",
+        "publishedAt": "2026-12-04T19:24:00.000Z"
       }
     ],
     "relevance": 6,
@@ -7930,7 +8026,7 @@
     "origin": "auto",
     "aiPending": false,
     "createdAt": "2026-10-26T08:44:24.936Z",
-    "updatedAt": "2026-10-26T08:44:24.936Z",
+    "updatedAt": "2026-12-05T11:42:51.862Z",
     "publishedAt": "2026-10-15T00:00:00.000Z",
     "runId": "70dc8a98-8b0e-4a27-9dda-5a0b2560802b"
   },
@@ -8660,6 +8756,38 @@
     "updatedAt": "2026-10-24T17:34:52.694Z",
     "publishedAt": "2026-10-05T17:43:00.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
+  },
+  {
+    "id": "e1c736d0-3605-4f08-91b0-e50060d0c9c7",
+    "slug": "uwp-and-winui-3-apps-ui-testing-with-mstest",
+    "title": "UWP and WinUI 3 apps: UI testing with MSTest",
+    "tldr": "MSTest 4.5.1 and Microsoft.Testing.Platform 2.5.1 introduce unified UI-thread testing for UWP and WinUI 3 applications. Test runners execute via a full-trust sidecar controller that manages lifecycle, arguments, and named pipes without legacy VSTest dependencies.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Tests execute on the real UI dispatcher across classic UWP, modern UWP, packaged or unpackaged WinUI 3, and AppContainer hosts.</li><li>MSTest.Sdk launches an external full-trust sidecar controller to handle test execution, arguments, retries, and exit codes.</li><li>AppContainer execution grants pipe access strictly to the package SID rather than broader application groups.</li><li>The testing architecture eliminates dependencies on vstest.console, Microsoft.NET.Test.Sdk, and the Visual Studio deployment runtime.</li></ul><h3>Why it matters</h3><p>Developers can execute asynchronous UI tests directly within native application lifecycles using modern .NET 10 tooling, eliminating fragile dependencies on the legacy VSTest test harness.</p>",
+    "tags": [
+      ".net",
+      "mstest",
+      "testing",
+      "winui",
+      "winui 3",
+      "uwp"
+    ],
+    "sources": [
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/testing-uwp-and-winui-3-apps-with-mstest/",
+        "title": "UWP and WinUI 3 apps: UI testing with MSTest",
+        "publishedAt": "2026-10-05T17:05:00.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-05T11:42:51.862Z",
+    "updatedAt": "2026-12-05T11:42:51.862Z",
+    "publishedAt": "2026-10-05T17:05:00.000Z",
+    "runId": "fd12389a-159a-4f51-ac74-9f84d5fd95c6"
   },
   {
     "id": "02e751c4-e632-4391-b686-94722ef338ac",
@@ -10507,6 +10635,38 @@
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
   {
+    "id": "ad5ef737-1dc9-468f-beb5-e2336b3894c4",
+    "slug": "test-what-you-ship-mstest-and-native-aot",
+    "title": "Test what you ship: MSTest and Native AOT",
+    "tldr": "Starting with version 4.4, MSTest allows test projects to compile and run as Native AOT binaries using compile-time source generation. This exposes trimming and reflection issues directly in CI before deployment.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Source generation inspects test classes, generates invocation delegates, and preserves trim targets before code trimming occurs.</li><li>Native testing uncovers failures in reflection-based APIs, such as default System.Text.Json usage, which pass in standard managed tests.</li><li>Tests retain traditional [TestClass] and [TestMethod] attributes without requiring test code rewrites.</li><li>Teams can enforce test-count parity checks between managed and native test runs to prevent silently skipped tests in CI pipelines.</li></ul><h3>Why it matters</h3><p>Standard managed test runs can hide runtime failures caused by trimming or Native AOT compilation; compiling the tests themselves with Native AOT ensures code executes under identical runtime constraints as production binaries.</p>",
+    "tags": [
+      ".net",
+      "mstest",
+      "testing",
+      "aot",
+      "native aot",
+      "trimming"
+    ],
+    "sources": [
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/mstest-source-generation/",
+        "title": "Test what you ship: MSTest and Native AOT",
+        "publishedAt": "2026-09-03T18:00:00.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-05T11:42:51.862Z",
+    "updatedAt": "2026-12-05T11:42:51.862Z",
+    "publishedAt": "2026-09-03T18:00:00.000Z",
+    "runId": "fd12389a-159a-4f51-ac74-9f84d5fd95c6"
+  },
+  {
     "id": "07ae3485-acbd-4abd-9497-dc035dfa8aff",
     "slug": "jetbrains-gamedev-day-2026-watch-the-recordings",
     "title": "JetBrains GameDev Day 2026: Watch the Recordings",
@@ -12280,113 +12440,6 @@
     "createdAt": "2026-10-24T17:34:52.694Z",
     "updatedAt": "2026-10-28T09:30:38.810Z",
     "publishedAt": "2026-08-07T16:19:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "136cd52e-15ac-46d0-b2ae-45c7b099c9a9",
-    "slug": "vs-code-agent-plugins-go-cross-client-with-new-open-standard",
-    "title": "VS Code Agent Plugins Go Cross-Client with New Open Standard",
-    "tldr": "Microsoft aligned VS Code's agent-plugin feature with a vendor-neutral format.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>VS Code agent plugins now use a vendor-neutral format</li><li>Supports portable skills and MCP servers</li></ul><h3>Why it matters</h3><p>Aligning on open standards improves interoperability across different AI client and server environments.</p>",
-    "tags": [
-      "vscode",
-      "mcp",
-      "ai",
-      "standards",
-      "vs code",
-      "plugins"
-    ],
-    "sources": [
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/08/06/vs-code-agent-plugins-go-cross-client-with-new-open-standard.aspx",
-        "title": "VS Code Agent Plugins Go Cross-Client with New Open Standard",
-        "publishedAt": "2026-08-06T23:49:00.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-06T23:49:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "53d72f60-a309-4b20-97bb-e09db5afc8cd",
-    "slug": "gpt-5-6-sol-ascends-for-token-efficiency-how-does-it-stack-up-against-other-mode",
-    "title": "GPT-5.6 Sol Ascends for Token Efficiency; How Does It Stack Up Against Other Models?",
-    "tldr": "OpenAI unified paid ChatGPT on the Sol model.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Paid ChatGPT is now unified on Sol</li><li>Enterprise users and developers are monitoring AI consumption and costs</li></ul><h3>Why it matters</h3><p>Model consolidation impacts how users consume and budget for LLM usage.</p>",
-    "tags": [
-      "openai",
-      "ai",
-      "llm",
-      "chatgpt"
-    ],
-    "sources": [
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/08/06/gpt-5-6-sol-ascends-for-token-efficiency-how-does-it-stack-up-against-other-models.aspx",
-        "title": "GPT-5.6 Sol Ascends for Token Efficiency; How Does It Stack Up Against Other Models?",
-        "publishedAt": "2026-08-06T19:11:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-06T19:11:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "b7e9fc97-c1f6-456c-917c-9535b6bd77a0",
-    "slug": "uwp-and-winui-3-apps-ui-testing-with-mstest",
-    "title": "UWP and WinUI 3 apps: UI testing with MSTest",
-    "tldr": "MSTest 4.5.1 and Microsoft.Testing.Platform 2.5.1 now support UI-thread testing for UWP and WinUI 3 apps.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Supports UWP and WinUI 3 tests running on the real UI thread dispatcher</li><li>MSTest 4.4+ supports running test projects as Native AOT executables</li><li>Microsoft.Testing.Platform improves CI reporting and integration</li></ul><h3>Why it matters</h3><p>Developers can more reliably test UI components and utilize Native AOT compilation without losing testing coverage.</p>",
-    "tags": [
-      ".net",
-      "mstest",
-      "testing",
-      "aot",
-      "winui"
-    ],
-    "sources": [
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/testing-uwp-and-winui-3-apps-with-mstest/",
-        "title": "UWP and WinUI 3 apps: UI testing with MSTest",
-        "publishedAt": "2026-10-05T17:05:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/mstest-source-generation/",
-        "title": "Test what you ship: MSTest and Native AOT",
-        "publishedAt": "2026-09-03T18:00:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/microsoft-testing-platform-reporting/",
-        "title": "Test reporting in Microsoft.Testing.Platform: from red build to root cause",
-        "publishedAt": "2026-08-06T17:05:00.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-06T17:05:00.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
