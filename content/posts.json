@@ -1,5 +1,61 @@
 [
   {
+    "id": "3daf1a32-b83a-43ff-8374-ca687708fcd6",
+    "slug": "rider-2026-3-1-is-here-unity-for-ai-agents-chrome-devtools-for-agents-and-suppor",
+    "title": "Rider 2026.3.1 Is Here: Unity for AI Agents, Chrome DevTools for Agents, and Support for Unit Tests in Native Mode for WSL",
+    "tldr": "Rider 2026.3.1 is out! This update adds one-click Unity setup for AI agents, bundles Chrome DevTools Connect, and lets you run unit tests in lightweight Native mode for WSL. If you missed what came with Rider 2026.3, you can catch up by checking out the What’s New page, reading our Rider 2026.3 rel…",
+    "bodyHtml": "<p><strong>JetBrains .NET Blog:</strong> Rider 2026.3.1 is out! This update adds one-click Unity setup for AI agents, bundles Chrome DevTools Connect, and lets you run unit tests in lightweight Native mode for WSL. If you missed what came with Rider 2026.3, you can catch up by checking out the What’s New page, reading our Rider 2026.3 release post, or […]</p>",
+    "tags": [
+      "dotnet",
+      "rider"
+    ],
+    "sources": [
+      {
+        "sourceId": "b2ecdce82e12",
+        "siteName": "JetBrains .NET Blog",
+        "url": "https://blog.jetbrains.com/dotnet/2026/12/07/rider-263-1/",
+        "title": "Rider 2026.3.1 Is Here: Unity for AI Agents, Chrome DevTools for Agents, and Support for Unit Tests in Native Mode for WSL",
+        "publishedAt": "2026-12-07T11:21:19.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-07T12:59:36.956Z",
+    "updatedAt": "2026-12-07T12:59:36.956Z",
+    "publishedAt": "2026-12-07T11:21:19.000Z",
+    "runId": "4e41d3b6-1439-43e4-9690-007ae8a52e93"
+  },
+  {
+    "id": "760d2ef9-ffbe-4430-8b87-dd7a3a01611f",
+    "slug": "build-only-what-changed-in-your-net-monorepo",
+    "title": "Build only what changed in your .NET monorepo",
+    "tldr": "each pipeline runs a quick check first and skips the rest if nothing relevant changed",
+    "bodyHtml": "<p><strong>C# Digest:</strong> each pipeline runs a quick check first and skips the rest if nothing relevant changed</p>",
+    "tags": [
+      "csharp",
+      "newsletter"
+    ],
+    "sources": [
+      {
+        "sourceId": "612edc942ee0",
+        "siteName": "C# Digest",
+        "url": "https://csharpdigest.net/newsletters/2423-build-only-what-changed-in-your-net-monorepo",
+        "title": "Build only what changed in your .NET monorepo",
+        "publishedAt": "2026-12-06T19:35:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-07T12:59:36.956Z",
+    "updatedAt": "2026-12-07T12:59:36.956Z",
+    "publishedAt": "2026-12-06T19:35:00.000Z",
+    "runId": "4e41d3b6-1439-43e4-9690-007ae8a52e93"
+  },
+  {
     "id": "7dd74d16-53b1-44e5-a273-c59645571b30",
     "slug": "how-to-tell-if-two-modules-should-be-one",
     "title": "How to Tell If Two Modules Should Be One",
