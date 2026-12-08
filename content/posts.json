@@ -1,5 +1,88 @@
 [
   {
+    "id": "b791bddd-bed5-4651-8ab5-0f3fc5096e19",
+    "slug": "full-stack-agentic-ui-angular-ag-ui-and-google-adk",
+    "title": "Full-Stack Agentic UI: Angular, AG-UI, and Google ADK",
+    "tldr": "1. The Main Problems of AI Frontends Writing AI apps seems easy and straightforward; after all, it is usually some form of textbox, some chat interfaces, maybe a conversation history. Pretty easy to spin up Claude and make it build something like that. However, modern agentic applications require a…",
+    "bodyHtml": "<p><strong>Angular Space:</strong> 1. The Main Problems of AI Frontends Writing AI apps seems easy and straightforward; after all, it is usually some form of textbox, some chat interfaces, maybe a conversation history. Pretty easy to spin up Claude and make it build something like that. However, modern agentic applications require a bit</p>",
+    "tags": [
+      "angular"
+    ],
+    "sources": [
+      {
+        "sourceId": "cc5b5afd9ba7",
+        "siteName": "Angular Space",
+        "url": "https://www.angularspace.com/full-stack-agentic-ui-angular-ag-ui-and-google-adk/",
+        "title": "Full-Stack Agentic UI: Angular, AG-UI, and Google ADK",
+        "publishedAt": "2026-12-08T12:53:33.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-08T14:08:43.236Z",
+    "updatedAt": "2026-12-08T14:08:43.236Z",
+    "publishedAt": "2026-12-08T12:53:33.000Z",
+    "runId": "b6ff8d89-cb5b-490d-affb-0347834edcf0"
+  },
+  {
+    "id": "833acb94-f3d1-4580-aa5d-a60637256645",
+    "slug": "new-in-c-15-replacing-result-class-hierarchies-with-union-types",
+    "title": "New in C# 15: Replacing result-Class hierarchies with union types",
+    "tldr": "C# 15 introduces union types: a closed set of types the compiler can check exhaustively. This post replaces an object-based shape calculator with a union, adds a generic result type for errors, and shows where unions fit, such as result handling, message processing, and null checks.",
+    "bodyHtml": "<p><strong>elmah.io blog:</strong> C# 15 introduces union types: a closed set of types the compiler can check exhaustively. This post replaces an object-based shape calculator with a union, adds a generic result type for errors, and shows where unions fit, such as result handling, message processing, and null checks.</p>",
+    "tags": [
+      "dotnet",
+      "aspnetcore"
+    ],
+    "sources": [
+      {
+        "sourceId": "4ed3c18fe2b2",
+        "siteName": "elmah.io blog",
+        "url": "https://blog.elmah.io/new-in-c-15-replacing-result-class-hierarchies-with-union-types-2/",
+        "title": "New in C# 15: Replacing result-Class hierarchies with union types",
+        "publishedAt": "2026-12-08T10:18:15.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-08T14:08:43.236Z",
+    "updatedAt": "2026-12-08T14:08:43.236Z",
+    "publishedAt": "2026-12-08T10:18:15.000Z",
+    "runId": "b6ff8d89-cb5b-490d-affb-0347834edcf0"
+  },
+  {
+    "id": "88ffc056-aa12-4464-8e64-3a8ccc7ff746",
+    "slug": "add-semantic-search-to-jellyfin-with-the-net-ai-stack",
+    "title": "Add semantic search to Jellyfin with the .NET AI stack",
+    "tldr": "Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin. The post Add semantic search to Jellyfin with the .NET AI stack appeared first on .NET Blog.",
+    "bodyHtml": "<p><strong>.NET Blog:</strong> Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin. The post Add semantic search to Jellyfin with the .NET AI stack appeared first on .NET Blog.</p>",
+    "tags": [
+      "dotnet",
+      "csharp"
+    ],
+    "sources": [
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
+        "title": "Add semantic search to Jellyfin with the .NET AI stack",
+        "publishedAt": "2026-12-07T18:05:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-08T14:08:43.236Z",
+    "updatedAt": "2026-12-08T14:08:43.236Z",
+    "publishedAt": "2026-12-07T18:05:00.000Z",
+    "runId": "b6ff8d89-cb5b-490d-affb-0347834edcf0"
+  },
+  {
     "id": "3daf1a32-b83a-43ff-8374-ca687708fcd6",
     "slug": "rider-2026-3-1-is-here-unity-for-ai-agents-chrome-devtools-for-agents-and-suppor",
     "title": "Rider 2026.3.1 Is Here: Unity for AI Agents, Chrome DevTools for Agents, and Support for Unit Tests in Native Mode for WSL",
@@ -26,6 +109,33 @@
     "updatedAt": "2026-12-07T12:59:36.956Z",
     "publishedAt": "2026-12-07T11:21:19.000Z",
     "runId": "4e41d3b6-1439-43e4-9690-007ae8a52e93"
+  },
+  {
+    "id": "86f9f9a9-94cd-479c-8c6c-6fb7b5ec13a6",
+    "slug": "the-five-most-wanted-features-on-vs-code-s-on-deck-list",
+    "title": "The Five Most-Wanted Features on VS Code's 'On Deck' List",
+    "tldr": "An 11-year-old request for workbench font controls leads the list. Several runners-up already have features developers can use.",
+    "bodyHtml": "<p><strong>Visual Studio Magazine:</strong> An 11-year-old request for workbench font controls leads the list. Several runners-up already have features developers can use.</p>",
+    "tags": [
+      "dotnet"
+    ],
+    "sources": [
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/12/07/the-five-most-wanted-features-on-vs-codes-on-deck-list.aspx",
+        "title": "The Five Most-Wanted Features on VS Code's 'On Deck' List",
+        "publishedAt": "2026-12-07T08:00:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-08T14:08:43.236Z",
+    "updatedAt": "2026-12-08T14:08:43.236Z",
+    "publishedAt": "2026-12-07T08:00:00.000Z",
+    "runId": "b6ff8d89-cb5b-490d-affb-0347834edcf0"
   },
   {
     "id": "760d2ef9-ffbe-4430-8b87-dd7a3a01611f",
@@ -11936,6 +12046,34 @@
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
   {
+    "id": "3075c81c-7bb4-4933-9357-4e7033e60ded",
+    "slug": "use-aspire-to-implement-and-deploy-the-bff-security-architecture",
+    "title": "Use Aspire to implement and deploy the BFF security architecture",
+    "tldr": "This blog demonstrates how to use Aspire to set up a solution for developing and deploying an ASP.NET Core web application with Auth0 as the identity provider and a downstream API. The application uses Angular for the frontend and is secured using a Backend-for-Frontend (BFF) architecture. Code: ht…",
+    "bodyHtml": "<p><strong>Damien Bowden:</strong> This blog demonstrates how to use Aspire to set up a solution for developing and deploying an ASP.NET Core web application with Auth0 as the identity provider and a downstream API. The application uses Angular for the frontend and is secured using a Backend-for-Frontend (BFF) architecture. Code: https://github.com/damienbod/Auth0BffDpopApi Blogs in this series Implement BFF using […]</p>",
+    "tags": [
+      "aspnetcore",
+      "security"
+    ],
+    "sources": [
+      {
+        "sourceId": "6752279e1d66",
+        "siteName": "Damien Bowden",
+        "url": "https://damienbod.com/2026/08/17/use-aspire-to-implement-and-deploy-the-bff-security-architecture/",
+        "title": "Use Aspire to implement and deploy the BFF security architecture",
+        "publishedAt": "2026-08-17T05:29:56.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-08T14:08:43.236Z",
+    "updatedAt": "2026-12-08T14:08:43.236Z",
+    "publishedAt": "2026-08-17T05:29:56.000Z",
+    "runId": "b6ff8d89-cb5b-490d-affb-0347834edcf0"
+  },
+  {
     "id": "5cee54be-0b42-4803-97da-6c3aa9645449",
     "slug": "the-angular-pattern-that-needs-no-provider",
     "title": "The Angular pattern that needs no Provider",
@@ -12380,45 +12518,6 @@
     "createdAt": "2026-10-24T17:34:52.694Z",
     "updatedAt": "2026-10-24T17:34:52.694Z",
     "publishedAt": "2026-08-10T16:59:28.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "8c986222-a175-4559-a625-221a9d77ee84",
-    "slug": "use-aspire-to-implement-and-deploy-the-bff-security-architecture",
-    "title": "Use Aspire to implement and deploy the BFF security architecture",
-    "tldr": "Using .NET Aspire simplifies orchestrating and deploying an Angular and ASP.NET Core web application secured via a Backend-for-Frontend (BFF) architecture with Auth0 and DPoP tokens.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Aspire links container apps and routes together via configuration in the AppHost class.</li><li>Web application authentication uses OpenID Connect code flow with PKCE and confidential client assertions.</li><li>Downstream APIs leverage OAuth DPoP (Demonstration of Proof-of-Possession) tokens for secure communication.</li><li>YARP is utilized as a reverse proxy managed through Aspire configurations.</li></ul><h3>Why it matters</h3><p>Implements modern security standards and simplifies microservice orchestration across development and production environments.</p>",
-    "tags": [
-      "aspnetcore",
-      "angular",
-      "security",
-      "auth",
-      ".net aspire",
-      "architecture"
-    ],
-    "sources": [
-      {
-        "sourceId": "6752279e1d66",
-        "siteName": "Damien Bowden",
-        "url": "https://damienbod.com/2026/08/17/use-aspire-to-implement-and-deploy-the-bff-security-architecture/",
-        "title": "Use Aspire to implement and deploy the BFF security architecture",
-        "publishedAt": "2026-08-17T05:29:56.000Z"
-      },
-      {
-        "sourceId": "6752279e1d66",
-        "siteName": "Damien Bowden",
-        "url": "https://damienbod.com/2026/08/10/implement-bff-using-auth0-angular-and-asp-net-core/",
-        "title": "Implement BFF using Auth0, Angular and ASP.NET Core",
-        "publishedAt": "2026-08-10T05:33:55.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-10T05:33:55.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
