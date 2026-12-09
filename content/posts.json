@@ -1,12 +1,295 @@
 [
   {
+    "id": "47343706-3bb3-4c1f-a422-5717fa906a0c",
+    "slug": "net-11-updates",
+    "title": ".NET 11 updates",
+    "tldr": "Microsoft has released .NET 11, introducing language, runtime, and tooling updates across the ecosystem. Key additions include C# 15 union types, default CoreCLR runtime for .NET MAUI, and built-in AI development tools.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>C# 15 adds union types to enable exhaustive pattern matching and closed type definitions.</li><li>.NET MAUI migrates to CoreCLR as its default execution runtime.</li><li>ASP.NET Core adds OpenAPI 3.2 support and async validation, while server-side Device Bound Session Credentials support was removed prior to release to be reworked for .NET 12.</li><li>Built-in AI development tools now include an MCP server template and Blazor components for agent-assisted apps.</li></ul><h3>Why it matters</h3><p>.NET 11 consolidates framework runtimes under CoreCLR for cross-platform apps while introducing native AI abstractions and language-level type enhancements.</p>",
+    "tags": [
+      "dotnet",
+      "csharp",
+      "release",
+      ".net",
+      "c#",
+      "performance",
+      "security",
+      ".net 11",
+      "c# 15",
+      "cryptography"
+    ],
+    "sources": [
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v11.0.1",
+        "title": ".NET 11.0.1",
+        "publishedAt": "2026-12-09T00:23:16.000Z"
+      },
+      {
+        "sourceId": "612edc942ee0",
+        "siteName": "C# Digest",
+        "url": "https://csharpdigest.net/newsletters/2408-announcing-net-11",
+        "title": "Announcing .NET 11",
+        "publishedAt": "2026-11-15T19:35:00.000Z"
+      },
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/11/10/net-11-ships-with-csharp-15-unions-faster-tools-and-coreclr-for-maui.aspx",
+        "title": ".NET 11 Ships with C# 15 Unions, Faster Tools and CoreCLR for MAUI",
+        "publishedAt": "2026-11-10T19:01:00.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0",
+        "title": ".NET 11.0 GA",
+        "publishedAt": "2026-11-10T17:30:20.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-rc3",
+        "title": ".NET 11.0 RC 3",
+        "publishedAt": "2026-11-10T17:25:10.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
+        "title": "Announcing .NET 11",
+        "publishedAt": "2026-11-10T16:11:00.000Z"
+      },
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/10/26/microsoft-issues-out-of-band--net-security-fixes-including-new-net-11-rc.aspx",
+        "title": "Microsoft Issues Out-of-Band .NET Security Fixes, Including New .NET 11 RC",
+        "publishedAt": "2026-10-26T16:19:00.000Z"
+      },
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/10/14/net-11-rc2-adds-post-quantum-crypto-maui-csharp-ui-and-nuget-controls.aspx",
+        "title": ".NET 11 RC2 Adds Post-Quantum Crypto, .NET MAUI C# UI and NuGet Controls",
+        "publishedAt": "2026-10-14T18:01:00.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-rc2",
+        "title": ".NET 11.0 RC 2",
+        "publishedAt": "2026-10-13T22:34:41.000Z"
+      },
+      {
+        "sourceId": "612edc942ee0",
+        "siteName": "C# Digest",
+        "url": "https://csharpdigest.net/newsletters/2368-performance-improvements-in-net-11",
+        "title": "Performance improvements in .NET 11",
+        "publishedAt": "2026-09-20T18:15:00.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/performance-improvements-in-net-11/",
+        "title": "Performance Improvements in .NET 11",
+        "publishedAt": "2026-09-15T12:00:00.000Z"
+      },
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/09/14/net-11-rc1-gets-go-live-support-ahead-of-november-launch.aspx",
+        "title": ".NET 11 RC1 Gets Go-Live Support Ahead of November Launch",
+        "publishedAt": "2026-09-14T17:13:00.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-preview.7",
+        "title": ".NET 11 Preview 7",
+        "publishedAt": "2026-09-08T22:27:27.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-rc.1",
+        "title": ".NET 11.0 RC 1",
+        "publishedAt": "2026-09-08T22:23:12.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/dotnet-11-rc-1/",
+        "title": "Announcing .NET 11 Release Candidate 1",
+        "publishedAt": "2026-09-08T21:30:00.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/explore-csharp-15/",
+        "title": "Explore new features available in C# 15 preview",
+        "publishedAt": "2026-08-24T17:00:00.000Z"
+      },
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/08/19/net-11-preview-7-turns-on-nativeaot-cli-and-msbuild-server-by-default.aspx",
+        "title": ".NET 11 Preview 7 Turns On NativeAOT CLI and MSBuild Server by Default",
+        "publishedAt": "2026-08-19T19:39:00.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/dotnet-11-preview-7/",
+        "title": ".NET 11 Preview 7 is now available!",
+        "publishedAt": "2026-08-11T18:30:00.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/coreclr-progress-and-mono-timeline-dotnet-maui/",
+        "title": "CoreCLR Progress and the Mono Timeline for .NET MAUI",
+        "publishedAt": "2026-07-14T18:30:00.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/dotnet-11-preview-6/",
+        "title": ".NET 11 Preview 6 is now available!",
+        "publishedAt": "2026-07-14T17:45:00.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-10-24T17:34:52.694Z",
+    "updatedAt": "2026-12-09T16:17:00.458Z",
+    "publishedAt": "2026-12-09T00:23:16.000Z",
+    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
+  },
+  {
+    "id": "f018e524-b4e2-4921-8d83-eda97eebe8d9",
+    "slug": "net-10-updates",
+    "title": ".NET 10 updates",
+    "tldr": "Sequential monthly servicing releases for .NET 10 were published through late 2026. Upgrading presents runtime behavior changes across EF Core, SQLite, and ASP.NET Core that bypass compile-time checks.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Releases include .NET 10.0.16 (December 2026), 10.0.15 (November 2026), and 10.0.14 (October 2026 out-of-band).</li><li>Updates cover ASP.NET Core, EF Core, runtime, SDK, templating, Windows Forms, and WPF.</li><li>Upgrades to .NET 10 introduce runtime changes across SQLite, EF Core, and ASP.NET Core that do not trigger compile-time errors.</li></ul><h3>Why it matters</h3><p>Developers maintaining .NET 10 systems must verify runtime behavior during upgrades because certain breaking changes are not flagged by the compiler.</p>",
+    "tags": [
+      "dotnet",
+      "release",
+      ".net",
+      ".net 10",
+      ".net 11",
+      "security",
+      "ef core",
+      "migration",
+      "servicing updates",
+      "asp.net core"
+    ],
+    "sources": [
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v10.0.16",
+        "title": ".NET 10.0.16",
+        "publishedAt": "2026-12-08T23:37:41.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v10.0.15",
+        "title": ".NET 10.0.15",
+        "publishedAt": "2026-11-10T17:14:16.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v10.0.14",
+        "title": ".NET 10.0.14",
+        "publishedAt": "2026-11-10T16:49:22.000Z"
+      },
+      {
+        "sourceId": "612edc942ee0",
+        "siteName": "C# Digest",
+        "url": "https://csharpdigest.net/newsletters/2389-upgrading-to-net-10",
+        "title": "Upgrading to .NET 10",
+        "publishedAt": "2026-10-18T18:15:00.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v10.0.13",
+        "title": ".NET 10.0.13",
+        "publishedAt": "2026-10-13T22:24:29.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v10.0.12",
+        "title": ".NET 10.0.12",
+        "publishedAt": "2026-09-08T22:13:26.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v10.0.11",
+        "title": ".NET 10.0.11",
+        "publishedAt": "2026-08-11T21:37:34.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-10-24T17:34:52.694Z",
+    "updatedAt": "2026-12-09T16:17:00.458Z",
+    "publishedAt": "2026-12-08T23:37:41.000Z",
+    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
+  },
+  {
+    "id": "ec06da05-7630-4be2-8e21-2c38f2713c43",
+    "slug": "net-and-net-framework-december-2026-servicing-updates",
+    "title": ".NET and .NET Framework December 2026 servicing updates",
+    "tldr": "Microsoft issued its December 8, 2026 servicing updates for .NET 10 and .NET 11 to resolve security and runtime issues. .NET 8 and .NET 9 reached end of support on November 10, 2026, and no longer receive patches.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>CVE-2026-133295, CVE-2026-133286, and CVE-2026-133287 affect out-of-band packages including Microsoft.AspNetCore.Grpc.JsonTranscoding, System.Security.Cryptography.Cose, and System.Net.Http.WinHttpHandler.</li><li>Affected standalone packages require updating to version 10.0.16 or 11.0.1, followed by an application rebuild and redeployment.</li><li>Servicing changelogs were published for Runtime 10.0.16, Runtime 11.0.1, and Entity Framework Core 11.0.1.</li><li>.NET 8 and .NET 9 reached end of support on November 10, 2026, leaving them without security servicing.</li></ul><h3>Why it matters</h3><p>Applications relying on .NET 8 or 9 must migrate to supported releases, and applications consuming affected out-of-band packages must be updated and redeployed to resolve security vulnerabilities.</p>",
+    "tags": [
+      ".net",
+      "dotnet-framework",
+      "security",
+      ".net 11",
+      ".net 10",
+      "patch tuesday"
+    ],
+    "sources": [
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
+        "title": ".NET and .NET Framework December 2026 servicing updates",
+        "publishedAt": "2026-12-08T22:35:06.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-09T16:17:00.458Z",
+    "updatedAt": "2026-12-09T16:17:00.458Z",
+    "publishedAt": "2026-12-08T22:35:06.000Z",
+    "runId": "799a35bd-1af1-47d7-aa3a-4f7d651cad09"
+  },
+  {
     "id": "b791bddd-bed5-4651-8ab5-0f3fc5096e19",
     "slug": "full-stack-agentic-ui-angular-ag-ui-and-google-adk",
     "title": "Full-Stack Agentic UI: Angular, AG-UI, and Google ADK",
-    "tldr": "1. The Main Problems of AI Frontends Writing AI apps seems easy and straightforward; after all, it is usually some form of textbox, some chat interfaces, maybe a conversation history. Pretty easy to spin up Claude and make it build something like that. However, modern agentic applications require a…",
-    "bodyHtml": "<p><strong>Angular Space:</strong> 1. The Main Problems of AI Frontends Writing AI apps seems easy and straightforward; after all, it is usually some form of textbox, some chat interfaces, maybe a conversation history. Pretty easy to spin up Claude and make it build something like that. However, modern agentic applications require a bit</p>",
+    "tldr": "The AG-UI protocol was created by CopilotKit to standardize event streaming between frontends and differing AI agent frameworks. It prevents tight coupling between client applications and backend libraries like Google ADK or LangGraph.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Backend agent frameworks format responses differently, such as ADK's content.parts or LangGraph's node graphs, leading to frontend integration friction.</li><li>AG-UI establishes a standardized JSON schema and event stream protocol designed specifically for end-user frontend interfaces.</li><li>In protocol division, MCP connects agents to tools, A2A connects agents to agents, and AG-UI connects agents to human users.</li><li>The architecture is implemented in a reference weather application using Angular, CopilotKit, and a Google ADK TypeScript backend.</li></ul><h3>Why it matters</h3><p>Standardizing frontend-to-agent communication prevents client applications from locking into a specific backend agent framework and simplifies dynamic generative UI development.</p>",
     "tags": [
-      "angular"
+      "angular",
+      "ag-ui",
+      "ai agents",
+      "google adk",
+      "copilotkit"
     ],
     "sources": [
       {
@@ -20,9 +303,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-08T14:08:43.236Z",
-    "updatedAt": "2026-12-08T14:08:43.236Z",
+    "updatedAt": "2026-12-09T16:17:00.458Z",
     "publishedAt": "2026-12-08T12:53:33.000Z",
     "runId": "b6ff8d89-cb5b-490d-affb-0347834edcf0"
   },
@@ -30,11 +313,15 @@
     "id": "833acb94-f3d1-4580-aa5d-a60637256645",
     "slug": "new-in-c-15-replacing-result-class-hierarchies-with-union-types",
     "title": "New in C# 15: Replacing result-Class hierarchies with union types",
-    "tldr": "C# 15 introduces union types: a closed set of types the compiler can check exhaustively. This post replaces an object-based shape calculator with a union, adds a generic result type for errors, and shows where unions fit, such as result handling, message processing, and null checks.",
-    "bodyHtml": "<p><strong>elmah.io blog:</strong> C# 15 introduces union types: a closed set of types the compiler can check exhaustively. This post replaces an object-based shape calculator with a union, adds a generic result type for errors, and shows where unions fit, such as result handling, message processing, and null checks.</p>",
+    "tldr": "C# 15 introduces union types in .NET 11, allowing developers to define closed sets of allowable types checked at compile time. The feature replaces inheritance hierarchies and untyped objects with exhaustive pattern matching.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Union types restrict values to an explicitly defined set of types, avoiding unhandled cases at runtime.</li><li>Switch expressions enforce compile-time exhaustiveness, alerting developers when a variant is omitted.</li><li>Unions can contain member methods and properties and can be declared as generic types to support result and error handling.</li><li>Developers can also declare unions using a struct decorated with a [Union] attribute implementing IUnion.</li></ul><h3>Why it matters</h3><p>Union types provide compile-time safety for error handling and domain modeling, eliminating defensive boilerplate and unhandled runtime exceptions.</p>",
     "tags": [
       "dotnet",
-      "aspnetcore"
+      "aspnetcore",
+      "c# 15",
+      ".net 11",
+      "union types",
+      "type safety"
     ],
     "sources": [
       {
@@ -48,9 +335,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-08T14:08:43.236Z",
-    "updatedAt": "2026-12-08T14:08:43.236Z",
+    "updatedAt": "2026-12-09T16:17:00.458Z",
     "publishedAt": "2026-12-08T10:18:15.000Z",
     "runId": "b6ff8d89-cb5b-490d-affb-0347834edcf0"
   },
@@ -58,11 +345,16 @@
     "id": "88ffc056-aa12-4464-8e64-3a8ccc7ff746",
     "slug": "add-semantic-search-to-jellyfin-with-the-net-ai-stack",
     "title": "Add semantic search to Jellyfin with the .NET AI stack",
-    "tldr": "Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin. The post Add semantic search to Jellyfin with the .NET AI stack appeared first on .NET Blog.",
-    "bodyHtml": "<p><strong>.NET Blog:</strong> Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin. The post Add semantic search to Jellyfin with the .NET AI stack appeared first on .NET Blog.</p>",
+    "tldr": "Jellyfin 12 supports custom discovery by pairing a lightweight server plugin with an external .NET 11 semantic search service. The service uses the .NET AI stack, PdfPig, and Qdrant to index and query text and scanned documents.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>A Jellyfin plugin offloads discovery queries and PDF ingestion to an independent ASP.NET Core minimal API service running .NET 11.</li><li>Microsoft.Extensions.DocumentExtraction and PdfPig parse structure and text from scanned PDFs without native text layers.</li><li>Embeddings and vector storage are handled via Microsoft.Extensions.VectorData and Qdrant.</li><li>.NET Aspire is used to orchestrate the Jellyfin server, Ollama, Qdrant, and the semantic discovery service with a single command.</li></ul><h3>Why it matters</h3><p>This architecture demonstrates how to integrate modern AI search workflows into host applications via isolated microservices without modifying core server runtimes.</p>",
     "tags": [
       "dotnet",
-      "csharp"
+      "csharp",
+      "jellyfin",
+      ".net 11",
+      ".net ai",
+      "vector search",
+      "aspire"
     ],
     "sources": [
       {
@@ -76,9 +368,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-08T14:08:43.236Z",
-    "updatedAt": "2026-12-08T14:08:43.236Z",
+    "updatedAt": "2026-12-09T16:17:00.458Z",
     "publishedAt": "2026-12-07T18:05:00.000Z",
     "runId": "b6ff8d89-cb5b-490d-affb-0347834edcf0"
   },
@@ -86,11 +378,16 @@
     "id": "3daf1a32-b83a-43ff-8374-ca687708fcd6",
     "slug": "rider-2026-3-1-is-here-unity-for-ai-agents-chrome-devtools-for-agents-and-suppor",
     "title": "Rider 2026.3.1 Is Here: Unity for AI Agents, Chrome DevTools for Agents, and Support for Unit Tests in Native Mode for WSL",
-    "tldr": "Rider 2026.3.1 is out! This update adds one-click Unity setup for AI agents, bundles Chrome DevTools Connect, and lets you run unit tests in lightweight Native mode for WSL. If you missed what came with Rider 2026.3, you can catch up by checking out the What’s New page, reading our Rider 2026.3 rel…",
-    "bodyHtml": "<p><strong>JetBrains .NET Blog:</strong> Rider 2026.3.1 is out! This update adds one-click Unity setup for AI agents, bundles Chrome DevTools Connect, and lets you run unit tests in lightweight Native mode for WSL. If you missed what came with Rider 2026.3, you can catch up by checking out the What’s New page, reading our Rider 2026.3 release post, or […]</p>",
+    "tldr": "JetBrains has released Rider 2026.3.1, adding one-click Unity setup for AI agents, bundled Chrome DevTools integration, and WSL native unit testing. The update also converts the Settings dialog into a non-modal window.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Rider automates Unity CLI, agent skills, and Pipeline package setup for Unity 6.0 LTS or later.</li><li>The bundled Chrome DevTools Connect plugin enables AI agents in JetBrains Air to test and inspect local web applications via headless Chrome.</li><li>The Settings dialog opens in a non-modal window with layer-aware save buttons, allowing IDE editing while preferences remain open.</li><li>Unit tests can now run in lightweight Native mode for Windows Subsystem for Linux (WSL).</li></ul><h3>Why it matters</h3><p>Rider 2026.3.1 expands agentic AI capabilities across game development and web debugging while improving IDE multitasking workflows.</p>",
     "tags": [
       "dotnet",
-      "rider"
+      "rider",
+      "jetbrains rider",
+      "unity",
+      "ai agents",
+      "wsl",
+      "chrome devtools"
     ],
     "sources": [
       {
@@ -104,9 +401,9 @@
     "relevance": 6,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-07T12:59:36.956Z",
-    "updatedAt": "2026-12-07T12:59:36.956Z",
+    "updatedAt": "2026-12-09T16:17:00.458Z",
     "publishedAt": "2026-12-07T11:21:19.000Z",
     "runId": "4e41d3b6-1439-43e4-9690-007ae8a52e93"
   },
@@ -114,10 +411,13 @@
     "id": "86f9f9a9-94cd-479c-8c6c-6fb7b5ec13a6",
     "slug": "the-five-most-wanted-features-on-vs-code-s-on-deck-list",
     "title": "The Five Most-Wanted Features on VS Code's 'On Deck' List",
-    "tldr": "An 11-year-old request for workbench font controls leads the list. Several runners-up already have features developers can use.",
-    "bodyHtml": "<p><strong>Visual Studio Magazine:</strong> An 11-year-old request for workbench font controls leads the list. Several runners-up already have features developers can use.</p>",
+    "tldr": "An 11-year-old request for workbench font controls currently leads the most-wanted features list on Visual Studio Code's 'On Deck' tracking board.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Workbench font controls represent the top requested item on the VS Code 'On Deck' list.</li><li>The request has remained open for 11 years.</li><li>Multiple runner-up requests on the list already have usable features implemented.</li></ul><h3>Why it matters</h3><p>The list highlights persistent community demand for deeper UI customization controls in Visual Studio Code.</p>",
     "tags": [
-      "dotnet"
+      "dotnet",
+      "vs code",
+      "tooling",
+      "developer experience"
     ],
     "sources": [
       {
@@ -131,9 +431,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-08T14:08:43.236Z",
-    "updatedAt": "2026-12-08T14:08:43.236Z",
+    "updatedAt": "2026-12-09T16:17:00.458Z",
     "publishedAt": "2026-12-07T08:00:00.000Z",
     "runId": "b6ff8d89-cb5b-490d-affb-0347834edcf0"
   },
@@ -141,11 +441,16 @@
     "id": "760d2ef9-ffbe-4430-8b87-dd7a3a01611f",
     "slug": "build-only-what-changed-in-your-net-monorepo",
     "title": "Build only what changed in your .NET monorepo",
-    "tldr": "each pipeline runs a quick check first and skips the rest if nothing relevant changed",
-    "bodyHtml": "<p><strong>C# Digest:</strong> each pipeline runs a quick check first and skips the rest if nothing relevant changed</p>",
+    "tldr": "C# Digest issue #637 highlights CI optimization for .NET monorepos, EF Core query performance patterns, and messaging bridge strategies. It also covers Visual Studio 2026 HTTP File Editor and Rider 2026.3 updates.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>The dotnet-affected utility checks project references to skip unchanged pipelines in .NET monorepos, reducing builds by more than 50%.</li><li>EF Core guidelines emphasize database-level filtering, projecting selected columns, cursor pagination, and bulk operations using ExecuteUpdate.</li><li>Direct messaging bridges connect disparate brokers without HTTP rewrites, requiring specialized retry strategies to handle broker outages.</li><li>Visual Studio 2026 includes built-in HTTP File Editor tooling supporting request chaining, variables, and Minimal API testing.</li></ul><h3>Why it matters</h3><p>These practices provide actionable patterns to reduce CI pipeline overhead, optimize database access, and simplify integration testing across .NET solutions.</p>",
     "tags": [
       "csharp",
-      "newsletter"
+      "newsletter",
+      ".net",
+      "monorepo",
+      "ef core",
+      "ci/cd",
+      "asp.net core"
     ],
     "sources": [
       {
@@ -159,9 +464,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-07T12:59:36.956Z",
-    "updatedAt": "2026-12-07T12:59:36.956Z",
+    "updatedAt": "2026-12-09T16:17:00.458Z",
     "publishedAt": "2026-12-06T19:35:00.000Z",
     "runId": "4e41d3b6-1439-43e4-9690-007ae8a52e93"
   },
@@ -2055,168 +2360,6 @@
     "runId": "cf6978c2-6add-4d8f-aaf5-da5cdf22eec2"
   },
   {
-    "id": "47343706-3bb3-4c1f-a422-5717fa906a0c",
-    "slug": "net-11-updates",
-    "title": ".NET 11 updates",
-    "tldr": "Microsoft has released .NET 11, introducing language, runtime, and framework enhancements across the ecosystem. Highlights include C# 15 union types, CoreCLR becoming the default runtime for .NET MAUI, and built-in AI development tools.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Language and SDK additions include C# 15 union types, post-quantum cryptography, and faster developer tooling.</li><li>.NET MAUI transitions to CoreCLR as its default runtime.</li><li>ASP.NET Core gains asynchronous validation, OpenAPI 3.2 support, and new AI tooling such as an MCP server template and agent-focused Blazor components.</li><li>Device-bound session credentials (DBSC) were pulled before release due to incompleteness and rescheduled for .NET 12.</li></ul><h3>Why it matters</h3><p>The release delivers core language additions like unions alongside major runtime transitions for MAUI, improving performance and modernizing AI application tooling across the .NET stack.</p>",
-    "tags": [
-      "dotnet",
-      "csharp",
-      "release",
-      ".net",
-      "c#",
-      "performance",
-      "security",
-      ".net 11",
-      "c# 15",
-      "cryptography"
-    ],
-    "sources": [
-      {
-        "sourceId": "612edc942ee0",
-        "siteName": "C# Digest",
-        "url": "https://csharpdigest.net/newsletters/2408-announcing-net-11",
-        "title": "Announcing .NET 11",
-        "publishedAt": "2026-11-15T19:35:00.000Z"
-      },
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/11/10/net-11-ships-with-csharp-15-unions-faster-tools-and-coreclr-for-maui.aspx",
-        "title": ".NET 11 Ships with C# 15 Unions, Faster Tools and CoreCLR for MAUI",
-        "publishedAt": "2026-11-10T19:01:00.000Z"
-      },
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0",
-        "title": ".NET 11.0 GA",
-        "publishedAt": "2026-11-10T17:30:20.000Z"
-      },
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-rc3",
-        "title": ".NET 11.0 RC 3",
-        "publishedAt": "2026-11-10T17:25:10.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
-        "title": "Announcing .NET 11",
-        "publishedAt": "2026-11-10T16:11:00.000Z"
-      },
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/10/26/microsoft-issues-out-of-band--net-security-fixes-including-new-net-11-rc.aspx",
-        "title": "Microsoft Issues Out-of-Band .NET Security Fixes, Including New .NET 11 RC",
-        "publishedAt": "2026-10-26T16:19:00.000Z"
-      },
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/10/14/net-11-rc2-adds-post-quantum-crypto-maui-csharp-ui-and-nuget-controls.aspx",
-        "title": ".NET 11 RC2 Adds Post-Quantum Crypto, .NET MAUI C# UI and NuGet Controls",
-        "publishedAt": "2026-10-14T18:01:00.000Z"
-      },
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-rc2",
-        "title": ".NET 11.0 RC 2",
-        "publishedAt": "2026-10-13T22:34:41.000Z"
-      },
-      {
-        "sourceId": "612edc942ee0",
-        "siteName": "C# Digest",
-        "url": "https://csharpdigest.net/newsletters/2368-performance-improvements-in-net-11",
-        "title": "Performance improvements in .NET 11",
-        "publishedAt": "2026-09-20T18:15:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/performance-improvements-in-net-11/",
-        "title": "Performance Improvements in .NET 11",
-        "publishedAt": "2026-09-15T12:00:00.000Z"
-      },
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/09/14/net-11-rc1-gets-go-live-support-ahead-of-november-launch.aspx",
-        "title": ".NET 11 RC1 Gets Go-Live Support Ahead of November Launch",
-        "publishedAt": "2026-09-14T17:13:00.000Z"
-      },
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-preview.7",
-        "title": ".NET 11 Preview 7",
-        "publishedAt": "2026-09-08T22:27:27.000Z"
-      },
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-rc.1",
-        "title": ".NET 11.0 RC 1",
-        "publishedAt": "2026-09-08T22:23:12.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/dotnet-11-rc-1/",
-        "title": "Announcing .NET 11 Release Candidate 1",
-        "publishedAt": "2026-09-08T21:30:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/explore-csharp-15/",
-        "title": "Explore new features available in C# 15 preview",
-        "publishedAt": "2026-08-24T17:00:00.000Z"
-      },
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/08/19/net-11-preview-7-turns-on-nativeaot-cli-and-msbuild-server-by-default.aspx",
-        "title": ".NET 11 Preview 7 Turns On NativeAOT CLI and MSBuild Server by Default",
-        "publishedAt": "2026-08-19T19:39:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/dotnet-11-preview-7/",
-        "title": ".NET 11 Preview 7 is now available!",
-        "publishedAt": "2026-08-11T18:30:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/coreclr-progress-and-mono-timeline-dotnet-maui/",
-        "title": "CoreCLR Progress and the Mono Timeline for .NET MAUI",
-        "publishedAt": "2026-07-14T18:30:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/dotnet-11-preview-6/",
-        "title": ".NET 11 Preview 6 is now available!",
-        "publishedAt": "2026-07-14T17:45:00.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-11-16T10:53:50.767Z",
-    "publishedAt": "2026-11-15T19:35:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
     "id": "3e6e4e61-7e52-46dd-8b31-c1ca12898e95",
     "slug": "ef-11-drops-a-redundant-join-from-split-queries",
     "title": "EF 11 Drops a Redundant Join From Split Queries",
@@ -2720,75 +2863,6 @@
     "updatedAt": "2026-11-11T10:37:44.751Z",
     "publishedAt": "2026-11-10T18:06:36.000Z",
     "runId": "e8db9072-5d3e-4c88-ba83-6f007ab6e491"
-  },
-  {
-    "id": "f018e524-b4e2-4921-8d83-eda97eebe8d9",
-    "slug": "net-10-updates",
-    "title": ".NET 10 updates",
-    "tldr": "Upgrades to .NET 10 present multiple runtime behavior changes across EF Core, SQLite, and ASP.NET Core that bypass compile-time detection. Meanwhile, early .NET 11 previews reveal styling limitations and new NuGet supply chain safeguards.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>.NET 8 and .NET 9 reach end of support on November 10, 2026, prompting migrations to .NET 10.</li><li>.NET 10 introduces silent breaking changes: altered EF Core collection translations, shifted SQLite timezone offset handling, and ASP.NET Core returning 401 instead of redirecting unauthenticated requests.</li><li>In .NET 11 previews, complex controls like DataGridView were pulled from Fluent styling due to broken pixel layouts.</li><li>Upcoming tooling allows NuGet to block packages younger than a designated age, and Roslyn adds analyzers to detect invalid AI-generated designer code.</li></ul><h3>Why it matters</h3><p>Developers migrating to .NET 10 cannot rely on compiler errors to detect regressions and must implement explicit behavioral testing before .NET 8 and 9 reach end of support.</p>",
-    "tags": [
-      "dotnet",
-      "release",
-      ".net",
-      ".net 10",
-      ".net 11",
-      "security",
-      "ef core",
-      "migration"
-    ],
-    "sources": [
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v10.0.15",
-        "title": ".NET 10.0.15",
-        "publishedAt": "2026-11-10T17:14:16.000Z"
-      },
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v10.0.14",
-        "title": ".NET 10.0.14",
-        "publishedAt": "2026-11-10T16:49:22.000Z"
-      },
-      {
-        "sourceId": "612edc942ee0",
-        "siteName": "C# Digest",
-        "url": "https://csharpdigest.net/newsletters/2389-upgrading-to-net-10",
-        "title": "Upgrading to .NET 10",
-        "publishedAt": "2026-10-18T18:15:00.000Z"
-      },
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v10.0.13",
-        "title": ".NET 10.0.13",
-        "publishedAt": "2026-10-13T22:24:29.000Z"
-      },
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v10.0.12",
-        "title": ".NET 10.0.12",
-        "publishedAt": "2026-09-08T22:13:26.000Z"
-      },
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v10.0.11",
-        "title": ".NET 10.0.11",
-        "publishedAt": "2026-08-11T21:37:34.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-11-11T10:37:44.751Z",
-    "publishedAt": "2026-11-10T17:14:16.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
   {
     "id": "f0cc618d-d85d-428c-980b-e9a0cf5e8cc8",
@@ -7875,6 +7949,39 @@
     "runId": "1a7ac32b-3a42-492a-84fb-4d9af6a48766"
   },
   {
+    "id": "0dce0ee8-d9fa-4370-aef8-a45e91ed7806",
+    "slug": "jetbrains-net-day-online-2026-watch-the-recordings",
+    "title": "JetBrains .NET Day Online 2026: Watch the Recordings",
+    "tldr": "JetBrains published session recordings from .NET Day Online 2026, focusing on AI agent integration, Native AOT compilation, and software architecture. Topics include the JetBrains Air framework, C# interceptors, and Model Context Protocol servers.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>The keynote presented JetBrains Air in Rider, demonstrating profiling and debugging skills that improved agent task accuracy from 4.7 to 8.1 out of 10.</li><li>Technical sessions addressed C# interceptors for reflection-free Native AOT compilation and enterprise messaging patterns like Outbox and Saga.</li><li>Presenters introduced the C# MCP SDK alongside Microsoft's open-source SQL MCP Server for controlled LLM database access.</li><li>Security sessions demonstrated code injection risks and software supply chain attack surfaces across .NET, NuGet, and MSBuild.</li></ul><h3>Why it matters</h3><p>The sessions offer technical guidance on incorporating AI agents into development environments, securing dependencies, and optimizing code for Native AOT.</p>",
+    "tags": [
+      ".net",
+      "jetbrains",
+      "conference",
+      "video",
+      "ai agents",
+      "native aot",
+      "mcp"
+    ],
+    "sources": [
+      {
+        "sourceId": "b2ecdce82e12",
+        "siteName": "JetBrains .NET Blog",
+        "url": "https://blog.jetbrains.com/dotnet/2026/10/19/jetbrains-dotnet-day-online-2026-watch-the-recordings/",
+        "title": "JetBrains .NET Day Online 2026: Watch the Recordings",
+        "publishedAt": "2026-10-19T08:00:00.000Z"
+      }
+    ],
+    "relevance": 4,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-09T16:17:00.458Z",
+    "updatedAt": "2026-12-09T16:17:00.458Z",
+    "publishedAt": "2026-10-19T08:00:00.000Z",
+    "runId": "799a35bd-1af1-47d7-aa3a-4f7d651cad09"
+  },
+  {
     "id": "d3b09e97-aba0-4457-af60-f28ef7f7ed9f",
     "slug": "22-3-0-next-2",
     "title": "Angular CLI 22.3.0-next.2",
@@ -12049,11 +12156,16 @@
     "id": "3075c81c-7bb4-4933-9357-4e7033e60ded",
     "slug": "use-aspire-to-implement-and-deploy-the-bff-security-architecture",
     "title": "Use Aspire to implement and deploy the BFF security architecture",
-    "tldr": "This blog demonstrates how to use Aspire to set up a solution for developing and deploying an ASP.NET Core web application with Auth0 as the identity provider and a downstream API. The application uses Angular for the frontend and is secured using a Backend-for-Frontend (BFF) architecture. Code: ht…",
-    "bodyHtml": "<p><strong>Damien Bowden:</strong> This blog demonstrates how to use Aspire to set up a solution for developing and deploying an ASP.NET Core web application with Auth0 as the identity provider and a downstream API. The application uses Angular for the frontend and is secured using a Backend-for-Frontend (BFF) architecture. Code: https://github.com/damienbod/Auth0BffDpopApi Blogs in this series Implement BFF using […]</p>",
+    "tldr": "A guide outlines implementing a Backend-for-Frontend (BFF) security architecture using .NET Aspire, ASP.NET Core, and Angular. The setup secures downstream APIs with Auth0 and manages reverse proxy routing through YARP.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>.NET Aspire's AppHost is used to declare container links, routing paths, and environment settings in C# code for both local and production environments.</li><li>YARP is configured in code via Aspire to manage reverse proxy routing across the frontend and downstream APIs.</li><li>The Angular frontend is integrated for local development using the AddJavaScriptApp method.</li><li>Auth0 configuration relies on app.settings, with an identified limitation on user info endpoints when using DPoP client assertions.</li></ul><h3>Why it matters</h3><p>.NET Aspire reduces orchestration complexity when configuring secure BFF architectures, reverse proxies, and third-party authentication in multi-project applications.</p>",
     "tags": [
       "aspnetcore",
-      "security"
+      "security",
+      ".net aspire",
+      "bff",
+      "angular",
+      "auth0",
+      "yarp"
     ],
     "sources": [
       {
@@ -12067,9 +12179,9 @@
     "relevance": 6,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-08T14:08:43.236Z",
-    "updatedAt": "2026-12-08T14:08:43.236Z",
+    "updatedAt": "2026-12-09T16:17:00.458Z",
     "publishedAt": "2026-08-17T05:29:56.000Z",
     "runId": "b6ff8d89-cb5b-490d-affb-0347834edcf0"
   },
@@ -12387,137 +12499,6 @@
     "createdAt": "2026-10-24T17:34:52.694Z",
     "updatedAt": "2026-10-24T17:34:52.694Z",
     "publishedAt": "2026-08-11T17:05:31.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "9dfad225-367b-422d-a245-85a7b86d151c",
-    "slug": "solving-bugs-with-elmah-io-and-claude-code-a-real-life-example",
-    "title": "Solving bugs with elmah.io and Claude Code - a real-life example",
-    "tldr": "Integrating elmah.io with Claude Code via the Model Context Protocol (MCP) enables developers to investigate and fix production errors directly from the terminal using automated context sharing.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>The elmah.io MCP server links AI tools securely to monitoring data using standard OAuth authentication flows.</li><li>Claude Code accesses live error metrics, stack traces, and heartbeats directly without manual copy-pasting.</li><li>Combining error logs with codebase context allows AI assistants to locate failing lines and implement fixes efficiently.</li></ul><h3>Why it matters</h3><p>MCP integrations bridge production monitoring and local development workflows, accelerating root-cause analysis and bug remediation.</p>",
-    "tags": [
-      "claude",
-      "debugging",
-      "mcp",
-      "tooling",
-      "ai",
-      "monitoring",
-      "development"
-    ],
-    "sources": [
-      {
-        "sourceId": "4ed3c18fe2b2",
-        "siteName": "elmah.io blog",
-        "url": "https://blog.elmah.io/solving-bugs-with-elmah-io-and-claude-code-a-real-life-example/",
-        "title": "Solving bugs with elmah.io and Claude Code - a real-life example",
-        "publishedAt": "2026-08-11T07:45:20.000Z"
-      }
-    ],
-    "relevance": 5,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-11T07:45:20.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "2cefc86a-286c-4aac-8f58-878dc7a59788",
-    "slug": "lazy-loading-services-in-angular-22",
-    "title": "Lazy Loading Services in Angular 22",
-    "tldr": "Angular 22 introduces injectAsync to allow on-demand, lazy loading of root services without manual import boilerplate. Services must be self-provided and can optionally leverage prefetching during idle browser time.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Previously, services provided in root were bundled into the main bundle even if rarely used; workarounds required manual dynamic import() calls.</li><li>injectAsync from @angular/core is invoked in a field initializer and returns a function that resolves the lazily loaded service instance.</li><li>The loaded service must be auto-provided using @Injectable({ providedIn: 'root' }) or the @Service() decorator introduced in Angular 22.</li><li>An optional prefetch parameter allows downloading code ahead of time, such as during browser idle phases using onIdle.</li></ul><h3>Why it matters</h3><p>injectAsync reduces initial application bundle sizes by deferring the download and instantiation of heavy services until they are needed.</p>",
-    "tags": [
-      "angular",
-      "community",
-      "angular 22",
-      "performance",
-      "lazy loading"
-    ],
-    "sources": [
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/lazy-loading-services-in-angular-22/",
-        "title": "Lazy Loading Services in Angular 22",
-        "publishedAt": "2026-08-11T00:00:00.000Z"
-      }
-    ],
-    "relevance": 5,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-26T08:44:24.936Z",
-    "updatedAt": "2026-10-26T08:44:24.936Z",
-    "publishedAt": "2026-08-11T00:00:00.000Z",
-    "runId": "70dc8a98-8b0e-4a27-9dda-5a0b2560802b"
-  },
-  {
-    "id": "0beff31d-35b4-4d01-8dff-eecb50c915d8",
-    "slug": "microsoft-study-shows-just-how-agentic-github-copilot-has-become",
-    "title": "Microsoft Study Shows Just How 'Agentic' GitHub Copilot Has Become",
-    "tldr": "Production telemetry reveals that the vast majority of LLM calls in GitHub Copilot are initiated autonomously by agents rather than users, often triggering extensive retry loops upon failure.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Eighty-seven percent of LLM calls are initiated by the agent itself following a developer turn.</li><li>Failures in agent execution frequently trigger lengthy autonomous retry loops.</li></ul><h3>Why it matters</h3><p>Highlighting agent autonomy underscores the shift toward self-correcting development workflows and higher autonomous token consumption in production environments.</p>",
-    "tags": [
-      "copilot",
-      "ai",
-      "research",
-      "github copilot",
-      "telemetry"
-    ],
-    "sources": [
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/08/10/microsoft-study-shows-just-how-agentic-github-copilot-has-become.aspx",
-        "title": "Microsoft Study Shows Just How 'Agentic' GitHub Copilot Has Become",
-        "publishedAt": "2026-08-10T19:32:00.000Z"
-      }
-    ],
-    "relevance": 5,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-10T19:32:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "3571f993-3f5c-46fc-84bf-259c66bd956c",
-    "slug": "jetbrains-net-day-online-2026-watch-the-recordings",
-    "title": "JetBrains .NET Day Online 2026: Watch the Recordings",
-    "tldr": "All session recordings from the JetBrains .NET Day Online 2026 event held on October 7 are now publicly available on YouTube.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Event took place on October 7, 2026.</li><li>Full playlist of livestream sessions is published on YouTube.</li></ul><h3>Why it matters</h3><p>Provides .NET developers free access to community technical talks and expert presentations from the conference.</p>",
-    "tags": [
-      ".net",
-      "jetbrains",
-      "conference"
-    ],
-    "sources": [
-      {
-        "sourceId": "b2ecdce82e12",
-        "siteName": "JetBrains .NET Blog",
-        "url": "https://blog.jetbrains.com/dotnet/2026/10/19/jetbrains-dotnet-day-online-2026-watch-the-recordings/",
-        "title": "JetBrains .NET Day Online 2026: Watch the Recordings",
-        "publishedAt": "2026-10-19T08:00:00.000Z"
-      },
-      {
-        "sourceId": "b2ecdce82e12",
-        "siteName": "JetBrains .NET Blog",
-        "url": "https://blog.jetbrains.com/dotnet/2026/08/10/jetbrains-dotnet-day-online-2026-save-the-date-and-submit-a-talk/",
-        "title": "JetBrains .NET Day Online 2026: Register Now",
-        "publishedAt": "2026-08-10T16:59:28.000Z"
-      }
-    ],
-    "relevance": 3,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-10T16:59:28.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
