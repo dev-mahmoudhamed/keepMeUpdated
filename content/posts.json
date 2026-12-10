@@ -1,5 +1,533 @@
 [
   {
+    "id": "963a84b1-dcef-4d28-bd49-8385fc4a6e1d",
+    "slug": "angular-components-22-updates",
+    "title": "Angular components 22 updates",
+    "tldr": "Angular Components released version 22.4.0-next.0 alongside maintenance releases across 22.3.x and 22.2.x.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Version 22.4.0-next.0 is released alongside 22.3.x and 22.2.x maintenance patches.</li><li>Updates include bug fixes across Angular Material, CDK, and ARIA support.</li></ul><h3>Why it matters</h3><p>Keeps Angular UI libraries stable and accessible across supported release lines.</p>",
+    "tags": [
+      "angular",
+      "material",
+      "release",
+      "angular components",
+      "angular material",
+      "accessibility",
+      "material design",
+      "aria",
+      "frontend",
+      "cdk"
+    ],
+    "sources": [
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.2",
+        "title": "Angular components 22.4.0-next.2",
+        "publishedAt": "2026-12-10T12:32:14.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.3",
+        "title": "Angular components 22.3.3",
+        "publishedAt": "2026-12-10T12:27:59.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.1",
+        "title": "Angular components 22.4.0-next.1",
+        "publishedAt": "2026-12-02T09:55:55.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.2",
+        "title": "Angular components 22.3.2",
+        "publishedAt": "2026-12-02T09:48:13.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.1",
+        "title": "Angular components v22.3.1",
+        "publishedAt": "2026-11-25T13:18:24.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.0",
+        "title": "Angular components 22.4.0-next.0",
+        "publishedAt": "2026-11-18T09:39:45.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0",
+        "title": "Angular components 22.3.0",
+        "publishedAt": "2026-11-18T09:35:47.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-rc.0",
+        "title": "Angular components 22.3.0-rc.0",
+        "publishedAt": "2026-11-11T11:19:52.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.7",
+        "title": "Angular components 22.2.7",
+        "publishedAt": "2026-11-11T11:16:03.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.5",
+        "title": "Angular components 22.3.0-next.5",
+        "publishedAt": "2026-11-04T12:23:08.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.6",
+        "title": "Angular components 22.2.6",
+        "publishedAt": "2026-11-04T11:58:40.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.4",
+        "title": "Angular components 22.3.0-next.4",
+        "publishedAt": "2026-10-28T17:44:49.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.5",
+        "title": "Angular components 22.2.5",
+        "publishedAt": "2026-10-28T17:38:26.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.3",
+        "title": "Angular components 22.3.0-next.3",
+        "publishedAt": "2026-10-21T10:01:13.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.4",
+        "title": "Angular components 22.2.4",
+        "publishedAt": "2026-10-21T09:49:03.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.2",
+        "title": "Angular components 22.3.0-next.2",
+        "publishedAt": "2026-10-14T15:24:48.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.3",
+        "title": "Angular components 22.2.3",
+        "publishedAt": "2026-10-14T15:07:56.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.1",
+        "title": "Angular components 22.3.0-next.1",
+        "publishedAt": "2026-10-07T16:24:46.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.2",
+        "title": "Angular components 22.2.2",
+        "publishedAt": "2026-10-07T14:59:58.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.0",
+        "title": "Angular components 22.3.0-next.0",
+        "publishedAt": "2026-09-30T08:15:20.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.1",
+        "title": "Angular components 22.2.1",
+        "publishedAt": "2026-09-30T08:07:47.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.0",
+        "title": "Angular components 22.2.0",
+        "publishedAt": "2026-09-23T12:12:09.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.1.8",
+        "title": "Angular components 22.1.8",
+        "publishedAt": "2026-09-23T12:03:55.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-10-24T17:34:52.694Z",
+    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "publishedAt": "2026-12-10T12:32:14.000Z",
+    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
+  },
+  {
+    "id": "21636411-4af1-4385-804b-f77387875b7c",
+    "slug": "angular-22-updates",
+    "title": "Angular 22 updates",
+    "tldr": "Angular 22.3.0 has been released with updates to the compiler, routing, and template checks.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Introduces a performance-oriented Rust compiler.</li><li>Adds router error boundaries.</li><li>Implements stricter template diagnostics.</li></ul><h3>Why it matters</h3><p>The introduction of a Rust compiler and router error boundaries aims to improve build performance and runtime fault handling in Angular applications.</p>",
+    "tags": [
+      "angular",
+      "architecture",
+      "web development",
+      "frontend",
+      "angular 22",
+      "error boundaries",
+      "router resources",
+      "javascript",
+      "typescript",
+      "compilers"
+    ],
+    "sources": [
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.4.0-next.1",
+        "title": "Angular 22.4.0-next.1",
+        "publishedAt": "2026-12-10T00:23:05.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.3",
+        "title": "Angular 22.3.3",
+        "publishedAt": "2026-12-09T23:46:34.000Z"
+      },
+      {
+        "sourceId": "56e621a08449",
+        "siteName": "Angular Training Blog",
+        "url": "https://blog.angulartraining.com/whats-new-in-angular-22-3-5ce5b645977d?source=rss----8725e60f0d54---4",
+        "title": "What’s new in Angular 22.3?",
+        "publishedAt": "2026-12-03T10:33:43.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.4.0-next.0",
+        "title": "Angular 22.4.0-next.0",
+        "publishedAt": "2026-12-01T22:10:48.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.2",
+        "title": "Angular 22.3.2",
+        "publishedAt": "2026-12-01T22:05:31.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.1",
+        "title": "Angular 22.3.1",
+        "publishedAt": "2026-11-25T18:37:21.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.0",
+        "title": "Angular 22.3.0",
+        "publishedAt": "2026-11-18T19:26:45.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.2.7",
+        "title": "Angular 22.2.7",
+        "publishedAt": "2026-11-18T19:14:30.000Z"
+      },
+      {
+        "sourceId": "73a4e84eff6d",
+        "siteName": "Ninja Squad",
+        "url": "https://blog.ninja-squad.com/2026/11/18/what-is-new-angular-22.3",
+        "title": "What's new in Angular 22.3?",
+        "publishedAt": "2026-11-18T00:00:00.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-rc.0",
+        "title": "Angular 22.3.0-rc.0",
+        "publishedAt": "2026-11-12T00:07:41.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.2.6",
+        "title": "Angular 22.2.6",
+        "publishedAt": "2026-11-12T00:01:30.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.2.5",
+        "title": "Angular 22.2.5",
+        "publishedAt": "2026-11-06T19:37:09.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-next.4",
+        "title": "Angular 22.3.0-next.4",
+        "publishedAt": "2026-11-05T23:00:46.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-next.3",
+        "title": "Angular 22.3.0-next.3",
+        "publishedAt": "2026-10-29T17:51:29.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.2.4",
+        "title": "Angular 22.2.4",
+        "publishedAt": "2026-10-29T17:41:23.000Z"
+      },
+      {
+        "sourceId": "6b4f9823bf00",
+        "siteName": "Angular Architects",
+        "url": "https://www.angulararchitects.io/en/blog/angular-22-2-error-boundaries-router-resources-and-more/",
+        "title": "Angular 22.2: Error Boundaries, Router Resources, and More",
+        "publishedAt": "2026-09-28T15:45:57.000Z"
+      },
+      {
+        "sourceId": "17470cea5951",
+        "siteName": "Angular in Depth",
+        "url": "https://angularindepth.com/article/angular-22-2-error-boundaries-router-resources-and-more/",
+        "title": "Angular 22.2: Error Boundaries, Router Resources, and More",
+        "publishedAt": "2026-09-28T00:00:00.000Z"
+      },
+      {
+        "sourceId": "73a4e84eff6d",
+        "siteName": "Ninja Squad",
+        "url": "https://blog.ninja-squad.com/2026/09/23/what-is-new-angular-22.2",
+        "title": "What's new in Angular 22.2?",
+        "publishedAt": "2026-09-23T00:00:00.000Z"
+      },
+      {
+        "sourceId": "56e621a08449",
+        "siteName": "Angular Training Blog",
+        "url": "https://blog.angulartraining.com/whats-new-in-angular-22-1-9468b36d8d55?source=rss----8725e60f0d54---4",
+        "title": "What’s new in Angular 22.1?",
+        "publishedAt": "2026-08-21T13:16:57.000Z"
+      },
+      {
+        "sourceId": "73a4e84eff6d",
+        "siteName": "Ninja Squad",
+        "url": "https://blog.ninja-squad.com/2026/07/29/what-is-new-angular-22.1",
+        "title": "What's new in Angular 22.1?",
+        "publishedAt": "2026-07-29T00:00:00.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-10-24T17:34:52.694Z",
+    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "publishedAt": "2026-12-10T00:23:05.000Z",
+    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
+  },
+  {
+    "id": "395344e6-cb96-4494-91ac-a6b8b61c4ef0",
+    "slug": "zone-js-0-16-4",
+    "title": "zone.js-0.16.4",
+    "tldr": "release: cut the zone.js-0.16.4 release (#72411)",
+    "bodyHtml": "<p><strong>Angular releases:</strong> release: cut the zone.js-0.16.4 release (#72411)</p>",
+    "tags": [
+      "angular",
+      "release"
+    ],
+    "sources": [
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/zone.js-0.16.4",
+        "title": "zone.js-0.16.4",
+        "publishedAt": "2026-12-09T22:51:05.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-10T17:55:34.224Z",
+    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "publishedAt": "2026-12-09T22:51:05.000Z",
+    "runId": "8e75bdf6-a270-4732-b8d0-edadfac01163"
+  },
+  {
+    "id": "f0d4a3d6-0970-4f2c-b6d7-987345e346c8",
+    "slug": "angular-cli-22-2-4-released",
+    "title": "Angular CLI 22 updates",
+    "tldr": "Angular CLI releases in the v22 line introduce deprecations across build schematics and packaging tools. The project plans to require Vitest for new projects and transition library builds to a new builder.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>The testRunner option in application, library, and ng-new schematics is deprecated.</li><li>Future Angular CLI releases will configure new projects exclusively with Vitest.</li><li>The @angular/build:ng-packagr builder and its programmatic APIs are deprecated in favor of @angular/build:library.</li></ul><h3>Why it matters</h3><p>Developers creating new Angular applications or maintaining reusable libraries must prepare their toolchains for Vitest and migrate build setups to @angular/build:library ahead of future major releases.</p>",
+    "tags": [
+      "angular",
+      "angular cli",
+      "typescript",
+      "frontend",
+      "cli",
+      "release",
+      "tooling",
+      "javascript",
+      "vitest",
+      "build tools"
+    ],
+    "sources": [
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.1",
+        "title": "Angular CLI 22.3.1",
+        "publishedAt": "2026-12-09T20:31:47.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0",
+        "title": "Angular CLI 22.3.0",
+        "publishedAt": "2026-11-19T00:39:02.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.8",
+        "title": "Angular CLI 22.2.8",
+        "publishedAt": "2026-11-18T21:07:50.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-rc.0",
+        "title": "Angular CLI 22.3.0-rc.0",
+        "publishedAt": "2026-11-12T14:03:01.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.7",
+        "title": "Angular CLI 22.2.7",
+        "publishedAt": "2026-11-12T13:32:42.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.5",
+        "title": "Angular CLI 22.3.0-next.5",
+        "publishedAt": "2026-11-05T00:11:35.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.6",
+        "title": "Angular CLI 22.2.6",
+        "publishedAt": "2026-11-04T22:41:48.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.4",
+        "title": "Angular CLI 22.3.0-next.4",
+        "publishedAt": "2026-10-28T10:05:41.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.5",
+        "title": "Angular CLI 22.2.5",
+        "publishedAt": "2026-10-28T10:00:30.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.4",
+        "title": "Angular CLI 22.2.4",
+        "publishedAt": "2026-10-22T13:38:22.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.1",
+        "title": "Angular CLI 22.3.0-next.1",
+        "publishedAt": "2026-10-07T07:14:29.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.2",
+        "title": "Angular CLI 22.2.2",
+        "publishedAt": "2026-10-07T07:10:57.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-10-23T08:25:16.497Z",
+    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "publishedAt": "2026-12-09T20:31:47.000Z",
+    "runId": "1a7ac32b-3a42-492a-84fb-4d9af6a48766"
+  },
+  {
+    "id": "96379edb-aa1d-4d0a-b2b5-4b72f0b850d1",
+    "slug": "serve-open-models-with-vllm-net-and-aspire",
+    "title": "Serve open models with vLLM, .NET, and Aspire",
+    "tldr": "Learn what vLLM is, run open models in a .NET AI chat app with Aspire, read scanned PDFs with a vision-language model, and deploy it all to Azure Container Apps serverless GPUs. The post Serve open models with vLLM, .NET, and Aspire appeared first on .NET Blog.",
+    "bodyHtml": "<p><strong>.NET Blog:</strong> Learn what vLLM is, run open models in a .NET AI chat app with Aspire, read scanned PDFs with a vision-language model, and deploy it all to Azure Container Apps serverless GPUs. The post Serve open models with vLLM, .NET, and Aspire appeared first on .NET Blog.</p>",
+    "tags": [
+      "dotnet",
+      "csharp"
+    ],
+    "sources": [
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
+        "title": "Serve open models with vLLM, .NET, and Aspire",
+        "publishedAt": "2026-12-09T18:05:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-10T17:55:34.224Z",
+    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "publishedAt": "2026-12-09T18:05:00.000Z",
+    "runId": "8e75bdf6-a270-4732-b8d0-edadfac01163"
+  },
+  {
     "id": "47343706-3bb3-4c1f-a422-5717fa906a0c",
     "slug": "net-11-updates",
     "title": ".NET 11 updates",
@@ -719,161 +1247,6 @@
     "runId": "eafb7c64-3335-48d7-848c-64e2752083d0"
   },
   {
-    "id": "21636411-4af1-4385-804b-f77387875b7c",
-    "slug": "angular-22-updates",
-    "title": "Angular 22 updates",
-    "tldr": "Angular 22.3.0 has been released with updates to the compiler, routing, and template checks.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Introduces a performance-oriented Rust compiler.</li><li>Adds router error boundaries.</li><li>Implements stricter template diagnostics.</li></ul><h3>Why it matters</h3><p>The introduction of a Rust compiler and router error boundaries aims to improve build performance and runtime fault handling in Angular applications.</p>",
-    "tags": [
-      "angular",
-      "architecture",
-      "web development",
-      "frontend",
-      "angular 22",
-      "error boundaries",
-      "router resources",
-      "javascript",
-      "typescript",
-      "compilers"
-    ],
-    "sources": [
-      {
-        "sourceId": "56e621a08449",
-        "siteName": "Angular Training Blog",
-        "url": "https://blog.angulartraining.com/whats-new-in-angular-22-3-5ce5b645977d?source=rss----8725e60f0d54---4",
-        "title": "What’s new in Angular 22.3?",
-        "publishedAt": "2026-12-03T10:33:43.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.4.0-next.0",
-        "title": "Angular 22.4.0-next.0",
-        "publishedAt": "2026-12-01T22:10:48.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.2",
-        "title": "Angular 22.3.2",
-        "publishedAt": "2026-12-01T22:05:31.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.1",
-        "title": "Angular 22.3.1",
-        "publishedAt": "2026-11-25T18:37:21.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.0",
-        "title": "Angular 22.3.0",
-        "publishedAt": "2026-11-18T19:26:45.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.2.7",
-        "title": "Angular 22.2.7",
-        "publishedAt": "2026-11-18T19:14:30.000Z"
-      },
-      {
-        "sourceId": "73a4e84eff6d",
-        "siteName": "Ninja Squad",
-        "url": "https://blog.ninja-squad.com/2026/11/18/what-is-new-angular-22.3",
-        "title": "What's new in Angular 22.3?",
-        "publishedAt": "2026-11-18T00:00:00.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-rc.0",
-        "title": "Angular 22.3.0-rc.0",
-        "publishedAt": "2026-11-12T00:07:41.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.2.6",
-        "title": "Angular 22.2.6",
-        "publishedAt": "2026-11-12T00:01:30.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.2.5",
-        "title": "Angular 22.2.5",
-        "publishedAt": "2026-11-06T19:37:09.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-next.4",
-        "title": "Angular 22.3.0-next.4",
-        "publishedAt": "2026-11-05T23:00:46.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-next.3",
-        "title": "Angular 22.3.0-next.3",
-        "publishedAt": "2026-10-29T17:51:29.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.2.4",
-        "title": "Angular 22.2.4",
-        "publishedAt": "2026-10-29T17:41:23.000Z"
-      },
-      {
-        "sourceId": "6b4f9823bf00",
-        "siteName": "Angular Architects",
-        "url": "https://www.angulararchitects.io/en/blog/angular-22-2-error-boundaries-router-resources-and-more/",
-        "title": "Angular 22.2: Error Boundaries, Router Resources, and More",
-        "publishedAt": "2026-09-28T15:45:57.000Z"
-      },
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/angular-22-2-error-boundaries-router-resources-and-more/",
-        "title": "Angular 22.2: Error Boundaries, Router Resources, and More",
-        "publishedAt": "2026-09-28T00:00:00.000Z"
-      },
-      {
-        "sourceId": "73a4e84eff6d",
-        "siteName": "Ninja Squad",
-        "url": "https://blog.ninja-squad.com/2026/09/23/what-is-new-angular-22.2",
-        "title": "What's new in Angular 22.2?",
-        "publishedAt": "2026-09-23T00:00:00.000Z"
-      },
-      {
-        "sourceId": "56e621a08449",
-        "siteName": "Angular Training Blog",
-        "url": "https://blog.angulartraining.com/whats-new-in-angular-22-1-9468b36d8d55?source=rss----8725e60f0d54---4",
-        "title": "What’s new in Angular 22.1?",
-        "publishedAt": "2026-08-21T13:16:57.000Z"
-      },
-      {
-        "sourceId": "73a4e84eff6d",
-        "siteName": "Ninja Squad",
-        "url": "https://blog.ninja-squad.com/2026/07/29/what-is-new-angular-22.1",
-        "title": "What's new in Angular 22.1?",
-        "publishedAt": "2026-07-29T00:00:00.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-12-04T04:04:02.871Z",
-    "publishedAt": "2026-12-03T10:33:43.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
     "id": "7e8377c1-bbd3-4aca-8da2-8a17358f0d74",
     "slug": "angular-20-updates",
     "title": "Angular 20 updates",
@@ -976,182 +1349,6 @@
     "updatedAt": "2026-12-04T04:04:02.871Z",
     "publishedAt": "2026-12-02T13:00:40.000Z",
     "runId": "cc9bbf59-a06a-4d04-86dd-0e8cf57777cc"
-  },
-  {
-    "id": "963a84b1-dcef-4d28-bd49-8385fc4a6e1d",
-    "slug": "angular-components-22-updates",
-    "title": "Angular components 22 updates",
-    "tldr": "Angular Components released version 22.4.0-next.0 alongside maintenance releases across 22.3.x and 22.2.x.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Version 22.4.0-next.0 is released alongside 22.3.x and 22.2.x maintenance patches.</li><li>Updates include bug fixes across Angular Material, CDK, and ARIA support.</li></ul><h3>Why it matters</h3><p>Keeps Angular UI libraries stable and accessible across supported release lines.</p>",
-    "tags": [
-      "angular",
-      "material",
-      "release",
-      "angular components",
-      "angular material",
-      "accessibility",
-      "material design",
-      "aria",
-      "frontend",
-      "cdk"
-    ],
-    "sources": [
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.1",
-        "title": "Angular components 22.4.0-next.1",
-        "publishedAt": "2026-12-02T09:55:55.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.2",
-        "title": "Angular components 22.3.2",
-        "publishedAt": "2026-12-02T09:48:13.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.1",
-        "title": "Angular components v22.3.1",
-        "publishedAt": "2026-11-25T13:18:24.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.0",
-        "title": "Angular components 22.4.0-next.0",
-        "publishedAt": "2026-11-18T09:39:45.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0",
-        "title": "Angular components 22.3.0",
-        "publishedAt": "2026-11-18T09:35:47.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-rc.0",
-        "title": "Angular components 22.3.0-rc.0",
-        "publishedAt": "2026-11-11T11:19:52.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.7",
-        "title": "Angular components 22.2.7",
-        "publishedAt": "2026-11-11T11:16:03.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.5",
-        "title": "Angular components 22.3.0-next.5",
-        "publishedAt": "2026-11-04T12:23:08.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.6",
-        "title": "Angular components 22.2.6",
-        "publishedAt": "2026-11-04T11:58:40.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.4",
-        "title": "Angular components 22.3.0-next.4",
-        "publishedAt": "2026-10-28T17:44:49.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.5",
-        "title": "Angular components 22.2.5",
-        "publishedAt": "2026-10-28T17:38:26.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.3",
-        "title": "Angular components 22.3.0-next.3",
-        "publishedAt": "2026-10-21T10:01:13.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.4",
-        "title": "Angular components 22.2.4",
-        "publishedAt": "2026-10-21T09:49:03.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.2",
-        "title": "Angular components 22.3.0-next.2",
-        "publishedAt": "2026-10-14T15:24:48.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.3",
-        "title": "Angular components 22.2.3",
-        "publishedAt": "2026-10-14T15:07:56.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.1",
-        "title": "Angular components 22.3.0-next.1",
-        "publishedAt": "2026-10-07T16:24:46.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.2",
-        "title": "Angular components 22.2.2",
-        "publishedAt": "2026-10-07T14:59:58.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.0",
-        "title": "Angular components 22.3.0-next.0",
-        "publishedAt": "2026-09-30T08:15:20.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.1",
-        "title": "Angular components 22.2.1",
-        "publishedAt": "2026-09-30T08:07:47.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.0",
-        "title": "Angular components 22.2.0",
-        "publishedAt": "2026-09-23T12:12:09.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.1.8",
-        "title": "Angular components 22.1.8",
-        "publishedAt": "2026-09-23T12:03:55.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-12-04T04:04:02.871Z",
-    "publishedAt": "2026-12-02T09:55:55.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
   {
     "id": "5330e299-d8df-4297-975c-cbda8327895a",
@@ -2031,112 +2228,6 @@
     "updatedAt": "2026-11-19T11:24:02.296Z",
     "publishedAt": "2026-11-19T09:00:00.000Z",
     "runId": "56bca345-c3e9-40d1-b1e8-fbdaa8e0780b"
-  },
-  {
-    "id": "f0d4a3d6-0970-4f2c-b6d7-987345e346c8",
-    "slug": "angular-cli-22-2-4-released",
-    "title": "Angular CLI 22 updates",
-    "tldr": "Angular CLI releases in the v22 line introduce deprecations across build schematics and packaging tools. The project plans to require Vitest for new projects and transition library builds to a new builder.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>The testRunner option in application, library, and ng-new schematics is deprecated.</li><li>Future Angular CLI releases will configure new projects exclusively with Vitest.</li><li>The @angular/build:ng-packagr builder and its programmatic APIs are deprecated in favor of @angular/build:library.</li></ul><h3>Why it matters</h3><p>Developers creating new Angular applications or maintaining reusable libraries must prepare their toolchains for Vitest and migrate build setups to @angular/build:library ahead of future major releases.</p>",
-    "tags": [
-      "angular",
-      "angular cli",
-      "typescript",
-      "frontend",
-      "cli",
-      "release",
-      "tooling",
-      "javascript",
-      "vitest",
-      "build tools"
-    ],
-    "sources": [
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0",
-        "title": "Angular CLI 22.3.0",
-        "publishedAt": "2026-11-19T00:39:02.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.8",
-        "title": "Angular CLI 22.2.8",
-        "publishedAt": "2026-11-18T21:07:50.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-rc.0",
-        "title": "Angular CLI 22.3.0-rc.0",
-        "publishedAt": "2026-11-12T14:03:01.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.7",
-        "title": "Angular CLI 22.2.7",
-        "publishedAt": "2026-11-12T13:32:42.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.5",
-        "title": "Angular CLI 22.3.0-next.5",
-        "publishedAt": "2026-11-05T00:11:35.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.6",
-        "title": "Angular CLI 22.2.6",
-        "publishedAt": "2026-11-04T22:41:48.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.4",
-        "title": "Angular CLI 22.3.0-next.4",
-        "publishedAt": "2026-10-28T10:05:41.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.5",
-        "title": "Angular CLI 22.2.5",
-        "publishedAt": "2026-10-28T10:00:30.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.4",
-        "title": "Angular CLI 22.2.4",
-        "publishedAt": "2026-10-22T13:38:22.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.1",
-        "title": "Angular CLI 22.3.0-next.1",
-        "publishedAt": "2026-10-07T07:14:29.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.2",
-        "title": "Angular CLI 22.2.2",
-        "publishedAt": "2026-10-07T07:10:57.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-23T08:25:16.497Z",
-    "updatedAt": "2026-11-19T11:24:02.296Z",
-    "publishedAt": "2026-11-19T00:39:02.000Z",
-    "runId": "1a7ac32b-3a42-492a-84fb-4d9af6a48766"
   },
   {
     "id": "c8560c99-5e50-4f56-8846-e06e1d4ad269",
@@ -7621,6 +7712,34 @@
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
   {
+    "id": "f1d94fdd-c59f-484f-8095-b7f624e71532",
+    "slug": "compare-today-s-code-with-an-earlier-commit",
+    "title": "Compare today’s code with an earlier commit",
+    "tldr": "Compare a historical commit with your working tree without checking out the commit or leaving your branch. The post Compare today’s code with an earlier commit appeared first on Visual Studio Blog.",
+    "bodyHtml": "<p><strong>Visual Studio Blog:</strong> Compare a historical commit with your working tree without checking out the commit or leaving your branch. The post Compare today’s code with an earlier commit appeared first on Visual Studio Blog.</p>",
+    "tags": [
+      "visualstudio",
+      "dotnet"
+    ],
+    "sources": [
+      {
+        "sourceId": "73520d89a9de",
+        "siteName": "Visual Studio Blog",
+        "url": "https://devblogs.microsoft.com/visualstudio/compare-todays-code-with-an-earlier-commit/",
+        "title": "Compare today’s code with an earlier commit",
+        "publishedAt": "2026-10-21T14:00:30.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-10T17:55:34.224Z",
+    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "publishedAt": "2026-10-21T14:00:30.000Z",
+    "runId": "8e75bdf6-a270-4732-b8d0-edadfac01163"
+  },
+  {
     "id": "b7995e58-b1c0-49c6-858b-ce65be691476",
     "slug": "ai-in-recruitment-how-to-use-it-wisely-without-shooting-yourself-in-the-foot",
     "title": "AI in Recruitment. How to use it wisely without shooting yourself in the foot",
@@ -7915,6 +8034,34 @@
     "updatedAt": "2026-10-24T17:34:52.694Z",
     "publishedAt": "2026-10-19T16:00:00.000Z",
     "runId": "f4129907-46e1-4a90-bf31-a07c1bfdf372"
+  },
+  {
+    "id": "c4916cc8-b9d5-4c55-8e87-c7b288b2906f",
+    "slug": "organize-and-revisit-tabs-with-the-keyboard",
+    "title": "Organize and revisit tabs with the keyboard",
+    "tldr": "Reorder your document tabs and return to them by visual position with new keyboard shortcuts. The post Organize and revisit tabs with the keyboard appeared first on Visual Studio Blog.",
+    "bodyHtml": "<p><strong>Visual Studio Blog:</strong> Reorder your document tabs and return to them by visual position with new keyboard shortcuts. The post Organize and revisit tabs with the keyboard appeared first on Visual Studio Blog.</p>",
+    "tags": [
+      "visualstudio",
+      "dotnet"
+    ],
+    "sources": [
+      {
+        "sourceId": "73520d89a9de",
+        "siteName": "Visual Studio Blog",
+        "url": "https://devblogs.microsoft.com/visualstudio/organize-and-revisit-tabs-with-the-keyboard/",
+        "title": "Organize and revisit tabs with the keyboard",
+        "publishedAt": "2026-10-19T14:00:22.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-10T17:55:34.224Z",
+    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "publishedAt": "2026-10-19T14:00:22.000Z",
+    "runId": "8e75bdf6-a270-4732-b8d0-edadfac01163"
   },
   {
     "id": "6b939755-24ac-4089-821a-04fa4575e27b",
@@ -11011,6 +11158,34 @@
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
   {
+    "id": "16e2cf3c-fd75-4e62-bcc4-f0889e919d44",
+    "slug": "stop-alt-tabbing-into-the-wrong-visual-studio",
+    "title": "Stop alt-tabbing into the wrong Visual Studio",
+    "tldr": "A user asked for per-solution color themes. It already ships, and it goes further than they asked. You run several instances of Visual Studio side by side, one per solution, and they all look identical. Same taskbar icon, same alt-tab thumbnail, same chrome. So, you land in the wrong one, start typ…",
+    "bodyHtml": "<p><strong>Visual Studio Blog:</strong> A user asked for per-solution color themes. It already ships, and it goes further than they asked. You run several instances of Visual Studio side by side, one per solution, and they all look identical. Same taskbar icon, same alt-tab thumbnail, same chrome. So, you land in the wrong one, start typing, and realize thirty […] The post Stop alt-tabbing into the wrong Visual Studio appeared first on Visual Studio Blog.</p>",
+    "tags": [
+      "visualstudio",
+      "dotnet"
+    ],
+    "sources": [
+      {
+        "sourceId": "73520d89a9de",
+        "siteName": "Visual Studio Blog",
+        "url": "https://devblogs.microsoft.com/visualstudio/stop-alt-tabbing-into-the-wrong-visual-studio/",
+        "title": "Stop alt-tabbing into the wrong Visual Studio",
+        "publishedAt": "2026-09-02T14:00:12.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-10T17:55:34.224Z",
+    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "publishedAt": "2026-09-02T14:00:12.000Z",
+    "runId": "8e75bdf6-a270-4732-b8d0-edadfac01163"
+  },
+  {
     "id": "2e14c46a-5bd3-415a-b677-c6d8b6b3abf6",
     "slug": "getting-started-with-rag-in-asp-net-core",
     "title": "Getting started with RAG in ASP.NET Core",
@@ -12353,152 +12528,6 @@
     "createdAt": "2026-10-24T17:34:52.694Z",
     "updatedAt": "2026-10-26T08:44:24.936Z",
     "publishedAt": "2026-08-12T22:25:30.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "eab768a2-93a8-41ed-a5b0-c63b9c8341bd",
-    "slug": "instructions-hygiene-what-frontier-models-still-need-you-to-say",
-    "title": "Instructions Hygiene – What Frontier Models Still Need You to Say",
-    "tldr": "AI instructions files should be kept concise, prioritizing high-signal details that models cannot infer independently, such as architectural boundaries, validation commands, and hard constraints.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Context windows operate as a budget where every line competes for model attention.</li><li>Instructions should focus on non-obvious facts, system boundaries, and code ownership.</li><li>Include authoritative and validated commands for running builds and tests.</li><li>Remove generic software engineering advice and outdated troubleshooting entries to avoid noise.</li></ul><h3>Why it matters</h3><p>Proper instructions hygiene maximizes AI coding agent effectiveness by preventing context pollution and reducing ambiguity during code generation.</p>",
-    "tags": [
-      "ai",
-      "prompting",
-      "llm",
-      "development",
-      "best practices"
-    ],
-    "sources": [
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/instructions-hygiene-what-frontier-models-still-need-you-to-say/",
-        "title": "Instructions Hygiene – What Frontier Models Still Need You to Say",
-        "publishedAt": "2026-08-12T17:05:00.000Z"
-      }
-    ],
-    "relevance": 5,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-12T17:05:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "b57440f0-b81d-4761-9c67-738fe932889c",
-    "slug": "vs-code-1-133-flexes-claude-sessions",
-    "title": "VS Code 1.133 Flexes Claude Sessions",
-    "tldr": "The latest VS Code update introduces provider switching and a GitHub-free entry path specifically for managing Claude sessions.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Adds support for provider switching within VS Code.</li><li>Introduces a GitHub-free authentication entry path specifically for Claude sessions.</li></ul><h3>Why it matters</h3><p>These additions streamline developer workflows by simplifying authentication and model flexibility for AI-assisted coding sessions.</p>",
-    "tags": [
-      "vscode",
-      "claude",
-      "ai",
-      "release",
-      "vs code",
-      "tools"
-    ],
-    "sources": [
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/08/12/vs-code-1-133-flexes-claude-sessions.aspx",
-        "title": "VS Code 1.133 Flexes Claude Sessions",
-        "publishedAt": "2026-08-12T16:59:00.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-12T16:59:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "279b1998-eb43-4012-8df2-0a1e509f4676",
-    "slug": "tunability-microsoft-github-put-more-dials-on-ai-dev-tools",
-    "title": "Tunability: Microsoft, GitHub Put More Dials on AI Dev Tools",
-    "tldr": "New controls for model reasoning and code-review depth allow developers to balance speed, execution depth, and credit consumption when using AI development tools.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Introduces new controls for configuring model reasoning effort.</li><li>Allows developers to adjust GitHub Copilot code-review depth.</li><li>Balances performance, depth, and credit usage tradeoffs.</li></ul><h3>Why it matters</h3><p>Granular tunability controls help engineering teams manage API credit consumption while fitting AI assistance to specific task complexities.</p>",
-    "tags": [
-      "copilot",
-      "ai",
-      "github",
-      "developer tools"
-    ],
-    "sources": [
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/08/11/tunability-microsoft-github-put-more-dials-on-dev-tools-ai-effort.aspx",
-        "title": "Tunability: Microsoft, GitHub Put More Dials on AI Dev Tools",
-        "publishedAt": "2026-08-11T17:54:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-11T17:54:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "4aae6bbc-6c58-4651-bd32-3d532f62b1a0",
-    "slug": "compare-today-s-code-with-an-earlier-commit",
-    "title": "Compare today’s code with an earlier commit",
-    "tldr": "Visual Studio 2026 version 18.11 introduces Compare with Working Tree, keyboard shortcuts for managing document tabs, and per-solution color themes.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Compare with Working Tree allows diffing historical commits against uncommitted changes without checking out the commit.</li><li>New keyboard shortcuts move active tabs left or right and navigate tab positions without requiring a mouse.</li><li>Per-solution color themes automatically apply specific color schemes to individual open solutions instantly.</li><li>Settings changes take effect immediately without requiring application restarts or dialog confirmations.</li></ul><h3>Why it matters</h3><p>These additions improve developer productivity and multi-repository management directly inside the Visual Studio IDE.</p>",
-    "tags": [
-      "visual-studio",
-      "git",
-      "ide-tips",
-      "visual studio",
-      "ide",
-      "productivity"
-    ],
-    "sources": [
-      {
-        "sourceId": "73520d89a9de",
-        "siteName": "Visual Studio Blog",
-        "url": "https://devblogs.microsoft.com/visualstudio/compare-todays-code-with-an-earlier-commit/",
-        "title": "Compare today’s code with an earlier commit",
-        "publishedAt": "2026-10-21T14:00:30.000Z"
-      },
-      {
-        "sourceId": "73520d89a9de",
-        "siteName": "Visual Studio Blog",
-        "url": "https://devblogs.microsoft.com/visualstudio/organize-and-revisit-tabs-with-the-keyboard/",
-        "title": "Organize and revisit tabs with the keyboard",
-        "publishedAt": "2026-10-19T14:00:22.000Z"
-      },
-      {
-        "sourceId": "73520d89a9de",
-        "siteName": "Visual Studio Blog",
-        "url": "https://devblogs.microsoft.com/visualstudio/stop-alt-tabbing-into-the-wrong-visual-studio/",
-        "title": "Stop alt-tabbing into the wrong Visual Studio",
-        "publishedAt": "2026-09-02T14:00:12.000Z"
-      },
-      {
-        "sourceId": "73520d89a9de",
-        "siteName": "Visual Studio Blog",
-        "url": "https://devblogs.microsoft.com/visualstudio/managing-git-submodules-without-leaving-the-ide/",
-        "title": "Today I will… manage Git Submodules without leaving the IDE",
-        "publishedAt": "2026-08-11T17:05:31.000Z"
-      }
-    ],
-    "relevance": 5,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-11T17:05:31.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]

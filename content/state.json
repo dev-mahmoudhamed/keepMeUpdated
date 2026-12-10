@@ -2141,6 +2141,331 @@
   },
   "runs": [
     {
+      "id": "8e75bdf6-a270-4732-b8d0-edadfac01163",
+      "trigger": "cron",
+      "startedAt": "2026-12-10T17:55:34.224Z",
+      "status": "success",
+      "stats": {
+        "fetched": 720,
+        "fresh": 10,
+        "clusters": 8,
+        "created": 5,
+        "merged": 3
+      },
+      "errors": [],
+      "log": [
+        "Collected 720 links from 26 sources; 10 new from the last 120 days",
+        "Grouped into 8 stories (gemini mode): 5 new posts, 3 posts got another site's link",
+        "Summarized 0 posts; 8 wait for the next run (AI calls left: 52)"
+      ],
+      "report": {
+        "sources": [
+          {
+            "sourceId": "0d2eacde2168",
+            "name": "Angular Blog",
+            "read": 10,
+            "onSite": 9,
+            "tooOld": 1,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "5d7162762e53",
+            "name": "Angular releases",
+            "read": 10,
+            "onSite": 7,
+            "tooOld": 0,
+            "repeated": 0,
+            "fresh": 3
+          },
+          {
+            "sourceId": "2440285b3f25",
+            "name": "Angular CLI releases",
+            "read": 10,
+            "onSite": 9,
+            "tooOld": 0,
+            "repeated": 0,
+            "fresh": 1
+          },
+          {
+            "sourceId": "3c1512ebc31b",
+            "name": "Angular components releases",
+            "read": 10,
+            "onSite": 8,
+            "tooOld": 0,
+            "repeated": 0,
+            "fresh": 2
+          },
+          {
+            "sourceId": "8c7a15586b92",
+            "name": "NgRx releases",
+            "read": 10,
+            "onSite": 4,
+            "tooOld": 6,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "73a4e84eff6d",
+            "name": "Ninja Squad",
+            "read": 30,
+            "onSite": 4,
+            "tooOld": 26,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "6b4f9823bf00",
+            "name": "Angular Architects",
+            "read": 20,
+            "onSite": 8,
+            "tooOld": 12,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "cc5b5afd9ba7",
+            "name": "Angular Space",
+            "read": 15,
+            "onSite": 6,
+            "tooOld": 9,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "d48b82c3affe",
+            "name": "Angular University",
+            "read": 30,
+            "onSite": 1,
+            "tooOld": 29,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "56e621a08449",
+            "name": "Angular Training Blog",
+            "read": 10,
+            "onSite": 5,
+            "tooOld": 5,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "62354c88c0e2",
+            "name": "Angular Addicts",
+            "read": 20,
+            "onSite": 4,
+            "tooOld": 16,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "17470cea5951",
+            "name": "Angular in Depth",
+            "read": 60,
+            "onSite": 50,
+            "tooOld": 10,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "131ee1c49b6b",
+            "name": ".NET Blog",
+            "read": 50,
+            "onSite": 42,
+            "tooOld": 7,
+            "repeated": 0,
+            "fresh": 1
+          },
+          {
+            "sourceId": "a34c00441c6d",
+            "name": ".NET releases",
+            "read": 10,
+            "onSite": 10,
+            "tooOld": 0,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "87b273ebaa32",
+            "name": "Aspire releases",
+            "read": 10,
+            "onSite": 10,
+            "tooOld": 0,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "73520d89a9de",
+            "name": "Visual Studio Blog",
+            "read": 40,
+            "onSite": 31,
+            "tooOld": 6,
+            "repeated": 0,
+            "fresh": 3
+          },
+          {
+            "sourceId": "b2ecdce82e12",
+            "name": "JetBrains .NET Blog",
+            "read": 12,
+            "onSite": 12,
+            "tooOld": 0,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "655eccbecb12",
+            "name": "InfoQ .NET",
+            "read": 5,
+            "onSite": 5,
+            "tooOld": 0,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "b5b21e937170",
+            "name": "Visual Studio Magazine",
+            "read": 60,
+            "onSite": 60,
+            "tooOld": 0,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "145884eb4af6",
+            "name": "Andrew Lock – .NET Escapades",
+            "read": 25,
+            "onSite": 9,
+            "tooOld": 16,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "3958049ea454",
+            "name": "Milan Jovanović",
+            "read": 223,
+            "onSite": 17,
+            "tooOld": 206,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "d1237fd7e6fe",
+            "name": "Rick Strahl's Web Log",
+            "read": 10,
+            "onSite": 3,
+            "tooOld": 7,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "6752279e1d66",
+            "name": "Damien Bowden",
+            "read": 10,
+            "onSite": 6,
+            "tooOld": 4,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "4ed3c18fe2b2",
+            "name": "elmah.io blog",
+            "read": 15,
+            "onSite": 15,
+            "tooOld": 0,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "612edc942ee0",
+            "name": "C# Digest",
+            "read": 5,
+            "onSite": 5,
+            "tooOld": 0,
+            "repeated": 0,
+            "fresh": 0
+          },
+          {
+            "sourceId": "d9a755d55a6a",
+            "name": "TypeScript Blog",
+            "read": 10,
+            "onSite": 3,
+            "tooOld": 7,
+            "repeated": 0,
+            "fresh": 0
+          }
+        ],
+        "links": [
+          {
+            "sourceId": "5d7162762e53",
+            "title": "Angular 22.4.0-next.1",
+            "url": "https://github.com/angular/angular/releases/tag/v22.4.0-next.1",
+            "postId": "21636411-4af1-4385-804b-f77387875b7c"
+          },
+          {
+            "sourceId": "5d7162762e53",
+            "title": "zone.js-0.16.4",
+            "url": "https://github.com/angular/angular/releases/tag/zone.js-0.16.4",
+            "postId": "395344e6-cb96-4494-91ac-a6b8b61c4ef0",
+            "newPost": true
+          },
+          {
+            "sourceId": "5d7162762e53",
+            "title": "Angular 22.3.3",
+            "url": "https://github.com/angular/angular/releases/tag/v22.3.3",
+            "postId": "21636411-4af1-4385-804b-f77387875b7c"
+          },
+          {
+            "sourceId": "2440285b3f25",
+            "title": "Angular CLI 22.3.1",
+            "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.1",
+            "postId": "f0d4a3d6-0970-4f2c-b6d7-987345e346c8"
+          },
+          {
+            "sourceId": "3c1512ebc31b",
+            "title": "Angular components 22.4.0-next.2",
+            "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.2",
+            "postId": "963a84b1-dcef-4d28-bd49-8385fc4a6e1d"
+          },
+          {
+            "sourceId": "3c1512ebc31b",
+            "title": "Angular components 22.3.3",
+            "url": "https://github.com/angular/components/releases/tag/v22.3.3",
+            "postId": "963a84b1-dcef-4d28-bd49-8385fc4a6e1d"
+          },
+          {
+            "sourceId": "131ee1c49b6b",
+            "title": "Serve open models with vLLM, .NET, and Aspire",
+            "url": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
+            "postId": "96379edb-aa1d-4d0a-b2b5-4b72f0b850d1",
+            "newPost": true
+          },
+          {
+            "sourceId": "73520d89a9de",
+            "title": "Compare today’s code with an earlier commit",
+            "url": "https://devblogs.microsoft.com/visualstudio/compare-todays-code-with-an-earlier-commit/",
+            "postId": "f1d94fdd-c59f-484f-8095-b7f624e71532",
+            "newPost": true
+          },
+          {
+            "sourceId": "73520d89a9de",
+            "title": "Organize and revisit tabs with the keyboard",
+            "url": "https://devblogs.microsoft.com/visualstudio/organize-and-revisit-tabs-with-the-keyboard/",
+            "postId": "c4916cc8-b9d5-4c55-8e87-c7b288b2906f",
+            "newPost": true
+          },
+          {
+            "sourceId": "73520d89a9de",
+            "title": "Stop alt-tabbing into the wrong Visual Studio",
+            "url": "https://devblogs.microsoft.com/visualstudio/stop-alt-tabbing-into-the-wrong-visual-studio/",
+            "postId": "16e2cf3c-fd75-4e62-bcc4-f0889e919d44",
+            "newPost": true
+          }
+        ]
+      },
+      "finishedAt": "2026-12-10T17:56:08.879Z"
+    },
+    {
       "id": "799a35bd-1af1-47d7-aa3a-4f7d651cad09",
       "trigger": "cron",
       "startedAt": "2026-12-09T16:17:00.458Z",
@@ -4756,245 +5081,6 @@
         "Grouped into 0 stories (gemini mode): 0 new posts, 0 posts got another site's link",
         "Summarized 0 posts; 0 wait for the next run (AI calls left: 60)"
       ],
-      "report": {
-        "sources": [
-          {
-            "sourceId": "0d2eacde2168",
-            "name": "Angular Blog",
-            "read": 10,
-            "onSite": 9,
-            "tooOld": 1,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "5d7162762e53",
-            "name": "Angular releases",
-            "read": 10,
-            "onSite": 10,
-            "tooOld": 0,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "2440285b3f25",
-            "name": "Angular CLI releases",
-            "read": 10,
-            "onSite": 10,
-            "tooOld": 0,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "3c1512ebc31b",
-            "name": "Angular components releases",
-            "read": 10,
-            "onSite": 10,
-            "tooOld": 0,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "8c7a15586b92",
-            "name": "NgRx releases",
-            "read": 10,
-            "onSite": 4,
-            "tooOld": 6,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "73a4e84eff6d",
-            "name": "Ninja Squad",
-            "read": 30,
-            "onSite": 4,
-            "tooOld": 26,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "6b4f9823bf00",
-            "name": "Angular Architects",
-            "read": 10,
-            "onSite": 9,
-            "tooOld": 1,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "cc5b5afd9ba7",
-            "name": "Angular Space",
-            "read": 15,
-            "onSite": 6,
-            "tooOld": 9,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "d48b82c3affe",
-            "name": "Angular University",
-            "read": 30,
-            "onSite": 1,
-            "tooOld": 29,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "56e621a08449",
-            "name": "Angular Training Blog",
-            "read": 10,
-            "onSite": 4,
-            "tooOld": 6,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "62354c88c0e2",
-            "name": "Angular Addicts",
-            "read": 20,
-            "onSite": 4,
-            "tooOld": 16,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "17470cea5951",
-            "name": "Angular in Depth",
-            "read": 60,
-            "onSite": 56,
-            "tooOld": 4,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "131ee1c49b6b",
-            "name": ".NET Blog",
-            "read": 50,
-            "onSite": 45,
-            "tooOld": 5,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "a34c00441c6d",
-            "name": ".NET releases",
-            "read": 10,
-            "onSite": 10,
-            "tooOld": 0,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "87b273ebaa32",
-            "name": "Aspire releases",
-            "read": 10,
-            "onSite": 10,
-            "tooOld": 0,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "73520d89a9de",
-            "name": "Visual Studio Blog",
-            "read": 40,
-            "onSite": 33,
-            "tooOld": 7,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "b2ecdce82e12",
-            "name": "JetBrains .NET Blog",
-            "read": 12,
-            "onSite": 12,
-            "tooOld": 0,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "655eccbecb12",
-            "name": "InfoQ .NET",
-            "read": 5,
-            "onSite": 5,
-            "tooOld": 0,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "b5b21e937170",
-            "name": "Visual Studio Magazine",
-            "read": 60,
-            "onSite": 60,
-            "tooOld": 0,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "145884eb4af6",
-            "name": "Andrew Lock – .NET Escapades",
-            "read": 25,
-            "onSite": 10,
-            "tooOld": 15,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "3958049ea454",
-            "name": "Milan Jovanović",
-            "read": 222,
-            "onSite": 17,
-            "tooOld": 205,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "d1237fd7e6fe",
-            "name": "Rick Strahl's Web Log",
-            "read": 10,
-            "onSite": 3,
-            "tooOld": 7,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "6752279e1d66",
-            "name": "Damien Bowden",
-            "read": 10,
-            "onSite": 6,
-            "tooOld": 4,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "4ed3c18fe2b2",
-            "name": "elmah.io blog",
-            "read": 15,
-            "onSite": 15,
-            "tooOld": 0,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "612edc942ee0",
-            "name": "C# Digest",
-            "read": 5,
-            "onSite": 5,
-            "tooOld": 0,
-            "repeated": 0,
-            "fresh": 0
-          },
-          {
-            "sourceId": "d9a755d55a6a",
-            "name": "TypeScript Blog",
-            "read": 10,
-            "onSite": 2,
-            "tooOld": 8,
-            "repeated": 0,
-            "fresh": 0
-          }
-        ],
-        "links": []
-      },
       "finishedAt": "2026-11-29T11:44:11.317Z"
     },
     {
@@ -5793,139 +5879,111 @@
         "Created 6 posts"
       ],
       "finishedAt": "2026-10-23T08:32:33.494Z"
-    },
-    {
-      "id": "2c8a4c29-7ee6-43b5-bc69-2e50a5814acd",
-      "trigger": "cron",
-      "startedAt": "2026-10-22T08:28:48.614Z",
-      "status": "partial",
-      "stats": {
-        "fetched": 414,
-        "fresh": 1,
-        "clusters": 1,
-        "created": 0,
-        "merged": 0,
-        "skipped": 1
-      },
-      "errors": [
-        {
-          "sourceId": "db25e6c30ce3",
-          "message": "HTTP 403 for https://geromegrignon.substack.com/feed"
-        }
-      ],
-      "log": [
-        "Fetched 20 sources: 414 items (1 failed)",
-        "New articles from the last 30 days: 1",
-        "Grouped into 1 stories (gemini mode)",
-        "Merged 0 into existing posts; skipped 1 below relevance 6",
-        "Created 0 posts"
-      ],
-      "finishedAt": "2026-10-22T08:29:08.994Z"
     }
   ],
   "sourceStatus": {
     "https://blog.angular.dev/feed": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 10
     },
     "https://github.com/angular/angular/releases.atom": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 10
     },
     "https://github.com/angular/angular-cli/releases.atom": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 10
     },
     "https://github.com/angular/components/releases.atom": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 10
     },
     "https://github.com/ngrx/platform/releases.atom": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 10
     },
     "https://blog.ninja-squad.com/atom.xml": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 30
     },
     "https://angulararchitects.io/en/feed": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 20
     },
     "https://angularspace.com/rss": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 15
     },
     "https://blog.angular-university.io/rss": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 30
     },
     "https://blog.angulartraining.com/feed": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 10
     },
     "https://angularaddicts.com/feed": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 20
     },
     "https://angularindepth.com/feed.xml": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 60
     },
     "https://devblogs.microsoft.com/dotnet/feed": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 50
     },
     "https://github.com/dotnet/core/releases.atom": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 10
     },
     "https://github.com/dotnet/aspire/releases.atom": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 10
     },
     "https://devblogs.microsoft.com/visualstudio/feed": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 40
     },
     "https://blog.jetbrains.com/dotnet/feed": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 12
     },
     "https://feed.infoq.com/dotnet": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 5
     },
     "https://visualstudiomagazine.com/rss-feeds/news.aspx": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 60
     },
     "https://andrewlock.net/rss.xml": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 25
     },
     "https://milanjovanovic.tech/rss/feed.xml": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 223
     },
     "https://feeds.feedburner.com/rickstrahl": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 10
     },
     "https://damienbod.com/feed": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 10
     },
     "https://blog.elmah.io/rss": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 15
     },
     "https://csharpdigest.net/newsletters.rss": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 5
     },
     "https://devblogs.microsoft.com/typescript/feed": {
-      "lastFetchedAt": "2026-12-09T16:17:00.458Z",
+      "lastFetchedAt": "2026-12-10T17:55:34.224Z",
       "lastItemCount": 10
     }
   }
