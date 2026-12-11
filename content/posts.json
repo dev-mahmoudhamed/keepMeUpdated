@@ -1,10 +1,325 @@
 [
   {
+    "id": "92261303-39be-4c5a-b95b-5c9af19b31ca",
+    "slug": "github-desktop-4-0-adds-per-account-authorship-and-copilot-assisted-commits",
+    "title": "GitHub Desktop 4.0 Adds Per-Account Authorship and Copilot-Assisted Commits",
+    "tldr": "GitHub Desktop 4.0 introduces per-account commit identities and Copilot-assisted commit generation. Users can isolate commit authorships across accounts and split modifications into targeted commits.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>GitHub Desktop supports separate commit identities on a per-account basis.</li><li>Copilot integration can split selected file changes into focused commits.</li><li>Copilot automatically generates commit messages for split changes.</li></ul><h3>Why it matters</h3><p>This allows developers managing multiple GitHub accounts to avoid author misattribution across personal and work repositories. Copilot integration also helps speed up organizing and drafting atomic commits.</p>",
+    "tags": [
+      "github",
+      "git",
+      "tools",
+      "github desktop",
+      "developer tools",
+      "github copilot"
+    ],
+    "sources": [
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/12/11/github-desktop-4-account-identities-and-copilot-commits.aspx",
+        "title": "GitHub Desktop 4.0 Adds Per-Account Authorship and Copilot-Assisted Commits",
+        "publishedAt": "2026-12-11T16:56:00.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-11T19:15:38.716Z",
+    "updatedAt": "2026-12-11T19:15:38.716Z",
+    "publishedAt": "2026-12-11T16:56:00.000Z",
+    "runId": "fd094655-134f-4943-8aaf-ab656f5210c9"
+  },
+  {
+    "id": "4df6942b-79b8-4adf-bc16-78f204d3fb13",
+    "slug": "wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-m",
+    "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
+    "tldr": "The Angular team recapped key year-end developments around Angular 22. Focus areas include highlights of version 22, resource snapshots, and signal-first architecture.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Covers year-end milestones and highlights for the Angular 22 release.</li><li>Discusses resource snapshots.</li><li>Emphasizes signal-first development patterns.</li></ul><h3>Why it matters</h3><p>Tracks the broader architectural focus of the Angular team as the framework shifts deeper into reactive and signal-driven patterns.</p>",
+    "tags": [
+      "angular",
+      "javascript",
+      "frontend",
+      "signals"
+    ],
+    "sources": [
+      {
+        "sourceId": "0d2eacde2168",
+        "siteName": "Angular Blog",
+        "url": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
+        "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
+        "publishedAt": "2026-12-11T15:01:06.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-11T19:15:38.716Z",
+    "updatedAt": "2026-12-11T19:15:38.716Z",
+    "publishedAt": "2026-12-11T15:01:06.000Z",
+    "runId": "fd094655-134f-4943-8aaf-ab656f5210c9"
+  },
+  {
+    "id": "f0d4a3d6-0970-4f2c-b6d7-987345e346c8",
+    "slug": "angular-cli-22-2-4-released",
+    "title": "Angular CLI 22 updates",
+    "tldr": "Angular CLI v22 introduces deprecations for schematic testing configurations and the ng-packagr builder. Future versions will mandate Vitest for new projects and rely on a native library builder.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>The testRunner option in application, library, and ng-new schematics is deprecated.</li><li>New projects will be configured exclusively with Vitest in a future release.</li><li>The @angular/build:ng-packagr builder and programmatic APIs (executeNgPackagrBuilder, NgPackagrBuilderOptions) are deprecated.</li><li>Developers are directed to adopt the @angular/build:library builder instead.</li></ul><h3>Why it matters</h3><p>Teams maintaining Angular workspaces must prepare to migrate library builds to @angular/build:library and plan their unit testing strategies around Vitest.</p>",
+    "tags": [
+      "angular",
+      "angular cli",
+      "typescript",
+      "frontend",
+      "cli",
+      "release",
+      "tooling",
+      "javascript",
+      "vitest",
+      "build tools"
+    ],
+    "sources": [
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.4.0-next.0",
+        "title": "Angular CLI 22.4.0-next.0",
+        "publishedAt": "2026-12-10T21:41:55.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.1",
+        "title": "Angular CLI 22.3.1",
+        "publishedAt": "2026-12-09T20:31:47.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0",
+        "title": "Angular CLI 22.3.0",
+        "publishedAt": "2026-11-19T00:39:02.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.8",
+        "title": "Angular CLI 22.2.8",
+        "publishedAt": "2026-11-18T21:07:50.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-rc.0",
+        "title": "Angular CLI 22.3.0-rc.0",
+        "publishedAt": "2026-11-12T14:03:01.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.7",
+        "title": "Angular CLI 22.2.7",
+        "publishedAt": "2026-11-12T13:32:42.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.5",
+        "title": "Angular CLI 22.3.0-next.5",
+        "publishedAt": "2026-11-05T00:11:35.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.6",
+        "title": "Angular CLI 22.2.6",
+        "publishedAt": "2026-11-04T22:41:48.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.4",
+        "title": "Angular CLI 22.3.0-next.4",
+        "publishedAt": "2026-10-28T10:05:41.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.5",
+        "title": "Angular CLI 22.2.5",
+        "publishedAt": "2026-10-28T10:00:30.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.4",
+        "title": "Angular CLI 22.2.4",
+        "publishedAt": "2026-10-22T13:38:22.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.1",
+        "title": "Angular CLI 22.3.0-next.1",
+        "publishedAt": "2026-10-07T07:14:29.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.2",
+        "title": "Angular CLI 22.2.2",
+        "publishedAt": "2026-10-07T07:10:57.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-10-23T08:25:16.497Z",
+    "updatedAt": "2026-12-11T19:15:38.716Z",
+    "publishedAt": "2026-12-10T21:41:55.000Z",
+    "runId": "1a7ac32b-3a42-492a-84fb-4d9af6a48766"
+  },
+  {
+    "id": "54728575-b3da-42bb-9cf1-86608345348a",
+    "slug": "vscode-extension-22-updates",
+    "title": "VSCode Extension 22 updates",
+    "tldr": "The Angular VS Code extension and language service released version 22.3.0 with performance optimizations and syntax fixes. Changes include smart selection ranges in templates and request deduplication.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Deduplicates in-flight isInAngularProject requests and checks position guards prior to RPC calls.</li><li>Adds smart selection ranges for templates.</li><li>Fixes language service attribute iteration in selectorAttributes and symbol resolution for restricted inputs.</li><li>Adds missing options to the angularCompilerOptions schema.</li><li>Enables Tailwind-style characters in property binding names.</li></ul><h3>Why it matters</h3><p>Improves developer productivity and IDE responsiveness in Visual Studio Code while resolving template binding syntax issues when integrating Tailwind CSS.</p>",
+    "tags": [
+      "angular",
+      "release",
+      "vs code",
+      "language service",
+      "developer tools"
+    ],
+    "sources": [
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/vsix-22.3.0",
+        "title": "VSCode Extension: 22.3.0",
+        "publishedAt": "2026-12-10T20:46:00.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-11T19:15:38.716Z",
+    "updatedAt": "2026-12-11T19:15:38.716Z",
+    "publishedAt": "2026-12-10T20:46:00.000Z",
+    "runId": "fd094655-134f-4943-8aaf-ab656f5210c9"
+  },
+  {
+    "id": "a20081f4-17bf-4922-830b-43c5a798d260",
+    "slug": "angular-cli-21-updates",
+    "title": "Angular CLI 21 updates",
+    "tldr": "Angular CLI published maintenance updates in the 21.2 release stream up to version 21.2.33. The updates include a bump to the zod dependency in version 21.2.27.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Releases span patch versions 21.2.27 through 21.2.33 across @angular/cli, @angular/ssr, and @angular/build packages.</li><li>Version 21.2.27 updates the zod dependency to 4.6.6.</li></ul><h3>Why it matters</h3><p>Provides routine maintenance and updated dependency security for projects maintaining dependencies on the Angular 21.2 line.</p>",
+    "tags": [
+      "angular",
+      "cli",
+      "release",
+      "releases",
+      "angular cli",
+      "dependencies",
+      "frontend",
+      "zod",
+      "javascript tools",
+      "javascript"
+    ],
+    "sources": [
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.33",
+        "title": "Angular CLI 21.2.33",
+        "publishedAt": "2026-12-10T20:00:04.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.32",
+        "title": "Angular CLI 21.2.32",
+        "publishedAt": "2026-12-04T14:46:39.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.31",
+        "title": "Angular CLI 21.2.31",
+        "publishedAt": "2026-11-23T10:15:50.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.30",
+        "title": "Angular CLI 21.2.30",
+        "publishedAt": "2026-11-12T14:33:04.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.29",
+        "title": "Angular CLI 21.2.29",
+        "publishedAt": "2026-10-28T09:54:13.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.27",
+        "title": "Angular CLI 21.2.27",
+        "publishedAt": "2026-10-15T02:50:17.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-10-24T17:34:52.694Z",
+    "updatedAt": "2026-12-11T19:15:38.716Z",
+    "publishedAt": "2026-12-10T20:00:04.000Z",
+    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
+  },
+  {
+    "id": "6c195568-db49-42a0-87d6-8177c997d835",
+    "slug": "anticipating-complexity-without-overengineering-your-net-applications",
+    "title": "Anticipating complexity without overengineering your .NET applications",
+    "tldr": "A guide on scaling .NET applications highlights architectural strategies to support growth without upfront overengineering. Key practices include separating data operations, document generation, and business rules from the presentation tier.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Evaluate data grids based on support for server-side paging, sorting, filtering, and remote data.</li><li>Isolate report data preparation and calculations from specific document format generators like Excel or PDF.</li><li>Separate business logic, booking constraints, and authorization rules from scheduling and user interface components.</li><li>Utilize component libraries like Syncfusion Blazor DataGrid, Scheduler, and document processing libraries for extensibility.</li></ul><h3>Why it matters</h3><p>Making informed component and separation-of-concerns choices early prevents complete redesigns when applications must handle larger datasets and more complex business rules later.</p>",
+    "tags": [
+      "dotnet",
+      "architecture",
+      ".net",
+      "blazor",
+      "software design"
+    ],
+    "sources": [
+      {
+        "sourceId": "73520d89a9de",
+        "siteName": "Visual Studio Blog",
+        "url": "https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/",
+        "title": "Anticipating complexity without overengineering your .NET applications",
+        "publishedAt": "2026-12-10T18:30:05.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-11T19:15:38.716Z",
+    "updatedAt": "2026-12-11T19:15:38.716Z",
+    "publishedAt": "2026-12-10T18:30:05.000Z",
+    "runId": "fd094655-134f-4943-8aaf-ab656f5210c9"
+  },
+  {
     "id": "963a84b1-dcef-4d28-bd49-8385fc4a6e1d",
     "slug": "angular-components-22-updates",
     "title": "Angular components 22 updates",
-    "tldr": "Angular Components released version 22.4.0-next.0 alongside maintenance releases across 22.3.x and 22.2.x.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Version 22.4.0-next.0 is released alongside 22.3.x and 22.2.x maintenance patches.</li><li>Updates include bug fixes across Angular Material, CDK, and ARIA support.</li></ul><h3>Why it matters</h3><p>Keeps Angular UI libraries stable and accessible across supported release lines.</p>",
+    "tldr": "Angular Components released version 22.4.0-next.0 alongside maintenance releases across the 22.3.x and 22.2.x release lines. The releases span the Material, CDK, and ARIA packages.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Releases include preview versions reaching 22.4.0-next.2.</li><li>Maintenance and patch updates published across the 22.3.x and 22.2.x streams.</li><li>Updates cover the core component packages including material, cdk, and aria.</li></ul><h3>Why it matters</h3><p>Keeps Angular Material and CDK packages aligned with upstream Angular framework releases and provides maintenance patches for stable branches.</p>",
     "tags": [
       "angular",
       "material",
@@ -183,9 +498,9 @@
     "relevance": 7,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "updatedAt": "2026-12-11T19:15:38.716Z",
     "publishedAt": "2026-12-10T12:32:14.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
@@ -193,8 +508,8 @@
     "id": "21636411-4af1-4385-804b-f77387875b7c",
     "slug": "angular-22-updates",
     "title": "Angular 22 updates",
-    "tldr": "Angular 22.3.0 has been released with updates to the compiler, routing, and template checks.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Introduces a performance-oriented Rust compiler.</li><li>Adds router error boundaries.</li><li>Implements stricter template diagnostics.</li></ul><h3>Why it matters</h3><p>The introduction of a Rust compiler and router error boundaries aims to improve build performance and runtime fault handling in Angular applications.</p>",
+    "tldr": "Angular released version 22.3.0 and subsequent preview builds up to 22.4.0-next.1. The releases encompass updates across compiler, router, core, and server packages.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Angular 22.3.0 introduces enhancements to the compiler, routing, and template checks.</li><li>Version updates span core, common, compiler, compiler-cli, forms, http, language-service, platform-server, and router modules.</li><li>Releases include successive versions up to 22.4.0-next.1.</li></ul><h3>Why it matters</h3><p>Delivers ongoing improvements to core framework features, template validation, and routing capabilities for Angular developers.</p>",
     "tags": [
       "angular",
       "architecture",
@@ -352,9 +667,9 @@
     "relevance": 7,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "updatedAt": "2026-12-11T19:15:38.716Z",
     "publishedAt": "2026-12-10T00:23:05.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
@@ -362,11 +677,13 @@
     "id": "395344e6-cb96-4494-91ac-a6b8b61c4ef0",
     "slug": "zone-js-0-16-4",
     "title": "zone.js-0.16.4",
-    "tldr": "release: cut the zone.js-0.16.4 release (#72411)",
-    "bodyHtml": "<p><strong>Angular releases:</strong> release: cut the zone.js-0.16.4 release (#72411)</p>",
+    "tldr": "Angular has tagged and released zone.js version 0.16.4. The release is published with verified commit signatures on GitHub.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>zone.js released under tag 0.16.4.</li><li>Cut via release PR #72411 with commit hash 768e030.</li></ul><h3>Why it matters</h3><p>Ensures patch maintenance for the async execution and change detection utility underlying classic Angular applications.</p>",
     "tags": [
       "angular",
-      "release"
+      "release",
+      "zone.js",
+      "javascript"
     ],
     "sources": [
       {
@@ -380,134 +697,26 @@
     "relevance": 6,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-10T17:55:34.224Z",
-    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "updatedAt": "2026-12-11T19:15:38.716Z",
     "publishedAt": "2026-12-09T22:51:05.000Z",
     "runId": "8e75bdf6-a270-4732-b8d0-edadfac01163"
-  },
-  {
-    "id": "f0d4a3d6-0970-4f2c-b6d7-987345e346c8",
-    "slug": "angular-cli-22-2-4-released",
-    "title": "Angular CLI 22 updates",
-    "tldr": "Angular CLI releases in the v22 line introduce deprecations across build schematics and packaging tools. The project plans to require Vitest for new projects and transition library builds to a new builder.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>The testRunner option in application, library, and ng-new schematics is deprecated.</li><li>Future Angular CLI releases will configure new projects exclusively with Vitest.</li><li>The @angular/build:ng-packagr builder and its programmatic APIs are deprecated in favor of @angular/build:library.</li></ul><h3>Why it matters</h3><p>Developers creating new Angular applications or maintaining reusable libraries must prepare their toolchains for Vitest and migrate build setups to @angular/build:library ahead of future major releases.</p>",
-    "tags": [
-      "angular",
-      "angular cli",
-      "typescript",
-      "frontend",
-      "cli",
-      "release",
-      "tooling",
-      "javascript",
-      "vitest",
-      "build tools"
-    ],
-    "sources": [
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.1",
-        "title": "Angular CLI 22.3.1",
-        "publishedAt": "2026-12-09T20:31:47.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0",
-        "title": "Angular CLI 22.3.0",
-        "publishedAt": "2026-11-19T00:39:02.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.8",
-        "title": "Angular CLI 22.2.8",
-        "publishedAt": "2026-11-18T21:07:50.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-rc.0",
-        "title": "Angular CLI 22.3.0-rc.0",
-        "publishedAt": "2026-11-12T14:03:01.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.7",
-        "title": "Angular CLI 22.2.7",
-        "publishedAt": "2026-11-12T13:32:42.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.5",
-        "title": "Angular CLI 22.3.0-next.5",
-        "publishedAt": "2026-11-05T00:11:35.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.6",
-        "title": "Angular CLI 22.2.6",
-        "publishedAt": "2026-11-04T22:41:48.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.4",
-        "title": "Angular CLI 22.3.0-next.4",
-        "publishedAt": "2026-10-28T10:05:41.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.5",
-        "title": "Angular CLI 22.2.5",
-        "publishedAt": "2026-10-28T10:00:30.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.4",
-        "title": "Angular CLI 22.2.4",
-        "publishedAt": "2026-10-22T13:38:22.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.1",
-        "title": "Angular CLI 22.3.0-next.1",
-        "publishedAt": "2026-10-07T07:14:29.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.2",
-        "title": "Angular CLI 22.2.2",
-        "publishedAt": "2026-10-07T07:10:57.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": true,
-    "createdAt": "2026-10-23T08:25:16.497Z",
-    "updatedAt": "2026-12-10T17:55:34.224Z",
-    "publishedAt": "2026-12-09T20:31:47.000Z",
-    "runId": "1a7ac32b-3a42-492a-84fb-4d9af6a48766"
   },
   {
     "id": "96379edb-aa1d-4d0a-b2b5-4b72f0b850d1",
     "slug": "serve-open-models-with-vllm-net-and-aspire",
     "title": "Serve open models with vLLM, .NET, and Aspire",
-    "tldr": "Learn what vLLM is, run open models in a .NET AI chat app with Aspire, read scanned PDFs with a vision-language model, and deploy it all to Azure Container Apps serverless GPUs. The post Serve open models with vLLM, .NET, and Aspire appeared first on .NET Blog.",
-    "bodyHtml": "<p><strong>.NET Blog:</strong> Learn what vLLM is, run open models in a .NET AI chat app with Aspire, read scanned PDFs with a vision-language model, and deploy it all to Azure Container Apps serverless GPUs. The post Serve open models with vLLM, .NET, and Aspire appeared first on .NET Blog.</p>",
+    "tldr": "The .NET Aspire Community Toolkit added support for hosting vLLM to serve open LLMs and vision-language models locally or in Azure. The integration exposes OpenAI-compatible APIs directly to .NET chat and embedding clients.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>vLLM runs models via PagedAttention memory management and continuous batching over an OpenAI-compatible HTTP API.</li><li>The Aspire Community Toolkit enables starting and wiring vLLM servers using C# methods AddVLLM and AddModel.</li><li>An example setup pairs a vision-language model (Qwen3-VL-8B-Instruct) for chat and PDF parsing with an embedding model (Qwen3-Embedding-0.6B) for semantic search.</li><li>Deployments target Azure Container Apps serverless GPUs via the Aspire CLI, with fallback CPU container options for testing without a GPU.</li><li>Requires .NET 11 SDK, Aspire CLI 17.0+, and a container runtime like Docker Desktop or Podman.</li></ul><h3>Why it matters</h3><p>Simplifies self-hosting open-weight models within enterprise .NET applications, providing private infrastructure hosting without managing complex GPU server configurations manually.</p>",
     "tags": [
       "dotnet",
-      "csharp"
+      "csharp",
+      ".net",
+      ".net aspire",
+      "vllm",
+      "ai",
+      "cloud"
     ],
     "sources": [
       {
@@ -521,9 +730,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-10T17:55:34.224Z",
-    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "updatedAt": "2026-12-11T19:15:38.716Z",
     "publishedAt": "2026-12-09T18:05:00.000Z",
     "runId": "8e75bdf6-a270-4732-b8d0-edadfac01163"
   },
@@ -1149,70 +1358,6 @@
     "updatedAt": "2026-12-05T11:42:51.862Z",
     "publishedAt": "2026-12-04T16:34:10.000Z",
     "runId": "26a48a86-df81-4eb4-a2d2-21736c4ff1fc"
-  },
-  {
-    "id": "a20081f4-17bf-4922-830b-43c5a798d260",
-    "slug": "angular-cli-21-updates",
-    "title": "Angular CLI 21 updates",
-    "tldr": "Angular CLI has published patch updates in the 21.2 stream spanning versions 21.2.27 through 21.2.32. Version 21.2.27 includes an upgrade of the zod dependency to 4.6.6.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Angular CLI 21.2 release stream released versions 21.2.27, 21.2.29, 21.2.30, 21.2.31, and 21.2.32.</li><li>The 21.2.27 update bumps the zod dependency to version 4.6.6.</li><li>Releases include package updates across @angular/cli, @angular/ssr, @angular/build, and @ngtools/webpack.</li></ul><h3>Why it matters</h3><p>Tracking patch releases ensures build toolchains receive necessary dependency bumps and maintenance fixes for production Angular applications.</p>",
-    "tags": [
-      "angular",
-      "cli",
-      "release",
-      "releases",
-      "angular cli",
-      "dependencies",
-      "frontend",
-      "zod",
-      "javascript tools",
-      "javascript"
-    ],
-    "sources": [
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.32",
-        "title": "Angular CLI 21.2.32",
-        "publishedAt": "2026-12-04T14:46:39.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.31",
-        "title": "Angular CLI 21.2.31",
-        "publishedAt": "2026-11-23T10:15:50.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.30",
-        "title": "Angular CLI 21.2.30",
-        "publishedAt": "2026-11-12T14:33:04.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.29",
-        "title": "Angular CLI 21.2.29",
-        "publishedAt": "2026-10-28T09:54:13.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.27",
-        "title": "Angular CLI 21.2.27",
-        "publishedAt": "2026-10-15T02:50:17.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-12-05T11:42:51.862Z",
-    "publishedAt": "2026-12-04T14:46:39.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
   {
     "id": "a6223791-6b40-434a-ae38-de4915b2314c",
@@ -7715,11 +7860,15 @@
     "id": "f1d94fdd-c59f-484f-8095-b7f624e71532",
     "slug": "compare-today-s-code-with-an-earlier-commit",
     "title": "Compare today’s code with an earlier commit",
-    "tldr": "Compare a historical commit with your working tree without checking out the commit or leaving your branch. The post Compare today’s code with an earlier commit appeared first on Visual Studio Blog.",
-    "bodyHtml": "<p><strong>Visual Studio Blog:</strong> Compare a historical commit with your working tree without checking out the commit or leaving your branch. The post Compare today’s code with an earlier commit appeared first on Visual Studio Blog.</p>",
+    "tldr": "Visual Studio 2026 version 18.11 introduces a Compare with Working Tree feature for historical commits. Developers can view diffs against their active, uncommitted workspace without switching branches or checking out past commits.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Compare with Working Tree is accessible from commit history or branch listings via the right-click menu.</li><li>The selected historical commit serves as the baseline compared against current local files.</li><li>Differences include all modified files in the working tree, not only files affected by the selected commit.</li><li>Eliminates the requirement to leave the current branch or check out old commits to evaluate diffs.</li></ul><h3>Why it matters</h3><p>Simplifies tracking regressions and inspecting long-running changes by directly comparing past states with uncommitted code, saving time during code reviews and debugging.</p>",
     "tags": [
       "visualstudio",
-      "dotnet"
+      "dotnet",
+      "visual studio",
+      "git",
+      "version control",
+      "ide"
     ],
     "sources": [
       {
@@ -7733,9 +7882,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-10T17:55:34.224Z",
-    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "updatedAt": "2026-12-11T19:15:38.716Z",
     "publishedAt": "2026-10-21T14:00:30.000Z",
     "runId": "8e75bdf6-a270-4732-b8d0-edadfac01163"
   },
@@ -8039,11 +8188,15 @@
     "id": "c4916cc8-b9d5-4c55-8e87-c7b288b2906f",
     "slug": "organize-and-revisit-tabs-with-the-keyboard",
     "title": "Organize and revisit tabs with the keyboard",
-    "tldr": "Reorder your document tabs and return to them by visual position with new keyboard shortcuts. The post Organize and revisit tabs with the keyboard appeared first on Visual Studio Blog.",
-    "bodyHtml": "<p><strong>Visual Studio Blog:</strong> Reorder your document tabs and return to them by visual position with new keyboard shortcuts. The post Organize and revisit tabs with the keyboard appeared first on Visual Studio Blog.</p>",
+    "tldr": "Visual Studio 2026 version 18.11 adds keyboard navigation shortcuts for moving tabs and jumping to them by visible order. The update also standardizes tab header heights and allows individual sizing for tool window tabs.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Ctrl + Shift + PgUp and Ctrl + Shift + PgDn move active tabs left or right (or up and down for vertical tabs) without changing document focus.</li><li>Tab movement respects pinned status, project groupings, alphabetical sorting locks, and ignores preview tabs.</li><li>Ctrl + NumPad1 through Ctrl + NumPad9 activate open document tabs according to their visual position.</li><li>Tool window tabs now size individually rather than defaulting to the width of the longest label.</li><li>Document tabs, tool window tabs, and window headers are unified at a 24-pixel height.</li></ul><h3>Why it matters</h3><p>Enables completely keyboard-driven document management, speeding up navigation across active working sets without requiring mouse interaction or endless sequential tab-switching.</p>",
     "tags": [
       "visualstudio",
-      "dotnet"
+      "dotnet",
+      "visual studio",
+      "productivity",
+      "ide",
+      "ux"
     ],
     "sources": [
       {
@@ -8057,9 +8210,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-10T17:55:34.224Z",
-    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "updatedAt": "2026-12-11T19:15:38.716Z",
     "publishedAt": "2026-10-19T14:00:22.000Z",
     "runId": "8e75bdf6-a270-4732-b8d0-edadfac01163"
   },
@@ -11161,11 +11314,15 @@
     "id": "16e2cf3c-fd75-4e62-bcc4-f0889e919d44",
     "slug": "stop-alt-tabbing-into-the-wrong-visual-studio",
     "title": "Stop alt-tabbing into the wrong Visual Studio",
-    "tldr": "A user asked for per-solution color themes. It already ships, and it goes further than they asked. You run several instances of Visual Studio side by side, one per solution, and they all look identical. Same taskbar icon, same alt-tab thumbnail, same chrome. So, you land in the wrong one, start typ…",
-    "bodyHtml": "<p><strong>Visual Studio Blog:</strong> A user asked for per-solution color themes. It already ships, and it goes further than they asked. You run several instances of Visual Studio side by side, one per solution, and they all look identical. Same taskbar icon, same alt-tab thumbnail, same chrome. So, you land in the wrong one, start typing, and realize thirty […] The post Stop alt-tabbing into the wrong Visual Studio appeared first on Visual Studio Blog.</p>",
+    "tldr": "Visual Studio 2026 supports per-solution color themes and configurations via a new settings architecture. Solution-specific settings are persisted in a JSON file at the solution root and can be committed to source control.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Settings can be scoped directly to the open solution via the Applies to dropdown in Tools &gt; Options.</li><li>Theme changes and solution-level preferences take effect immediately without requiring an IDE restart.</li><li>Settings are stored in settings.VisualStudio.json located at the solution root alongside .sln or .slnx files.</li><li>The settings file can be committed to version control to standardize setups across teams, or git-ignored for personal scoping.</li><li>Solution settings do not overwrite machine-level user profiles, automatically falling back when removed.</li></ul><h3>Why it matters</h3><p>Helps developers visually distinguish multiple concurrently open solutions to prevent working in the wrong repository, while enabling teams to share standardized IDE configurations via source control.</p>",
     "tags": [
       "visualstudio",
-      "dotnet"
+      "dotnet",
+      "visual studio",
+      "ide",
+      "configuration",
+      "developer experience"
     ],
     "sources": [
       {
@@ -11179,9 +11336,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-10T17:55:34.224Z",
-    "updatedAt": "2026-12-10T17:55:34.224Z",
+    "updatedAt": "2026-12-11T19:15:38.716Z",
     "publishedAt": "2026-09-02T14:00:12.000Z",
     "runId": "8e75bdf6-a270-4732-b8d0-edadfac01163"
   },
@@ -12488,46 +12645,6 @@
     "createdAt": "2026-10-24T17:34:52.694Z",
     "updatedAt": "2026-10-24T17:34:52.694Z",
     "publishedAt": "2026-08-13T19:30:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "1ce49ecc-de11-45bb-ac12-5b6943447d6f",
-    "slug": "loop-engineering-with-super-mario-and-twelve-ai-coding-agents",
-    "title": "Loop Engineering with Super Mario and Twelve AI Coding Agents",
-    "tldr": "An experiment evaluating twelve AI coding agents on identical Angular tasks revealed large variances in cost and execution time. Agents were tasked with implementing game mechanics deep inside an existing Super Mario clone codebase.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Twelve agents implemented a Koopa Troopa enemy and jump-bounce mechanics in a single Angular-based Super Mario clone.</li><li>Tasks required modifying core game loops, physics, and collision systems rather than isolated CRUD functionality.</li><li>The evaluation showed a 160-fold spread in cost and a 19-fold difference in wall-clock completion time across the agents.</li><li>Token consumption was heavily driven by how agents managed context accumulation across iterative loops rather than turn count alone.</li></ul><h3>Why it matters</h3><p>The test highlights how context accumulation and agent loop designs dramatically impact the cost and speed of using AI models in complex codebases.</p>",
-    "tags": [
-      "angular",
-      "ai-agents",
-      "benchmarking",
-      "ai",
-      "development",
-      "ai agents",
-      "software development"
-    ],
-    "sources": [
-      {
-        "sourceId": "6b4f9823bf00",
-        "siteName": "Angular Architects",
-        "url": "https://www.angulararchitects.io/en/blog/loop-engineering-with-super-mario-and-twelve-ai-coding-agents/",
-        "title": "Loop Engineering with Super Mario and Twelve AI Coding Agents",
-        "publishedAt": "2026-08-12T22:25:30.000Z"
-      },
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/loop-engineering-mit-super-mario-und-zw-lf-ki-coding-agenten/",
-        "title": "Loop Engineering mit Super Mario und zwölf KI-Coding-Agenten",
-        "publishedAt": "2026-08-13T00:00:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-26T08:44:24.936Z",
-    "publishedAt": "2026-08-12T22:25:30.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
