@@ -1,5 +1,37 @@
 [
   {
+    "id": "88df0306-1bd0-4569-93ec-62572a33969a",
+    "slug": "vertical-slices-aged-better-than-layered-architecture-in-the-ai-era",
+    "title": "Vertical Slices Aged Better Than Layered Architecture in the AI Era",
+    "tldr": "Vertical Slice Architecture places a feature's command, handler, and endpoint into a single file, making it more efficient for AI coding agents than multi-project layered architecture. In tests, the approach reduced file access, lowered token costs by about 10%, and minimized merge conflicts between parallel agents.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>In a .NET benchmark running five tasks across Clean Architecture and Vertical Slice Architecture, AI agents read 81 files compared to 144, reducing average run costs by roughly 10%.</li><li>Keeping a feature's command, handler, and endpoint in one file allows coding agents to add capabilities without modifying shared repositories or controller files.</li><li>Developing features via separate vertical slice files reduces merge conflicts when multiple AI agents work on the codebase concurrently.</li><li>To ensure reliability when avoiding repository abstractions and directly using DbContext, integration tests should be used rather than mocking database contexts.</li></ul><h3>Why it matters</h3><p>Structuring codebases into vertical slices rather than layered architectures can improve AI-assisted development by reducing the context size required by coding agents. This leads to lower API costs, faster iteration, and fewer coordination issues during automated code generation.</p>",
+    "tags": [
+      "architecture",
+      "ai",
+      "software-design",
+      ".net",
+      "ai coding",
+      "software engineering"
+    ],
+    "sources": [
+      {
+        "sourceId": "3958049ea454",
+        "siteName": "Milan Jovanović",
+        "url": "https://milanjovanovic.tech/blog/vertical-slices-vs-layered-architecture-ai-agents",
+        "title": "Vertical Slices Aged Better Than Layered Architecture in the AI Era",
+        "publishedAt": "2026-12-12T00:00:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-12T17:56:03.379Z",
+    "updatedAt": "2026-12-12T17:56:03.379Z",
+    "publishedAt": "2026-12-12T00:00:00.000Z",
+    "runId": "21714e51-0fc6-4525-b3a8-2610d23869f1"
+  },
+  {
     "id": "92261303-39be-4c5a-b95b-5c9af19b31ca",
     "slug": "github-desktop-4-0-adds-per-account-authorship-and-copilot-assisted-commits",
     "title": "GitHub Desktop 4.0 Adds Per-Account Authorship and Copilot-Assisted Commits",
@@ -12575,76 +12607,6 @@
     "createdAt": "2026-10-24T17:34:52.694Z",
     "updatedAt": "2026-10-24T17:34:52.694Z",
     "publishedAt": "2026-08-15T00:00:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "fbf5dfe2-4ccf-453e-8435-9aaa6debfc85",
-    "slug": "the-forms-evolution-web-ai-and-architectural-vision",
-    "title": "The Forms Evolution, Web AI, and Architectural Vision!",
-    "tldr": "The Angular blog highlighted community developments covering the evolution of Angular forms toward Signal Forms, client-side Web AI integration, and modern architectural practices. New tutorials and podcast discussions also focused on pragmatic AI tooling and test suites.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Form architectures have shifted from legacy template-driven patterns toward reactive Signal Forms APIs.</li><li>Client-side machine learning and Web AI features enable faster, privacy-oriented processing directly in the browser.</li><li>The Dev Life podcast released episodes focusing on the v21 roadmap, modern architecture, and AI strategies in production.</li><li>Community coding challenges were released covering nested structures and dynamic form arrays using modern primitives.</li></ul><h3>Why it matters</h3><p>It outlines the broader Angular ecosystem's transition toward signal-based reactivity and client-side AI integration in web development.</p>",
-    "tags": [
-      "angular",
-      "forms",
-      "ai",
-      "architecture",
-      "web development",
-      "web ai",
-      "signal forms"
-    ],
-    "sources": [
-      {
-        "sourceId": "0d2eacde2168",
-        "siteName": "Angular Blog",
-        "url": "https://blog.angular.dev/the-forms-evolution-web-ai-and-architectural-vision-4f96634b0ae3?source=rss----447683c3d9a3---4",
-        "title": "The Forms Evolution, Web AI, and Architectural Vision!",
-        "publishedAt": "2026-08-14T13:01:03.000Z"
-      },
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/the-forms-evolution-web-ai-and-architectural-vision/",
-        "title": "The Forms Evolution, Web AI, and Architectural Vision! 🧬🤖",
-        "publishedAt": "2026-08-14T00:00:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-26T08:44:24.936Z",
-    "publishedAt": "2026-08-14T13:01:03.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "b1adc775-c18d-458b-9271-614a2fad09c1",
-    "slug": "routing-and-failover-for-microsoft-extensions-ai",
-    "title": "Routing and Failover for Microsoft.Extensions.AI",
-    "tldr": "Microsoft.Extensions.AI introduces experimental routing and failover primitives—including RoutingChatClient, SemanticRoutingChatClient, and FailoverChatClient—to help applications natively manage model selection, semantic content-based routing, and reliability.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>RoutingChatClient serves as an abstract IChatClient base class for forwarding requests based on custom policies.</li><li>SemanticRoutingChatClient embeds user messages and matches them against example utterances to route requests by semantic meaning.</li><li>FailoverChatClient and OrderedFailoverChatClient provide automatic retry loops across backup providers if a selected client fails before output generation.</li><li>Request-level options persist across retries, while route-level options apply client-specific configurations.</li></ul><h3>Why it matters</h3><p>These native abstractions allow applications to optimize costs, lower latency, and implement robust failover policies directly within .NET AI workflows.</p>",
-    "tags": [
-      ".net",
-      "ai",
-      "routing",
-      "architecture"
-    ],
-    "sources": [
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/routing-and-failover-for-microsoft-extensions-ai/",
-        "title": "Routing and Failover for Microsoft.Extensions.AI",
-        "publishedAt": "2026-08-13T19:30:00.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-13T19:30:00.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
