@@ -12579,34 +12579,5 @@
     "updatedAt": "2026-10-26T08:44:24.936Z",
     "publishedAt": "2026-08-16T00:00:00.000Z",
     "runId": "70dc8a98-8b0e-4a27-9dda-5a0b2560802b"
-  },
-  {
-    "id": "dbf9c9f5-6f30-4d86-928e-508eb4f2ea65",
-    "slug": "how-do-you-build-a-social-media-feed-system-design",
-    "title": "How Do You Build a Social Media Feed? (System Design)",
-    "tldr": "Social media feeds shift from naive read-time queries to write-time fan-out architectures as read-to-write ratios scale. Using a single-writer architecture and caching post IDs rather than full documents enables efficient system scaling.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Read-time fan-out merges followed accounts live, which works at small scale but degrades rapidly as read-to-write ratios climb.</li><li>A single-writer rule ensures atomic commit order for posts and events before distribution.</li><li>Write-time fan-out appends post IDs to individual follower timeline caches via background workers.</li><li>Caching lightweight post IDs instead of full document objects significantly reduces memory consumption.</li></ul><h3>Why it matters</h3><p>Designing feed architectures properly prevents performance degradation and database exhaustion under high-throughput social application workloads.</p>",
-    "tags": [
-      "system design",
-      "architecture",
-      "caching"
-    ],
-    "sources": [
-      {
-        "sourceId": "3958049ea454",
-        "siteName": "Milan Jovanović",
-        "url": "https://milanjovanovic.tech/blog/how-do-you-build-a-social-media-feed-system-design",
-        "title": "How Do You Build a Social Media Feed? (System Design)",
-        "publishedAt": "2026-08-15T00:00:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-15T00:00:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
