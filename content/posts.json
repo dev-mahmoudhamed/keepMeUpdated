@@ -1,5 +1,104 @@
 [
   {
+    "id": "ff4fd874-d445-4ed7-94df-d9cd4c7360b9",
+    "slug": "copilot-cli-prerelease-speeds-browser-use-fixes-sign-in-reuse",
+    "title": "Copilot CLI Prerelease Speeds Browser Use, Fixes Sign-In Reuse",
+    "tldr": "GitHub Copilot CLI prerelease version 1.0.126-4 has been released. The update upgrades Browser Use and addresses sign-in and limit handling issues.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Browser Use has been updated to version 0.4.0.</li><li>Shared MCP sign-ins have been fixed.</li><li>Account-wide request-limit handling has been resolved.</li></ul><h3>Why it matters</h3><p>This release stabilizes authentication and quota enforcement when using shared MCP connections while upgrading underlying browser automation tooling.</p>",
+    "tags": [
+      "copilot",
+      "cli",
+      "github",
+      "ai",
+      "github copilot",
+      "mcp",
+      "developer tools"
+    ],
+    "sources": [
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/12/14/copilot-cli-prerelease-speeds-browser-use-and-fixes-sign-in-reuse.aspx",
+        "title": "Copilot CLI Prerelease Speeds Browser Use, Fixes Sign-In Reuse",
+        "publishedAt": "2026-12-14T20:00:00.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-14T18:54:28.611Z",
+    "updatedAt": "2026-12-14T18:54:28.611Z",
+    "publishedAt": "2026-12-14T20:00:00.000Z",
+    "runId": "3bb449a4-6141-4bd5-9579-3b9198cd9541"
+  },
+  {
+    "id": "542aab67-63cb-4d30-89ee-1c2296dd8459",
+    "slug": "why-won-t-this-hoverbot-follow-the-player-let-rider-set-up-an-ai-agent-to-find-o",
+    "title": "Why Won’t This HoverBot Follow the Player? Let Rider Set up an AI Agent to Find out",
+    "tldr": "JetBrains Rider 2026.3.1 introduces built-in tooling to configure AI agents for Unity development. The guided workflow connects agents directly to project code and running Unity Editor scenes.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Rider 2026.3.1 introduces automated setup for the Unity CLI, Unity Pipeline package, and unity-cli skill.</li><li>Agents such as Claude Code, Junie, Codex, or GitHub Copilot CLI can interact with project files and open Unity Editor scenes via the CLI or optional MCP servers.</li><li>Requires Unity 6.0 LTS or later to control the Unity Editor instance.</li><li>Unity's CLI built-in MCP server replaces the deprecated MCP server from the AI Assistant package.</li></ul><h3>Why it matters</h3><p>AI coding assistants can now directly inspect scene overrides, prefabs, and running editor instances, enabling automated investigation of bugs that span both code and Unity scenes.</p>",
+    "tags": [
+      "rider",
+      "unity",
+      "jetbrains",
+      "ai",
+      "jetbrains rider",
+      "ai agents",
+      "game development"
+    ],
+    "sources": [
+      {
+        "sourceId": "b2ecdce82e12",
+        "siteName": "JetBrains .NET Blog",
+        "url": "https://blog.jetbrains.com/dotnet/2026/12/14/why-won-t-this-hoverbot-follow-the-player-let-rider-set-up-an-ai-agent-to-find-out/",
+        "title": "Why Won’t This HoverBot Follow the Player? Let Rider Set up an AI Agent to Find out",
+        "publishedAt": "2026-12-14T18:00:09.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-14T18:54:28.611Z",
+    "updatedAt": "2026-12-14T18:54:28.611Z",
+    "publishedAt": "2026-12-14T18:00:09.000Z",
+    "runId": "3bb449a4-6141-4bd5-9579-3b9198cd9541"
+  },
+  {
+    "id": "41cfb3f4-aafb-4905-a596-19ee21accef5",
+    "slug": "exactly-once-delivery-is-sometimes-a-myth",
+    "title": "Exactly-once delivery is sometimes a myth",
+    "tldr": "C# Digest issue #638 features articles on distributed system patterns, AI-driven debugging, and new .NET document extraction APIs. Topics include idempotent message processing, crash dump analysis with AI agents, and cross-backend distributed locks.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Guidance on building idempotent consumers and using idempotency keys to handle duplicate message queue deliveries.</li><li>A workflow using dotnet-dump analyze and AI agents to identify failing inputs directly from .NET crash dumps.</li><li>Architecture patterns focusing on inward dependencies across Clean, Hexagonal, and Onion styles.</li><li>Using the DistributedLock library with Redis or PostgreSQL backends to manage synchronization across multi-instance apps.</li><li>The preview of .NET's new DocumentExtractionClient API for extracting structured data from PDFs, scans, and Office files.</li></ul><h3>Why it matters</h3><p>The roundup covers foundational architecture and resiliency patterns alongside emerging agentic workflows for .NET diagnostics and unified document processing.</p>",
+    "tags": [
+      "architecture",
+      "distributed-systems",
+      "messaging",
+      ".net",
+      "c#",
+      "debugging",
+      "cloud"
+    ],
+    "sources": [
+      {
+        "sourceId": "612edc942ee0",
+        "siteName": "C# Digest",
+        "url": "https://csharpdigest.net/newsletters/2428-exactly-once-delivery-is-sometimes-a-myth",
+        "title": "Exactly-once delivery is sometimes a myth",
+        "publishedAt": "2026-12-13T19:35:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-14T18:54:28.611Z",
+    "updatedAt": "2026-12-14T18:54:28.611Z",
+    "publishedAt": "2026-12-13T19:35:00.000Z",
+    "runId": "3bb449a4-6141-4bd5-9579-3b9198cd9541"
+  },
+  {
     "id": "88df0306-1bd0-4569-93ec-62572a33969a",
     "slug": "vertical-slices-aged-better-than-layered-architecture-in-the-ai-era",
     "title": "Vertical Slices Aged Better Than Layered Architecture in the AI Era",
@@ -12548,36 +12647,5 @@
     "updatedAt": "2026-12-09T16:17:00.458Z",
     "publishedAt": "2026-08-17T05:29:56.000Z",
     "runId": "b6ff8d89-cb5b-490d-affb-0347834edcf0"
-  },
-  {
-    "id": "5cee54be-0b42-4803-97da-6c3aa9645449",
-    "slug": "the-angular-pattern-that-needs-no-provider",
-    "title": "The Angular pattern that needs no Provider",
-    "tldr": "Custom inject functions can manage component-scoped logic directly in field initializers without declaring a service provider or host directive. This approach ties isolated state, lifecycle cleanup, and element references directly to the caller's injection context.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Component-scoped services require provider declarations on element injectors, which can silently break if omitted.</li><li>Host directives encapsulate element-level behavior but introduce extra metadata boilerplate.</li><li>Angular's inject() can run inside standalone functions invoked during field initialization when the injection context is active.</li><li>The custom inject function pattern can access ElementRef and DestroyRef while returning plain values, Signals, or Observables without dedicated classes.</li></ul><h3>Why it matters</h3><p>Developers can create lightweight, reusable component features without introducing unnecessary classes, providers, or directive metadata into the DI container.</p>",
-    "tags": [
-      "angular",
-      "community",
-      "dependency injection",
-      "signals",
-      "architecture"
-    ],
-    "sources": [
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/the-angular-pattern-that-needs-no-provider/",
-        "title": "The Angular pattern that needs no Provider",
-        "publishedAt": "2026-08-16T00:00:00.000Z"
-      }
-    ],
-    "relevance": 5,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-26T08:44:24.936Z",
-    "updatedAt": "2026-10-26T08:44:24.936Z",
-    "publishedAt": "2026-08-16T00:00:00.000Z",
-    "runId": "70dc8a98-8b0e-4a27-9dda-5a0b2560802b"
   }
 ]
