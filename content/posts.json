@@ -1,5 +1,194 @@
 [
   {
+    "id": "55e638c4-0390-40ba-aaa2-521831d7a279",
+    "slug": "introducing-idecisionclient-experimental-ask-ai-models-for-decisions-in-net",
+    "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+    "tldr": "Microsoft introduced IDecisionClient, an experimental .NET abstraction in Microsoft.Extensions.AI for querying decision-focused AI models. Rather than returning generative text, it evaluates closed-form questions and outputs probability distributions across predetermined choices.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Provides the GetDecisionAsync API within Microsoft.Extensions.AI.Abstractions to query both cloud-hosted and local models.</li><li>Supports three question formats: binary (yes/no), choice (picking an option from a list), and score (ordered numerical scale).</li><li>Calculates probabilities for defined answers instead of relying on token-by-token text generation.</li><li>Aimed at business workflows involving unstructured inputs where acceptable outcomes are predefined, such as support ticket routing or policy checks.</li><li>Open-ended tasks such as document summarization or writing responses are not supported and remain intended for chat models.</li></ul><h3>Why it matters</h3><p>Traditional chat models make confidence tracking difficult for programmatic workflows because they generate free-form text. IDecisionClient allows applications to inspect clear probability scores to reliably automate actions or escalate low-confidence items to humans.</p>",
+    "tags": [
+      ".net",
+      "ai",
+      "dotnet",
+      "c#",
+      "apis"
+    ],
+    "sources": [
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+        "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+        "publishedAt": "2026-12-15T18:05:00.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-15T22:52:15.491Z",
+    "updatedAt": "2026-12-15T22:52:15.491Z",
+    "publishedAt": "2026-12-15T18:05:00.000Z",
+    "runId": "be78b661-8096-4d85-9cce-b357cf957edb"
+  },
+  {
+    "id": "f0d4a3d6-0970-4f2c-b6d7-987345e346c8",
+    "slug": "angular-cli-22-2-4-released",
+    "title": "Angular CLI 22 updates",
+    "tldr": "Angular CLI v22 introduces deprecations for schematic testing configurations and the ng-packagr builder. Future releases will transition to a native library builder and mandate Vitest for new projects.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Angular CLI v22 introduces deprecations for schematic testing setups.</li><li>The ng-packagr builder is deprecated in favor of an upcoming native library builder.</li><li>Vitest will be required for new projects in future Angular releases.</li></ul><h3>Why it matters</h3><p>Angular developers will need to prepare their tooling pipelines for changes in library packaging and automated testing workflows as legacy builders are replaced.</p>",
+    "tags": [
+      "angular",
+      "angular cli",
+      "typescript",
+      "frontend",
+      "cli",
+      "release",
+      "tooling",
+      "javascript",
+      "vitest",
+      "build tools"
+    ],
+    "sources": [
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.4.0-next.1",
+        "title": "Angular CLI 22.4.0-next.1",
+        "publishedAt": "2026-12-15T17:22:20.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.4.0-next.0",
+        "title": "Angular CLI 22.4.0-next.0",
+        "publishedAt": "2026-12-10T21:41:55.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.1",
+        "title": "Angular CLI 22.3.1",
+        "publishedAt": "2026-12-09T20:31:47.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0",
+        "title": "Angular CLI 22.3.0",
+        "publishedAt": "2026-11-19T00:39:02.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.8",
+        "title": "Angular CLI 22.2.8",
+        "publishedAt": "2026-11-18T21:07:50.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-rc.0",
+        "title": "Angular CLI 22.3.0-rc.0",
+        "publishedAt": "2026-11-12T14:03:01.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.7",
+        "title": "Angular CLI 22.2.7",
+        "publishedAt": "2026-11-12T13:32:42.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.5",
+        "title": "Angular CLI 22.3.0-next.5",
+        "publishedAt": "2026-11-05T00:11:35.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.6",
+        "title": "Angular CLI 22.2.6",
+        "publishedAt": "2026-11-04T22:41:48.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.4",
+        "title": "Angular CLI 22.3.0-next.4",
+        "publishedAt": "2026-10-28T10:05:41.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.5",
+        "title": "Angular CLI 22.2.5",
+        "publishedAt": "2026-10-28T10:00:30.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.4",
+        "title": "Angular CLI 22.2.4",
+        "publishedAt": "2026-10-22T13:38:22.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.1",
+        "title": "Angular CLI 22.3.0-next.1",
+        "publishedAt": "2026-10-07T07:14:29.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.2",
+        "title": "Angular CLI 22.2.2",
+        "publishedAt": "2026-10-07T07:10:57.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-10-23T08:25:16.497Z",
+    "updatedAt": "2026-12-15T22:52:15.491Z",
+    "publishedAt": "2026-12-15T17:22:20.000Z",
+    "runId": "1a7ac32b-3a42-492a-84fb-4d9af6a48766"
+  },
+  {
+    "id": "a4f41aae-79e5-43f2-829b-515e03977538",
+    "slug": "small-things-ai-can-improve-inside-your-angular-app",
+    "title": "Small Things AI Can Improve Inside Your Angular App",
+    "tldr": "A guide demonstrates integrating AI models into Angular applications for subtle UX features without requiring conversational chat widgets. It covers using a Node.js proxy and Angular Signals for tasks like automated image alt-text generation and natural language filtering.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Architects a client interface (AiProvider) backed by a thin Node.js proxy to protect API tokens when connecting to models like Gemini.</li><li>Uses an attribute directive to generate missing accessibility alt text automatically for images.</li><li>Converts natural language input into structured filter forms using Angular Signals and resources.</li><li>Applies AI models to perform intelligent form validation based on input quality rather than basic syntax checks.</li></ul><h3>Why it matters</h3><p>Demonstrates practical approaches for incorporating LLMs into frontend applications as invisible UX enhancements rather than intrusive chatbots, utilizing modern Angular state primitives like Signals.</p>",
+    "tags": [
+      "angular",
+      "ai",
+      "frontend",
+      "typescript",
+      "accessibility"
+    ],
+    "sources": [
+      {
+        "sourceId": "cc5b5afd9ba7",
+        "siteName": "Angular Space",
+        "url": "https://www.angularspace.com/small-things-ai-can-improve-inside-your-angular-app/",
+        "title": "Small Things AI Can Improve Inside Your Angular App",
+        "publishedAt": "2026-12-15T13:45:01.000Z"
+      }
+    ],
+    "relevance": 4,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-15T22:52:15.491Z",
+    "updatedAt": "2026-12-15T22:52:15.491Z",
+    "publishedAt": "2026-12-15T13:45:01.000Z",
+    "runId": "be78b661-8096-4d85-9cce-b357cf957edb"
+  },
+  {
     "id": "ff4fd874-d445-4ed7-94df-d9cd4c7360b9",
     "slug": "copilot-cli-prerelease-speeds-browser-use-fixes-sign-in-reuse",
     "title": "Copilot CLI Prerelease Speeds Browser Use, Fixes Sign-In Reuse",
@@ -191,126 +380,6 @@
     "updatedAt": "2026-12-11T19:15:38.716Z",
     "publishedAt": "2026-12-11T15:01:06.000Z",
     "runId": "fd094655-134f-4943-8aaf-ab656f5210c9"
-  },
-  {
-    "id": "f0d4a3d6-0970-4f2c-b6d7-987345e346c8",
-    "slug": "angular-cli-22-2-4-released",
-    "title": "Angular CLI 22 updates",
-    "tldr": "Angular CLI v22 introduces deprecations for schematic testing configurations and the ng-packagr builder. Future versions will mandate Vitest for new projects and rely on a native library builder.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>The testRunner option in application, library, and ng-new schematics is deprecated.</li><li>New projects will be configured exclusively with Vitest in a future release.</li><li>The @angular/build:ng-packagr builder and programmatic APIs (executeNgPackagrBuilder, NgPackagrBuilderOptions) are deprecated.</li><li>Developers are directed to adopt the @angular/build:library builder instead.</li></ul><h3>Why it matters</h3><p>Teams maintaining Angular workspaces must prepare to migrate library builds to @angular/build:library and plan their unit testing strategies around Vitest.</p>",
-    "tags": [
-      "angular",
-      "angular cli",
-      "typescript",
-      "frontend",
-      "cli",
-      "release",
-      "tooling",
-      "javascript",
-      "vitest",
-      "build tools"
-    ],
-    "sources": [
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.4.0-next.0",
-        "title": "Angular CLI 22.4.0-next.0",
-        "publishedAt": "2026-12-10T21:41:55.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.1",
-        "title": "Angular CLI 22.3.1",
-        "publishedAt": "2026-12-09T20:31:47.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0",
-        "title": "Angular CLI 22.3.0",
-        "publishedAt": "2026-11-19T00:39:02.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.8",
-        "title": "Angular CLI 22.2.8",
-        "publishedAt": "2026-11-18T21:07:50.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-rc.0",
-        "title": "Angular CLI 22.3.0-rc.0",
-        "publishedAt": "2026-11-12T14:03:01.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.7",
-        "title": "Angular CLI 22.2.7",
-        "publishedAt": "2026-11-12T13:32:42.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.5",
-        "title": "Angular CLI 22.3.0-next.5",
-        "publishedAt": "2026-11-05T00:11:35.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.6",
-        "title": "Angular CLI 22.2.6",
-        "publishedAt": "2026-11-04T22:41:48.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.4",
-        "title": "Angular CLI 22.3.0-next.4",
-        "publishedAt": "2026-10-28T10:05:41.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.5",
-        "title": "Angular CLI 22.2.5",
-        "publishedAt": "2026-10-28T10:00:30.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.4",
-        "title": "Angular CLI 22.2.4",
-        "publishedAt": "2026-10-22T13:38:22.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.1",
-        "title": "Angular CLI 22.3.0-next.1",
-        "publishedAt": "2026-10-07T07:14:29.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.2",
-        "title": "Angular CLI 22.2.2",
-        "publishedAt": "2026-10-07T07:10:57.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-23T08:25:16.497Z",
-    "updatedAt": "2026-12-11T19:15:38.716Z",
-    "publishedAt": "2026-12-10T21:41:55.000Z",
-    "runId": "1a7ac32b-3a42-492a-84fb-4d9af6a48766"
   },
   {
     "id": "54728575-b3da-42bb-9cf1-86608345348a",
@@ -12614,38 +12683,5 @@
     "updatedAt": "2026-10-24T17:34:52.694Z",
     "publishedAt": "2026-08-18T05:14:24.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "3075c81c-7bb4-4933-9357-4e7033e60ded",
-    "slug": "use-aspire-to-implement-and-deploy-the-bff-security-architecture",
-    "title": "Use Aspire to implement and deploy the BFF security architecture",
-    "tldr": "A guide outlines implementing a Backend-for-Frontend (BFF) security architecture using .NET Aspire, ASP.NET Core, and Angular. The setup secures downstream APIs with Auth0 and manages reverse proxy routing through YARP.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>.NET Aspire's AppHost is used to declare container links, routing paths, and environment settings in C# code for both local and production environments.</li><li>YARP is configured in code via Aspire to manage reverse proxy routing across the frontend and downstream APIs.</li><li>The Angular frontend is integrated for local development using the AddJavaScriptApp method.</li><li>Auth0 configuration relies on app.settings, with an identified limitation on user info endpoints when using DPoP client assertions.</li></ul><h3>Why it matters</h3><p>.NET Aspire reduces orchestration complexity when configuring secure BFF architectures, reverse proxies, and third-party authentication in multi-project applications.</p>",
-    "tags": [
-      "aspnetcore",
-      "security",
-      ".net aspire",
-      "bff",
-      "angular",
-      "auth0",
-      "yarp"
-    ],
-    "sources": [
-      {
-        "sourceId": "6752279e1d66",
-        "siteName": "Damien Bowden",
-        "url": "https://damienbod.com/2026/08/17/use-aspire-to-implement-and-deploy-the-bff-security-architecture/",
-        "title": "Use Aspire to implement and deploy the BFF security architecture",
-        "publishedAt": "2026-08-17T05:29:56.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-12-08T14:08:43.236Z",
-    "updatedAt": "2026-12-09T16:17:00.458Z",
-    "publishedAt": "2026-08-17T05:29:56.000Z",
-    "runId": "b6ff8d89-cb5b-490d-affb-0347834edcf0"
   }
 ]
