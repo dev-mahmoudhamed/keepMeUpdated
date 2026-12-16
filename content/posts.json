@@ -1,5 +1,259 @@
 [
   {
+    "id": "963a84b1-dcef-4d28-bd49-8385fc4a6e1d",
+    "slug": "angular-components-22-updates",
+    "title": "Angular components 22 updates",
+    "tldr": "Angular Components released version 22.4.0-next.0 alongside maintenance releases across the 22.3.x and 22.2.x release lines. The releases span the Material, CDK, and ARIA packages.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Releases include preview versions reaching 22.4.0-next.2.</li><li>Maintenance and patch updates published across the 22.3.x and 22.2.x streams.</li><li>Updates cover the core component packages including material, cdk, and aria.</li></ul><h3>Why it matters</h3><p>Keeps Angular Material and CDK packages aligned with upstream Angular framework releases and provides maintenance patches for stable branches.</p>",
+    "tags": [
+      "angular",
+      "material",
+      "release",
+      "angular components",
+      "angular material",
+      "accessibility",
+      "material design",
+      "aria",
+      "frontend",
+      "cdk"
+    ],
+    "sources": [
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.3",
+        "title": "Angular components 22.4.0-next.3",
+        "publishedAt": "2026-12-16T08:37:28.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.4",
+        "title": "Angular components 22.3.4",
+        "publishedAt": "2026-12-16T08:31:29.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.2",
+        "title": "Angular components 22.4.0-next.2",
+        "publishedAt": "2026-12-10T12:32:14.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.3",
+        "title": "Angular components 22.3.3",
+        "publishedAt": "2026-12-10T12:27:59.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.1",
+        "title": "Angular components 22.4.0-next.1",
+        "publishedAt": "2026-12-02T09:55:55.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.2",
+        "title": "Angular components 22.3.2",
+        "publishedAt": "2026-12-02T09:48:13.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.1",
+        "title": "Angular components v22.3.1",
+        "publishedAt": "2026-11-25T13:18:24.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.0",
+        "title": "Angular components 22.4.0-next.0",
+        "publishedAt": "2026-11-18T09:39:45.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0",
+        "title": "Angular components 22.3.0",
+        "publishedAt": "2026-11-18T09:35:47.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-rc.0",
+        "title": "Angular components 22.3.0-rc.0",
+        "publishedAt": "2026-11-11T11:19:52.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.7",
+        "title": "Angular components 22.2.7",
+        "publishedAt": "2026-11-11T11:16:03.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.5",
+        "title": "Angular components 22.3.0-next.5",
+        "publishedAt": "2026-11-04T12:23:08.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.6",
+        "title": "Angular components 22.2.6",
+        "publishedAt": "2026-11-04T11:58:40.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.4",
+        "title": "Angular components 22.3.0-next.4",
+        "publishedAt": "2026-10-28T17:44:49.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.5",
+        "title": "Angular components 22.2.5",
+        "publishedAt": "2026-10-28T17:38:26.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.3",
+        "title": "Angular components 22.3.0-next.3",
+        "publishedAt": "2026-10-21T10:01:13.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.4",
+        "title": "Angular components 22.2.4",
+        "publishedAt": "2026-10-21T09:49:03.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.2",
+        "title": "Angular components 22.3.0-next.2",
+        "publishedAt": "2026-10-14T15:24:48.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.3",
+        "title": "Angular components 22.2.3",
+        "publishedAt": "2026-10-14T15:07:56.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.1",
+        "title": "Angular components 22.3.0-next.1",
+        "publishedAt": "2026-10-07T16:24:46.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.2",
+        "title": "Angular components 22.2.2",
+        "publishedAt": "2026-10-07T14:59:58.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.0",
+        "title": "Angular components 22.3.0-next.0",
+        "publishedAt": "2026-09-30T08:15:20.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.1",
+        "title": "Angular components 22.2.1",
+        "publishedAt": "2026-09-30T08:07:47.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.0",
+        "title": "Angular components 22.2.0",
+        "publishedAt": "2026-09-23T12:12:09.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.1.8",
+        "title": "Angular components 22.1.8",
+        "publishedAt": "2026-09-23T12:03:55.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-10-24T17:34:52.694Z",
+    "updatedAt": "2026-12-16T14:08:48.445Z",
+    "publishedAt": "2026-12-16T08:37:28.000Z",
+    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
+  },
+  {
+    "id": "2eedb5ab-3390-4f70-ac6a-cbe913399945",
+    "slug": "aspire-17-updates",
+    "title": "Aspire 17 updates",
+    "tldr": "Aspire 17.0.1 fixes AppHost updates, channel handling, and UI layout issues following Aspire 17.0. Aspire 17.0 brought a resource-first dashboard, preview Go AppHosts, and stabilized .NET project hosting while raising the minimum runtime to .NET 10.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Aspire 17.0.1 honors configured channels during updates, adds a --dry-run validation flag, surfaces NuGet/MSBuild diagnostics, and fixes layout switching for narrow dashboard views.</li><li>Aspire 17.0 introduced a resource-first observability dashboard with search, filtering, sparklines, and Mermaid diagram export.</li><li>Go AppHosts are supported in preview with launch, debugging, and SDK export tooling.</li><li>Aspire.Hosting.Dotnet graduated to stable, adding SDK-style C#, F#, and Visual Basic support alongside parallel project group builds.</li><li>The minimum required runtime for Aspire is updated to .NET 10.</li></ul><h3>Why it matters</h3><p>Aspire standardizes cloud-native orchestration and telemetry across multiple languages, moving beyond .NET to include Go and modern web frameworks.</p>",
+    "tags": [
+      "dotnet",
+      "aspire",
+      "release",
+      ".net",
+      "kubernetes",
+      "azure",
+      "cloud",
+      ".net 10",
+      "go",
+      "cloud native"
+    ],
+    "sources": [
+      {
+        "sourceId": "87b273ebaa32",
+        "siteName": "Aspire releases",
+        "url": "https://github.com/microsoft/aspire/releases/tag/v17.0.2",
+        "title": "Aspire 17.0.2",
+        "publishedAt": "2026-12-16T07:04:20.000Z"
+      },
+      {
+        "sourceId": "87b273ebaa32",
+        "siteName": "Aspire releases",
+        "url": "https://github.com/microsoft/aspire/releases/tag/v17.0.1",
+        "title": "Aspire 17.0.1",
+        "publishedAt": "2026-12-04T16:34:10.000Z"
+      },
+      {
+        "sourceId": "87b273ebaa32",
+        "siteName": "Aspire releases",
+        "url": "https://github.com/microsoft/aspire/releases/tag/v17.0.0",
+        "title": "Aspire 17.0.0",
+        "publishedAt": "2026-11-18T06:50:03.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-11-18T11:25:43.947Z",
+    "updatedAt": "2026-12-16T14:08:48.445Z",
+    "publishedAt": "2026-12-16T07:04:20.000Z",
+    "runId": "26a48a86-df81-4eb4-a2d2-21736c4ff1fc"
+  },
+  {
     "id": "55e638c4-0390-40ba-aaa2-521831d7a279",
     "slug": "introducing-idecisionclient-experimental-ask-ai-models-for-decisions-in-net",
     "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
@@ -513,196 +767,6 @@
     "updatedAt": "2026-12-11T19:15:38.716Z",
     "publishedAt": "2026-12-10T18:30:05.000Z",
     "runId": "fd094655-134f-4943-8aaf-ab656f5210c9"
-  },
-  {
-    "id": "963a84b1-dcef-4d28-bd49-8385fc4a6e1d",
-    "slug": "angular-components-22-updates",
-    "title": "Angular components 22 updates",
-    "tldr": "Angular Components released version 22.4.0-next.0 alongside maintenance releases across the 22.3.x and 22.2.x release lines. The releases span the Material, CDK, and ARIA packages.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Releases include preview versions reaching 22.4.0-next.2.</li><li>Maintenance and patch updates published across the 22.3.x and 22.2.x streams.</li><li>Updates cover the core component packages including material, cdk, and aria.</li></ul><h3>Why it matters</h3><p>Keeps Angular Material and CDK packages aligned with upstream Angular framework releases and provides maintenance patches for stable branches.</p>",
-    "tags": [
-      "angular",
-      "material",
-      "release",
-      "angular components",
-      "angular material",
-      "accessibility",
-      "material design",
-      "aria",
-      "frontend",
-      "cdk"
-    ],
-    "sources": [
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.2",
-        "title": "Angular components 22.4.0-next.2",
-        "publishedAt": "2026-12-10T12:32:14.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.3",
-        "title": "Angular components 22.3.3",
-        "publishedAt": "2026-12-10T12:27:59.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.1",
-        "title": "Angular components 22.4.0-next.1",
-        "publishedAt": "2026-12-02T09:55:55.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.2",
-        "title": "Angular components 22.3.2",
-        "publishedAt": "2026-12-02T09:48:13.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.1",
-        "title": "Angular components v22.3.1",
-        "publishedAt": "2026-11-25T13:18:24.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.0",
-        "title": "Angular components 22.4.0-next.0",
-        "publishedAt": "2026-11-18T09:39:45.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0",
-        "title": "Angular components 22.3.0",
-        "publishedAt": "2026-11-18T09:35:47.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-rc.0",
-        "title": "Angular components 22.3.0-rc.0",
-        "publishedAt": "2026-11-11T11:19:52.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.7",
-        "title": "Angular components 22.2.7",
-        "publishedAt": "2026-11-11T11:16:03.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.5",
-        "title": "Angular components 22.3.0-next.5",
-        "publishedAt": "2026-11-04T12:23:08.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.6",
-        "title": "Angular components 22.2.6",
-        "publishedAt": "2026-11-04T11:58:40.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.4",
-        "title": "Angular components 22.3.0-next.4",
-        "publishedAt": "2026-10-28T17:44:49.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.5",
-        "title": "Angular components 22.2.5",
-        "publishedAt": "2026-10-28T17:38:26.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.3",
-        "title": "Angular components 22.3.0-next.3",
-        "publishedAt": "2026-10-21T10:01:13.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.4",
-        "title": "Angular components 22.2.4",
-        "publishedAt": "2026-10-21T09:49:03.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.2",
-        "title": "Angular components 22.3.0-next.2",
-        "publishedAt": "2026-10-14T15:24:48.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.3",
-        "title": "Angular components 22.2.3",
-        "publishedAt": "2026-10-14T15:07:56.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.1",
-        "title": "Angular components 22.3.0-next.1",
-        "publishedAt": "2026-10-07T16:24:46.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.2",
-        "title": "Angular components 22.2.2",
-        "publishedAt": "2026-10-07T14:59:58.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.0",
-        "title": "Angular components 22.3.0-next.0",
-        "publishedAt": "2026-09-30T08:15:20.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.1",
-        "title": "Angular components 22.2.1",
-        "publishedAt": "2026-09-30T08:07:47.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.0",
-        "title": "Angular components 22.2.0",
-        "publishedAt": "2026-09-23T12:12:09.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.1.8",
-        "title": "Angular components 22.1.8",
-        "publishedAt": "2026-09-23T12:03:55.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-12-11T19:15:38.716Z",
-    "publishedAt": "2026-12-10T12:32:14.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
   {
     "id": "21636411-4af1-4385-804b-f77387875b7c",
@@ -1515,49 +1579,6 @@
     "updatedAt": "2026-12-05T11:42:51.862Z",
     "publishedAt": "2026-12-04T18:05:00.000Z",
     "runId": "fd12389a-159a-4f51-ac74-9f84d5fd95c6"
-  },
-  {
-    "id": "2eedb5ab-3390-4f70-ac6a-cbe913399945",
-    "slug": "aspire-17-updates",
-    "title": "Aspire 17 updates",
-    "tldr": "Aspire 17.0.1 fixes AppHost updates, channel handling, and UI layout issues following Aspire 17.0. Aspire 17.0 brought a resource-first dashboard, preview Go AppHosts, and stabilized .NET project hosting while raising the minimum runtime to .NET 10.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Aspire 17.0.1 honors configured channels during updates, adds a --dry-run validation flag, surfaces NuGet/MSBuild diagnostics, and fixes layout switching for narrow dashboard views.</li><li>Aspire 17.0 introduced a resource-first observability dashboard with search, filtering, sparklines, and Mermaid diagram export.</li><li>Go AppHosts are supported in preview with launch, debugging, and SDK export tooling.</li><li>Aspire.Hosting.Dotnet graduated to stable, adding SDK-style C#, F#, and Visual Basic support alongside parallel project group builds.</li><li>The minimum required runtime for Aspire is updated to .NET 10.</li></ul><h3>Why it matters</h3><p>Aspire standardizes cloud-native orchestration and telemetry across multiple languages, moving beyond .NET to include Go and modern web frameworks.</p>",
-    "tags": [
-      "dotnet",
-      "aspire",
-      "release",
-      ".net",
-      "kubernetes",
-      "azure",
-      "cloud",
-      ".net 10",
-      "go",
-      "cloud native"
-    ],
-    "sources": [
-      {
-        "sourceId": "87b273ebaa32",
-        "siteName": "Aspire releases",
-        "url": "https://github.com/microsoft/aspire/releases/tag/v17.0.1",
-        "title": "Aspire 17.0.1",
-        "publishedAt": "2026-12-04T16:34:10.000Z"
-      },
-      {
-        "sourceId": "87b273ebaa32",
-        "siteName": "Aspire releases",
-        "url": "https://github.com/microsoft/aspire/releases/tag/v17.0.0",
-        "title": "Aspire 17.0.0",
-        "publishedAt": "2026-11-18T06:50:03.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-11-18T11:25:43.947Z",
-    "updatedAt": "2026-12-05T11:42:51.862Z",
-    "publishedAt": "2026-12-04T16:34:10.000Z",
-    "runId": "26a48a86-df81-4eb4-a2d2-21736c4ff1fc"
   },
   {
     "id": "a6223791-6b40-434a-ae38-de4915b2314c",
@@ -12649,39 +12670,6 @@
     "createdAt": "2026-10-24T17:34:52.694Z",
     "updatedAt": "2026-10-24T17:34:52.694Z",
     "publishedAt": "2026-08-19T15:36:45.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "f1b47c19-8fa2-4931-9324-c40932e36bac",
-    "slug": "what-happens-when-you-call-await-a-step-by-step-runtime-breakdown",
-    "title": "What happens when you call await? A step-by-step runtime breakdown",
-    "tldr": "When C# hits an await keyword, the compiler generates a state machine implementing IAsyncStateMachine, dividing the method around each asynchronous call. This mechanism frees the calling thread during long-running tasks by registering a continuation that resumes execution via MoveNext() once the task completes.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Synchronous code blocks the application thread sequentially, whereas asynchronous code non-blockingly initiates tasks and continues execution.</li><li>The compiler generates an IAsyncStateMachine struct or class to track state across asynchronous pauses.</li><li>Awaiting an incomplete task invokes OnCompleted to register a continuation and immediately frees the calling thread.</li><li>Upon operation completion, the runtime uses a ThreadPool thread to queue and resume state machine execution.</li></ul><h3>Why it matters</h3><p>Understanding the internal mechanics of async/await helps developers prevent thread starvation, design non-blocking applications, and correctly reason about execution flow in UI and server environments.</p>",
-    "tags": [
-      "csharp",
-      "async",
-      "dotnet",
-      "internals",
-      "c#",
-      ".net",
-      "asynchronous programming"
-    ],
-    "sources": [
-      {
-        "sourceId": "4ed3c18fe2b2",
-        "siteName": "elmah.io blog",
-        "url": "https://blog.elmah.io/what-happens-when-you-call-await-a-step-by-step-runtime-breakdown/",
-        "title": "What happens when you call await? A step-by-step runtime breakdown",
-        "publishedAt": "2026-08-18T05:14:24.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-18T05:14:24.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
