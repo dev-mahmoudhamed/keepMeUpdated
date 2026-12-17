@@ -1,10 +1,416 @@
 [
   {
+    "id": "21636411-4af1-4385-804b-f77387875b7c",
+    "slug": "angular-22-updates",
+    "title": "Angular 22 updates",
+    "tldr": "Angular has shipped version 22.3.0 alongside subsequent preview builds up through 22.4.0-next.1. The updates affect core packages including compiler, router, and server tooling.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Releases cover versions up to 22.4.0-next.1 and 22.3.x patch builds.</li><li>Updates include changes across compiler-cli, core, forms, router, and platform-server.</li><li>Maintenance releases also span packages such as http and language-service.</li></ul><h3>Why it matters</h3><p>Developers using Angular receive synchronized updates and bug fixes across the framework's core runtime, routing, and compilation packages.</p>",
+    "tags": [
+      "angular",
+      "architecture",
+      "web development",
+      "frontend",
+      "angular 22",
+      "error boundaries",
+      "router resources",
+      "javascript",
+      "typescript",
+      "compilers"
+    ],
+    "sources": [
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.4",
+        "title": "Angular 22.3.4",
+        "publishedAt": "2026-12-16T23:49:29.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.4.0-next.1",
+        "title": "Angular 22.4.0-next.1",
+        "publishedAt": "2026-12-10T00:23:05.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.3",
+        "title": "Angular 22.3.3",
+        "publishedAt": "2026-12-09T23:46:34.000Z"
+      },
+      {
+        "sourceId": "56e621a08449",
+        "siteName": "Angular Training Blog",
+        "url": "https://blog.angulartraining.com/whats-new-in-angular-22-3-5ce5b645977d?source=rss----8725e60f0d54---4",
+        "title": "What’s new in Angular 22.3?",
+        "publishedAt": "2026-12-03T10:33:43.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.4.0-next.0",
+        "title": "Angular 22.4.0-next.0",
+        "publishedAt": "2026-12-01T22:10:48.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.2",
+        "title": "Angular 22.3.2",
+        "publishedAt": "2026-12-01T22:05:31.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.1",
+        "title": "Angular 22.3.1",
+        "publishedAt": "2026-11-25T18:37:21.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.0",
+        "title": "Angular 22.3.0",
+        "publishedAt": "2026-11-18T19:26:45.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.2.7",
+        "title": "Angular 22.2.7",
+        "publishedAt": "2026-11-18T19:14:30.000Z"
+      },
+      {
+        "sourceId": "73a4e84eff6d",
+        "siteName": "Ninja Squad",
+        "url": "https://blog.ninja-squad.com/2026/11/18/what-is-new-angular-22.3",
+        "title": "What's new in Angular 22.3?",
+        "publishedAt": "2026-11-18T00:00:00.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-rc.0",
+        "title": "Angular 22.3.0-rc.0",
+        "publishedAt": "2026-11-12T00:07:41.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.2.6",
+        "title": "Angular 22.2.6",
+        "publishedAt": "2026-11-12T00:01:30.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.2.5",
+        "title": "Angular 22.2.5",
+        "publishedAt": "2026-11-06T19:37:09.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-next.4",
+        "title": "Angular 22.3.0-next.4",
+        "publishedAt": "2026-11-05T23:00:46.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-next.3",
+        "title": "Angular 22.3.0-next.3",
+        "publishedAt": "2026-10-29T17:51:29.000Z"
+      },
+      {
+        "sourceId": "5d7162762e53",
+        "siteName": "Angular releases",
+        "url": "https://github.com/angular/angular/releases/tag/v22.2.4",
+        "title": "Angular 22.2.4",
+        "publishedAt": "2026-10-29T17:41:23.000Z"
+      },
+      {
+        "sourceId": "6b4f9823bf00",
+        "siteName": "Angular Architects",
+        "url": "https://www.angulararchitects.io/en/blog/angular-22-2-error-boundaries-router-resources-and-more/",
+        "title": "Angular 22.2: Error Boundaries, Router Resources, and More",
+        "publishedAt": "2026-09-28T15:45:57.000Z"
+      },
+      {
+        "sourceId": "17470cea5951",
+        "siteName": "Angular in Depth",
+        "url": "https://angularindepth.com/article/angular-22-2-error-boundaries-router-resources-and-more/",
+        "title": "Angular 22.2: Error Boundaries, Router Resources, and More",
+        "publishedAt": "2026-09-28T00:00:00.000Z"
+      },
+      {
+        "sourceId": "73a4e84eff6d",
+        "siteName": "Ninja Squad",
+        "url": "https://blog.ninja-squad.com/2026/09/23/what-is-new-angular-22.2",
+        "title": "What's new in Angular 22.2?",
+        "publishedAt": "2026-09-23T00:00:00.000Z"
+      },
+      {
+        "sourceId": "56e621a08449",
+        "siteName": "Angular Training Blog",
+        "url": "https://blog.angulartraining.com/whats-new-in-angular-22-1-9468b36d8d55?source=rss----8725e60f0d54---4",
+        "title": "What’s new in Angular 22.1?",
+        "publishedAt": "2026-08-21T13:16:57.000Z"
+      },
+      {
+        "sourceId": "73a4e84eff6d",
+        "siteName": "Ninja Squad",
+        "url": "https://blog.ninja-squad.com/2026/07/29/what-is-new-angular-22.1",
+        "title": "What's new in Angular 22.1?",
+        "publishedAt": "2026-07-29T00:00:00.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-10-24T17:34:52.694Z",
+    "updatedAt": "2026-12-17T09:30:46.280Z",
+    "publishedAt": "2026-12-16T23:49:29.000Z",
+    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
+  },
+  {
+    "id": "f0d4a3d6-0970-4f2c-b6d7-987345e346c8",
+    "slug": "angular-cli-22-2-4-released",
+    "title": "Angular CLI 22 updates",
+    "tldr": "Angular CLI has rolled out releases spanning v22.3 and previews through v22.4.0-next.1. The v22 line deprecates schematic test configurations and the ng-packagr builder while preparing for future tooling requirements.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Releases include updates across @angular/cli, @angular/build, and @angular/ssr.</li><li>Schematic testing configurations and the ng-packagr builder are deprecated in v22.</li><li>Future releases plan to mandate Vitest for new projects and adopt a native library builder.</li></ul><h3>Why it matters</h3><p>Build pipelines and testing workflows will need adaptation as Angular CLI phases out ng-packagr and transitions test infrastructure toward Vitest.</p>",
+    "tags": [
+      "angular",
+      "angular cli",
+      "typescript",
+      "frontend",
+      "cli",
+      "release",
+      "tooling",
+      "javascript",
+      "vitest",
+      "build tools"
+    ],
+    "sources": [
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.2",
+        "title": "Angular CLI 22.3.2",
+        "publishedAt": "2026-12-16T18:52:40.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.4.0-next.1",
+        "title": "Angular CLI 22.4.0-next.1",
+        "publishedAt": "2026-12-15T17:22:20.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.4.0-next.0",
+        "title": "Angular CLI 22.4.0-next.0",
+        "publishedAt": "2026-12-10T21:41:55.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.1",
+        "title": "Angular CLI 22.3.1",
+        "publishedAt": "2026-12-09T20:31:47.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0",
+        "title": "Angular CLI 22.3.0",
+        "publishedAt": "2026-11-19T00:39:02.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.8",
+        "title": "Angular CLI 22.2.8",
+        "publishedAt": "2026-11-18T21:07:50.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-rc.0",
+        "title": "Angular CLI 22.3.0-rc.0",
+        "publishedAt": "2026-11-12T14:03:01.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.7",
+        "title": "Angular CLI 22.2.7",
+        "publishedAt": "2026-11-12T13:32:42.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.5",
+        "title": "Angular CLI 22.3.0-next.5",
+        "publishedAt": "2026-11-05T00:11:35.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.6",
+        "title": "Angular CLI 22.2.6",
+        "publishedAt": "2026-11-04T22:41:48.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.4",
+        "title": "Angular CLI 22.3.0-next.4",
+        "publishedAt": "2026-10-28T10:05:41.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.5",
+        "title": "Angular CLI 22.2.5",
+        "publishedAt": "2026-10-28T10:00:30.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.4",
+        "title": "Angular CLI 22.2.4",
+        "publishedAt": "2026-10-22T13:38:22.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.1",
+        "title": "Angular CLI 22.3.0-next.1",
+        "publishedAt": "2026-10-07T07:14:29.000Z"
+      },
+      {
+        "sourceId": "2440285b3f25",
+        "siteName": "Angular CLI releases",
+        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.2",
+        "title": "Angular CLI 22.2.2",
+        "publishedAt": "2026-10-07T07:10:57.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-10-23T08:25:16.497Z",
+    "updatedAt": "2026-12-17T09:30:46.280Z",
+    "publishedAt": "2026-12-16T18:52:40.000Z",
+    "runId": "1a7ac32b-3a42-492a-84fb-4d9af6a48766"
+  },
+  {
+    "id": "8aa3480b-00b1-437d-b333-3d02fdeb42c5",
+    "slug": "opensilver-3-4-brings-104-new-wpf-apis-to-the-browser",
+    "title": "OpenSilver 3.4 Brings 104 New WPF APIs to the Browser",
+    "tldr": "OpenSilver 3.4 brings 104 new WPF APIs to the browser as part of its Silverlight replacement toolkit. The update includes browser-hosted windows, desktop-style theming, and native scrolling.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Adds 104 new WPF APIs targeting web execution.</li><li>Introduces browser-hosted windows and a desktop-style theme.</li><li>Implements native scrolling and updated XAML tooling.</li></ul><h3>Why it matters</h3><p>Legacy WPF and Silverlight applications can more easily migrate to or run inside web browsers without extensive UI redesigns.</p>",
+    "tags": [
+      "dotnet",
+      "opensilver",
+      "wpf",
+      "silverlight",
+      "xaml",
+      "webassembly"
+    ],
+    "sources": [
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/12/16/opensilver-3-4-brings-104-new-wpf-apis-to-the-browser.aspx",
+        "title": "OpenSilver 3.4 Brings 104 New WPF APIs to the Browser",
+        "publishedAt": "2026-12-16T18:00:00.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-17T09:30:46.280Z",
+    "updatedAt": "2026-12-17T09:30:46.280Z",
+    "publishedAt": "2026-12-16T18:00:00.000Z",
+    "runId": "9cdfb0d5-dd03-4b2f-a58e-7f61203f78ae"
+  },
+  {
+    "id": "3beda0cf-04e7-4cef-9abf-943bca3dafc3",
+    "slug": "microsoft-confirms-worm-exploiting-asp-net-nemesiis-flaw",
+    "title": "Microsoft Confirms Worm Exploiting ASP.NET NemesIIS Flaw",
+    "tldr": "Microsoft confirmed active self-propagating worm attacks exploiting the NemesIIS vulnerability in ASP.NET on IIS servers running .NET Framework. The update emphasizes immediate patch validation and incident response investigations.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Active worm is exploiting the NemesIIS vulnerability in ASP.NET.</li><li>Attacks specifically target IIS servers running ASP.NET on .NET Framework.</li><li>Microsoft urges administrators to verify applied patches and conduct compromise assessments.</li></ul><h3>Why it matters</h3><p>Because the exploit is self-propagating, unpatched IIS servers running ASP.NET on .NET Framework are vulnerable to automated network compromises.</p>",
+    "tags": [
+      "dotnet",
+      "security",
+      "asp.net",
+      ".net framework",
+      "iis",
+      "vulnerabilities"
+    ],
+    "sources": [
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/12/16/microsoft-confirms-worm-exploiting-aspnet-nemesiis-flaw.aspx",
+        "title": "Microsoft Confirms Worm Exploiting ASP.NET NemesIIS Flaw",
+        "publishedAt": "2026-12-16T17:00:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-17T09:30:46.280Z",
+    "updatedAt": "2026-12-17T09:30:46.280Z",
+    "publishedAt": "2026-12-16T17:00:00.000Z",
+    "runId": "9cdfb0d5-dd03-4b2f-a58e-7f61203f78ae"
+  },
+  {
+    "id": "9bd5679f-1f31-4d1e-9786-38e328f189ae",
+    "slug": "github-introduces-agent-host-protocol-for-cross-device-ai-agent-sessions",
+    "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+    "tldr": "GitHub introduced the Agent Host Protocol (AHP), an open standard for decoupling AI agent sessions from specific client windows. It uses URI-based channels and a reducer-backed host to synchronize actions across editors, mobile devices, and cloud hosts.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>AHP separates agent sessions from clients so tasks persist if an editor closes or changes device.</li><li>Channels represent distinct functionality like root, chat, MCP extensions, and telemetry, using reducer-based state.</li><li>Clients replay queued actions following disconnections, with the host serving as the source of truth.</li><li>Implementations include a VS Code host in TypeScript, a cloud host in Rust, and libraries across Kotlin, Swift, .NET, and Go.</li></ul><h3>Why it matters</h3><p>The standard enables multi-device agent workflows where developers start, review, and approve long-running automated tasks across desktop, mobile, and cloud environments without losing state.</p>",
+    "tags": [
+      "dotnet",
+      "github",
+      "ai",
+      "agent host protocol",
+      "vs code",
+      "developer tools"
+    ],
+    "sources": [
+      {
+        "sourceId": "655eccbecb12",
+        "siteName": "InfoQ .NET",
+        "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=.NET",
+        "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+        "publishedAt": "2026-12-16T14:56:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-17T09:30:46.280Z",
+    "updatedAt": "2026-12-17T09:30:46.280Z",
+    "publishedAt": "2026-12-16T14:56:00.000Z",
+    "runId": "9cdfb0d5-dd03-4b2f-a58e-7f61203f78ae"
+  },
+  {
     "id": "963a84b1-dcef-4d28-bd49-8385fc4a6e1d",
     "slug": "angular-components-22-updates",
     "title": "Angular components 22 updates",
-    "tldr": "Angular Components released version 22.4.0-next.0 alongside maintenance releases across the 22.3.x and 22.2.x release lines. The releases span the Material, CDK, and ARIA packages.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Releases include preview versions reaching 22.4.0-next.2.</li><li>Maintenance and patch updates published across the 22.3.x and 22.2.x streams.</li><li>Updates cover the core component packages including material, cdk, and aria.</li></ul><h3>Why it matters</h3><p>Keeps Angular Material and CDK packages aligned with upstream Angular framework releases and provides maintenance patches for stable branches.</p>",
+    "tldr": "Angular Components published preview 22.4.0-next.0 alongside maintenance updates in the 22.3.x and 22.2.x series. The updates target Material, CDK, and ARIA packages.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Releases span versions up to 22.4.0-next.3 alongside 22.3.x and 22.2.x maintenance lines.</li><li>Targeted packages include Angular Material, CDK, and ARIA.</li><li>The release cycle focuses on bug fixes and accessibility support across UI libraries.</li></ul><h3>Why it matters</h3><p>Developers relying on Angular Material and CDK receive stability fixes and accessibility enhancements across current framework release branches.</p>",
     "tags": [
       "angular",
       "material",
@@ -197,9 +603,9 @@
     "relevance": 7,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-12-16T14:08:48.445Z",
+    "updatedAt": "2026-12-17T09:30:46.280Z",
     "publishedAt": "2026-12-16T08:37:28.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
@@ -207,8 +613,8 @@
     "id": "2eedb5ab-3390-4f70-ac6a-cbe913399945",
     "slug": "aspire-17-updates",
     "title": "Aspire 17 updates",
-    "tldr": "Aspire 17.0.1 fixes AppHost updates, channel handling, and UI layout issues following Aspire 17.0. Aspire 17.0 brought a resource-first dashboard, preview Go AppHosts, and stabilized .NET project hosting while raising the minimum runtime to .NET 10.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Aspire 17.0.1 honors configured channels during updates, adds a --dry-run validation flag, surfaces NuGet/MSBuild diagnostics, and fixes layout switching for narrow dashboard views.</li><li>Aspire 17.0 introduced a resource-first observability dashboard with search, filtering, sparklines, and Mermaid diagram export.</li><li>Go AppHosts are supported in preview with launch, debugging, and SDK export tooling.</li><li>Aspire.Hosting.Dotnet graduated to stable, adding SDK-style C#, F#, and Visual Basic support alongside parallel project group builds.</li><li>The minimum required runtime for Aspire is updated to .NET 10.</li></ul><h3>Why it matters</h3><p>Aspire standardizes cloud-native orchestration and telemetry across multiple languages, moving beyond .NET to include Go and modern web frameworks.</p>",
+    "tldr": "Aspire released version 17.0, followed by patch releases 17.0.1 and 17.0.2. The updates transition deployment publishers to stable dashboard images and fix tooling, layout, and orchestration behavior.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Aspire 17.0.2 updates Docker Compose and Kubernetes publishers to use the stable mcr.microsoft.com/aspire/dashboard:17.0 image instead of nightly builds.</li><li>Aspire 17.0.1 fixes AppHost updates, channel command behavior, and dashboard responsive layout retention.</li><li>Aspire 17.0 introduced a resource-first dashboard, preview Go AppHosts, and stable .NET project hosting while raising the runtime baseline to .NET 10.</li></ul><h3>Why it matters</h3><p>The updates ensure production deployment definitions reference stable dashboard artifacts rather than nightly builds and stabilize multi-language app orchestration.</p>",
     "tags": [
       "dotnet",
       "aspire",
@@ -247,9 +653,9 @@
     "relevance": 7,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-11-18T11:25:43.947Z",
-    "updatedAt": "2026-12-16T14:08:48.445Z",
+    "updatedAt": "2026-12-17T09:30:46.280Z",
     "publishedAt": "2026-12-16T07:04:20.000Z",
     "runId": "26a48a86-df81-4eb4-a2d2-21736c4ff1fc"
   },
@@ -283,133 +689,6 @@
     "updatedAt": "2026-12-15T22:52:15.491Z",
     "publishedAt": "2026-12-15T18:05:00.000Z",
     "runId": "be78b661-8096-4d85-9cce-b357cf957edb"
-  },
-  {
-    "id": "f0d4a3d6-0970-4f2c-b6d7-987345e346c8",
-    "slug": "angular-cli-22-2-4-released",
-    "title": "Angular CLI 22 updates",
-    "tldr": "Angular CLI v22 introduces deprecations for schematic testing configurations and the ng-packagr builder. Future releases will transition to a native library builder and mandate Vitest for new projects.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Angular CLI v22 introduces deprecations for schematic testing setups.</li><li>The ng-packagr builder is deprecated in favor of an upcoming native library builder.</li><li>Vitest will be required for new projects in future Angular releases.</li></ul><h3>Why it matters</h3><p>Angular developers will need to prepare their tooling pipelines for changes in library packaging and automated testing workflows as legacy builders are replaced.</p>",
-    "tags": [
-      "angular",
-      "angular cli",
-      "typescript",
-      "frontend",
-      "cli",
-      "release",
-      "tooling",
-      "javascript",
-      "vitest",
-      "build tools"
-    ],
-    "sources": [
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.4.0-next.1",
-        "title": "Angular CLI 22.4.0-next.1",
-        "publishedAt": "2026-12-15T17:22:20.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.4.0-next.0",
-        "title": "Angular CLI 22.4.0-next.0",
-        "publishedAt": "2026-12-10T21:41:55.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.1",
-        "title": "Angular CLI 22.3.1",
-        "publishedAt": "2026-12-09T20:31:47.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0",
-        "title": "Angular CLI 22.3.0",
-        "publishedAt": "2026-11-19T00:39:02.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.8",
-        "title": "Angular CLI 22.2.8",
-        "publishedAt": "2026-11-18T21:07:50.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-rc.0",
-        "title": "Angular CLI 22.3.0-rc.0",
-        "publishedAt": "2026-11-12T14:03:01.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.7",
-        "title": "Angular CLI 22.2.7",
-        "publishedAt": "2026-11-12T13:32:42.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.5",
-        "title": "Angular CLI 22.3.0-next.5",
-        "publishedAt": "2026-11-05T00:11:35.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.6",
-        "title": "Angular CLI 22.2.6",
-        "publishedAt": "2026-11-04T22:41:48.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.4",
-        "title": "Angular CLI 22.3.0-next.4",
-        "publishedAt": "2026-10-28T10:05:41.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.5",
-        "title": "Angular CLI 22.2.5",
-        "publishedAt": "2026-10-28T10:00:30.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.4",
-        "title": "Angular CLI 22.2.4",
-        "publishedAt": "2026-10-22T13:38:22.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.1",
-        "title": "Angular CLI 22.3.0-next.1",
-        "publishedAt": "2026-10-07T07:14:29.000Z"
-      },
-      {
-        "sourceId": "2440285b3f25",
-        "siteName": "Angular CLI releases",
-        "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.2",
-        "title": "Angular CLI 22.2.2",
-        "publishedAt": "2026-10-07T07:10:57.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-23T08:25:16.497Z",
-    "updatedAt": "2026-12-15T22:52:15.491Z",
-    "publishedAt": "2026-12-15T17:22:20.000Z",
-    "runId": "1a7ac32b-3a42-492a-84fb-4d9af6a48766"
   },
   {
     "id": "a4f41aae-79e5-43f2-829b-515e03977538",
@@ -767,175 +1046,6 @@
     "updatedAt": "2026-12-11T19:15:38.716Z",
     "publishedAt": "2026-12-10T18:30:05.000Z",
     "runId": "fd094655-134f-4943-8aaf-ab656f5210c9"
-  },
-  {
-    "id": "21636411-4af1-4385-804b-f77387875b7c",
-    "slug": "angular-22-updates",
-    "title": "Angular 22 updates",
-    "tldr": "Angular released version 22.3.0 and subsequent preview builds up to 22.4.0-next.1. The releases encompass updates across compiler, router, core, and server packages.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Angular 22.3.0 introduces enhancements to the compiler, routing, and template checks.</li><li>Version updates span core, common, compiler, compiler-cli, forms, http, language-service, platform-server, and router modules.</li><li>Releases include successive versions up to 22.4.0-next.1.</li></ul><h3>Why it matters</h3><p>Delivers ongoing improvements to core framework features, template validation, and routing capabilities for Angular developers.</p>",
-    "tags": [
-      "angular",
-      "architecture",
-      "web development",
-      "frontend",
-      "angular 22",
-      "error boundaries",
-      "router resources",
-      "javascript",
-      "typescript",
-      "compilers"
-    ],
-    "sources": [
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.4.0-next.1",
-        "title": "Angular 22.4.0-next.1",
-        "publishedAt": "2026-12-10T00:23:05.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.3",
-        "title": "Angular 22.3.3",
-        "publishedAt": "2026-12-09T23:46:34.000Z"
-      },
-      {
-        "sourceId": "56e621a08449",
-        "siteName": "Angular Training Blog",
-        "url": "https://blog.angulartraining.com/whats-new-in-angular-22-3-5ce5b645977d?source=rss----8725e60f0d54---4",
-        "title": "What’s new in Angular 22.3?",
-        "publishedAt": "2026-12-03T10:33:43.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.4.0-next.0",
-        "title": "Angular 22.4.0-next.0",
-        "publishedAt": "2026-12-01T22:10:48.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.2",
-        "title": "Angular 22.3.2",
-        "publishedAt": "2026-12-01T22:05:31.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.1",
-        "title": "Angular 22.3.1",
-        "publishedAt": "2026-11-25T18:37:21.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.0",
-        "title": "Angular 22.3.0",
-        "publishedAt": "2026-11-18T19:26:45.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.2.7",
-        "title": "Angular 22.2.7",
-        "publishedAt": "2026-11-18T19:14:30.000Z"
-      },
-      {
-        "sourceId": "73a4e84eff6d",
-        "siteName": "Ninja Squad",
-        "url": "https://blog.ninja-squad.com/2026/11/18/what-is-new-angular-22.3",
-        "title": "What's new in Angular 22.3?",
-        "publishedAt": "2026-11-18T00:00:00.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-rc.0",
-        "title": "Angular 22.3.0-rc.0",
-        "publishedAt": "2026-11-12T00:07:41.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.2.6",
-        "title": "Angular 22.2.6",
-        "publishedAt": "2026-11-12T00:01:30.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.2.5",
-        "title": "Angular 22.2.5",
-        "publishedAt": "2026-11-06T19:37:09.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-next.4",
-        "title": "Angular 22.3.0-next.4",
-        "publishedAt": "2026-11-05T23:00:46.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.3.0-next.3",
-        "title": "Angular 22.3.0-next.3",
-        "publishedAt": "2026-10-29T17:51:29.000Z"
-      },
-      {
-        "sourceId": "5d7162762e53",
-        "siteName": "Angular releases",
-        "url": "https://github.com/angular/angular/releases/tag/v22.2.4",
-        "title": "Angular 22.2.4",
-        "publishedAt": "2026-10-29T17:41:23.000Z"
-      },
-      {
-        "sourceId": "6b4f9823bf00",
-        "siteName": "Angular Architects",
-        "url": "https://www.angulararchitects.io/en/blog/angular-22-2-error-boundaries-router-resources-and-more/",
-        "title": "Angular 22.2: Error Boundaries, Router Resources, and More",
-        "publishedAt": "2026-09-28T15:45:57.000Z"
-      },
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/angular-22-2-error-boundaries-router-resources-and-more/",
-        "title": "Angular 22.2: Error Boundaries, Router Resources, and More",
-        "publishedAt": "2026-09-28T00:00:00.000Z"
-      },
-      {
-        "sourceId": "73a4e84eff6d",
-        "siteName": "Ninja Squad",
-        "url": "https://blog.ninja-squad.com/2026/09/23/what-is-new-angular-22.2",
-        "title": "What's new in Angular 22.2?",
-        "publishedAt": "2026-09-23T00:00:00.000Z"
-      },
-      {
-        "sourceId": "56e621a08449",
-        "siteName": "Angular Training Blog",
-        "url": "https://blog.angulartraining.com/whats-new-in-angular-22-1-9468b36d8d55?source=rss----8725e60f0d54---4",
-        "title": "What’s new in Angular 22.1?",
-        "publishedAt": "2026-08-21T13:16:57.000Z"
-      },
-      {
-        "sourceId": "73a4e84eff6d",
-        "siteName": "Ninja Squad",
-        "url": "https://blog.ninja-squad.com/2026/07/29/what-is-new-angular-22.1",
-        "title": "What's new in Angular 22.1?",
-        "publishedAt": "2026-07-29T00:00:00.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-12-11T19:15:38.716Z",
-    "publishedAt": "2026-12-10T00:23:05.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
   {
     "id": "395344e6-cb96-4494-91ac-a6b8b61c4ef0",
