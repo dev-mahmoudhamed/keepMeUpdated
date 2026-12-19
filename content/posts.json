@@ -1,5 +1,103 @@
 [
   {
+    "id": "fd0dd601-98fe-4414-a3ae-e2580a4b5ada",
+    "slug": "vs-code-is-dead-developers-debate-the-ide-s-changing-role",
+    "title": "'VS Code Is Dead'? Developers Debate the IDE's Changing Role",
+    "tldr": "Developers are discussing the future role of IDEs amid the rise of AI coding agents. While competitors like JetBrains rethink the IDE, VS Code remains the top editor in Stack Overflow's survey.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>A social media discussion has prompted debate over whether traditional IDEs are becoming obsolete.</li><li>JetBrains is reconsidering the design and function of the IDE in response to coding agents.</li><li>VS Code continues to hold the position of the most widely used editor in Stack Overflow's developer survey.</li></ul><h3>Why it matters</h3><p>The rise of autonomous coding agents is prompting development toolmakers to reconsider how software engineering environments should function.</p>",
+    "tags": [
+      "ide",
+      "vscode",
+      "ai",
+      "developer-tools",
+      "vs code",
+      "jetbrains",
+      "ai agents",
+      "developer tools"
+    ],
+    "sources": [
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/12/18/vs-code-is-dead-developers-debate-the-ides-changing-role.aspx",
+        "title": "'VS Code Is Dead'? Developers Debate the IDE's Changing Role",
+        "publishedAt": "2026-12-19T00:41:00.000Z"
+      }
+    ],
+    "relevance": 4,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-19T09:00:03.594Z",
+    "updatedAt": "2026-12-19T09:00:03.594Z",
+    "publishedAt": "2026-12-19T00:41:00.000Z",
+    "runId": "55edaa52-a3fe-4eee-b680-caf39998d975"
+  },
+  {
+    "id": "9177a294-f0de-43ce-a680-efb5be06f77e",
+    "slug": "my-coding-workflow-with-ai-agents",
+    "title": "My Coding Workflow With AI Agents",
+    "tldr": "Developers can run multiple AI coding agents in parallel across a single repository by assigning distinct tasks and isolated git worktrees. Clear project rules in AGENTS.md, git hooks, and automated local testing help agents independently create pull requests.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Parallel agents work best when isolated using separate git worktrees, preventing conflicts in the main branch and untracked files.</li><li>Project guidelines, setup steps, and test commands are configured in an AGENTS.md file and git hooks rather than repeated in every prompt.</li><li>Running multiple agent worktrees consumes significant disk space, CPU, and RAM, making dedicated hardware or isolated containers useful.</li><li>Agents rely on local test suites and /goal commands to independently iterate until builds pass before human review of high-risk pull requests.</li></ul><h3>Why it matters</h3><p>Structuring AI coding agents with isolated worktrees and automated verification loops enables developers to safely scale concurrent code generation without manual intervention for routine tasks.</p>",
+    "tags": [
+      "ai",
+      "git",
+      "claude",
+      "tooling",
+      "ai agents",
+      "claude code",
+      "workflow",
+      "testing"
+    ],
+    "sources": [
+      {
+        "sourceId": "3958049ea454",
+        "siteName": "Milan Jovanović",
+        "url": "https://milanjovanovic.tech/blog/my-coding-workflow-with-ai-agents",
+        "title": "My Coding Workflow With AI Agents",
+        "publishedAt": "2026-12-19T00:00:00.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-19T09:00:03.594Z",
+    "updatedAt": "2026-12-19T09:00:03.594Z",
+    "publishedAt": "2026-12-19T00:00:00.000Z",
+    "runId": "55edaa52-a3fe-4eee-b680-caf39998d975"
+  },
+  {
+    "id": "069be43c-0a12-4de0-b383-d432f0890d5f",
+    "slug": "research-spotlight-smaller-ai-models-approaching-frontier-performance",
+    "title": "Research Spotlight: Smaller AI Models Approaching Frontier Performance",
+    "tldr": "Microsoft and Rakuten report that reinforcement fine-tuning lifted a shopping agent from 49.4% to 72.5% success on an adapted benchmark, putting specialized training and evaluation in the spotlight.",
+    "bodyHtml": "<p><strong>Visual Studio Magazine:</strong> Microsoft and Rakuten report that reinforcement fine-tuning lifted a shopping agent from 49.4% to 72.5% success on an adapted benchmark, putting specialized training and evaluation in the spotlight.</p>",
+    "tags": [
+      "ai",
+      "machine-learning",
+      "slm",
+      "research"
+    ],
+    "sources": [
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/12/18/research-spotlight-smaller-ai-models-approaching-frontier-performance.aspx",
+        "title": "Research Spotlight: Smaller AI Models Approaching Frontier Performance",
+        "publishedAt": "2026-12-18T17:55:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-19T09:00:03.594Z",
+    "updatedAt": "2026-12-19T09:00:03.594Z",
+    "publishedAt": "2026-12-18T17:55:00.000Z",
+    "runId": "55edaa52-a3fe-4eee-b680-caf39998d975"
+  },
+  {
     "id": "34e38a91-c765-43e1-b4e9-147a0ff4da21",
     "slug": "angular-21-updates",
     "title": "Angular 21 updates",
@@ -12719,37 +12817,5 @@
     "updatedAt": "2026-11-14T10:00:45.539Z",
     "publishedAt": "2026-08-21T17:00:45.000Z",
     "runId": "1ac5e1c2-0964-48ef-be39-20b08ac64ab9"
-  },
-  {
-    "id": "b5b0a42f-225f-4a72-8e28-492be9a5a7ab",
-    "slug": "sql-formatter-previews-in-microsoft-s-mssql-vs-code-tool",
-    "title": "SQL Formatter Previews in Microsoft's MSSQL VS Code Tool",
-    "tldr": "Microsoft's MSSQL extension v1.45 for VS Code introduces a preview of a configurable T-SQL formatter while bringing two existing features to general availability.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>MSSQL extension v1.45 adds a preview for a configurable T-SQL formatter.</li><li>Two existing features have reached general availability.</li></ul><h3>Why it matters</h3><p>These updates improve database development workflows directly within Visual Studio Code.</p>",
-    "tags": [
-      "sql",
-      "mssql",
-      "vscode",
-      "database",
-      "vs code",
-      "extensions"
-    ],
-    "sources": [
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/08/20/sql-formatter-previews-in-microsofts-mssql-vs-code-tool.aspx",
-        "title": "SQL Formatter Previews in Microsoft's MSSQL VS Code Tool",
-        "publishedAt": "2026-08-20T16:43:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-20T16:43:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
