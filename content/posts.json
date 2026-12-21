@@ -1,5 +1,70 @@
 [
   {
+    "id": "f1165f24-2f19-4703-9b13-2a87a11e450a",
+    "slug": "connect-azure-devops-to-github-enterprise-data-residency",
+    "title": "Connect Azure DevOps to GitHub Enterprise (Data residency)",
+    "tldr": "A guide details how to integrate Azure DevOps with GitHub Enterprise Cloud environments that utilize data residency. The setup configures Azure Pipelines and Azure Boards via enterprise-specific GitHub Apps.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Integration requires administrator privileges in both GitHub Enterprise Cloud and Azure DevOps.</li><li>Apps for Azure Pipelines and Azure Boards are installed using data residency URLs formatted for the target enterprise (ghe.com).</li><li>Repository access permissions, typically read and write, are configured during the GitHub App installation.</li><li>A service connection is automatically established in Azure DevOps to connect pipelines to GHE repositories.</li></ul><h3>Why it matters</h3><p>Organizations required to use GitHub Enterprise Cloud with data residency can maintain their existing Azure DevOps workflows, including CI/CD pipelines and issue tracking, across segregated repositories.</p>",
+    "tags": [
+      "azure devops",
+      "github",
+      "devops",
+      "cloud",
+      "github enterprise",
+      "ci/cd",
+      "data residency"
+    ],
+    "sources": [
+      {
+        "sourceId": "6752279e1d66",
+        "siteName": "Damien Bowden",
+        "url": "https://damienbod.com/2026/12/21/connect-azure-devops-to-github-enterprise-data-residency/",
+        "title": "Connect Azure DevOps to GitHub Enterprise (Data residency)",
+        "publishedAt": "2026-12-21T06:36:36.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-21T10:19:30.392Z",
+    "updatedAt": "2026-12-21T10:19:30.392Z",
+    "publishedAt": "2026-12-21T06:36:36.000Z",
+    "runId": "ae04b9b3-20ee-4834-95e6-72a3e8d64642"
+  },
+  {
+    "id": "a1180e2e-33e4-484e-8e2f-cd8550132641",
+    "slug": "image-processing-in-net-without-native-dependencies",
+    "title": "Image processing in .NET without native dependencies",
+    "tldr": "The latest C# Digest highlights .NET image processing without native dependencies, bidirectional Node.js interop, and adaptive rate limiting techniques.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Meziantou.Framework.Imaging is an MIT-licensed, pure C# library supporting over 20 formats including AVIF, HEIC, and JPEG XL, frequently benchmarking faster than ImageSharp and SkiaSharp.</li><li>Node API for .NET facilitates bidirectional in-process communication between JavaScript and C#, with tests showing typed objects were not distinctly faster than JSON.</li><li>An adaptive rate limiting pattern addresses shared API quotas by reducing request rates upon encountering HTTP 429 errors and slowly ramping up on success.</li><li>Additional featured guides cover standard C# dictionary patterns and utilizing custom InterpolatedStringHandler implementations for invariant culture formatting.</li></ul><h3>Why it matters</h3><p>These tools and patterns allow .NET developers to handle native-free media processing, run hybrid Node.js workloads, and build resilient distributed API integrations without external dependencies.</p>",
+    "tags": [
+      ".net",
+      "c#",
+      "image processing",
+      "tooling",
+      "node.js",
+      "performance"
+    ],
+    "sources": [
+      {
+        "sourceId": "612edc942ee0",
+        "siteName": "C# Digest",
+        "url": "https://csharpdigest.net/newsletters/2433-image-processing-in-net-without-native-dependencies",
+        "title": "Image processing in .NET without native dependencies",
+        "publishedAt": "2026-12-20T19:35:00.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-21T10:19:30.392Z",
+    "updatedAt": "2026-12-21T10:19:30.392Z",
+    "publishedAt": "2026-12-20T19:35:00.000Z",
+    "runId": "ae04b9b3-20ee-4834-95e6-72a3e8d64642"
+  },
+  {
     "id": "fd0dd601-98fe-4414-a3ae-e2580a4b5ada",
     "slug": "vs-code-is-dead-developers-debate-the-ide-s-changing-role",
     "title": "'VS Code Is Dead'? Developers Debate the IDE's Changing Role",
