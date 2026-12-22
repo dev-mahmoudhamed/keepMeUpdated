@@ -1,5 +1,35 @@
 [
   {
+    "id": "190ffacd-2865-4a5c-a7cd-9f3c88741533",
+    "slug": "qr-scanning-photo-effects-and-live-filters-in-cameraview-v9",
+    "title": "QR scanning, photo effects, and live filters in CameraView v9",
+    "tldr": "Scan QR codes, resize captured photos, and filter the live viewfinder with CameraView v9.0.0 for .NET MAUI. The post QR scanning, photo effects, and live filters in CameraView v9 appeared first on .NET Blog.",
+    "bodyHtml": "<p><strong>.NET Blog:</strong> Scan QR codes, resize captured photos, and filter the live viewfinder with CameraView v9.0.0 for .NET MAUI. The post QR scanning, photo effects, and live filters in CameraView v9 appeared first on .NET Blog.</p>",
+    "tags": [
+      ".net",
+      "maui",
+      "mobile",
+      "libraries"
+    ],
+    "sources": [
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/",
+        "title": "QR scanning, photo effects, and live filters in CameraView v9",
+        "publishedAt": "2026-12-21T18:05:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-22T09:59:00.767Z",
+    "updatedAt": "2026-12-22T09:59:00.767Z",
+    "publishedAt": "2026-12-21T18:05:00.000Z",
+    "runId": "cb059899-495d-4ee6-b774-2894c6716b4f"
+  },
+  {
     "id": "f1165f24-2f19-4703-9b13-2a87a11e450a",
     "slug": "connect-azure-devops-to-github-enterprise-data-residency",
     "title": "Connect Azure DevOps to GitHub Enterprise (Data residency)",
@@ -166,6 +196,89 @@
     "runId": "55edaa52-a3fe-4eee-b680-caf39998d975"
   },
   {
+    "id": "994f2f02-1fae-4953-aacf-843bf83ab520",
+    "slug": "when-your-next-development-project-can-t-wait",
+    "title": "When your next development project can’t wait",
+    "tldr": "It’s late Thursday afternoon when a colleague asks if you can investigate a proposed application enhancement before Monday’s project meeting. You know the codebase well, have a few ideas you’d like to further examine, and could probably put together a proof of concept in just a few hours. But your…",
+    "bodyHtml": "<p><strong>Visual Studio Blog:</strong> It’s late Thursday afternoon when a colleague asks if you can investigate a proposed application enhancement before Monday’s project meeting. You know the codebase well, have a few ideas you’d like to further examine, and could probably put together a proof of concept in just a few hours. But your immediate challenge is getting a […] The post When your next development project can’t wait appeared first on Visual Studio Blog.</p>",
+    "tags": [
+      "visual studio",
+      "tooling",
+      "productivity"
+    ],
+    "sources": [
+      {
+        "sourceId": "73520d89a9de",
+        "siteName": "Visual Studio Blog",
+        "url": "https://devblogs.microsoft.com/visualstudio/when-your-next-development-project-cant-wait/",
+        "title": "When your next development project can’t wait",
+        "publishedAt": "2026-12-17T23:30:25.000Z"
+      }
+    ],
+    "relevance": 3,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-22T09:59:00.767Z",
+    "updatedAt": "2026-12-22T09:59:00.767Z",
+    "publishedAt": "2026-12-17T23:30:25.000Z",
+    "runId": "cb059899-495d-4ee6-b774-2894c6716b4f"
+  },
+  {
+    "id": "4c2ab0a3-13a1-469b-898f-250cc94e13ed",
+    "slug": "typescript-7-1-beta-released",
+    "title": "TypeScript 7 updates",
+    "tldr": "TypeScript 7.1 RC follows the 7.1 Beta and the TypeScript 7.0 release, which introduced a Go-based native compiler offering 8x to 12x speedups. The latest updates bring ambient module import attributes, an experimental WebAssembly package, and new configuration flags.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>TypeScript 7.1 RC adds speed and memory improvements, content mapper refinements, the --disableDynamicImportExtensionRewriting flag, and an experimental WebAssembly package for browsers and WASI.</li><li>TypeScript 7.1 Beta introduced support for import attributes in ambient module declarations to help runtimes and bundlers interpret non-code imports like JSON or CSS.</li><li>TypeScript 7.0 was rewritten as a native port in Go, providing shared-memory multithreading and full build speedups between 8x and 12x alongside new Language Server Protocol support.</li></ul><h3>Why it matters</h3><p>The rewrite in Go significantly reduces compile and type-check times on large codebases. The 7.1 release stabilizes these native improvements and expands compiler support into WASI and browser environments.</p>",
+    "tags": [
+      "typescript",
+      "javascript",
+      "ecmascript",
+      "webassembly",
+      "release",
+      "compilers",
+      "go"
+    ],
+    "sources": [
+      {
+        "sourceId": "d9a755d55a6a",
+        "siteName": "TypeScript Blog",
+        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+        "title": "Announcing TypeScript 7.1",
+        "publishedAt": "2026-12-17T21:19:39.000Z"
+      },
+      {
+        "sourceId": "d9a755d55a6a",
+        "siteName": "TypeScript Blog",
+        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+        "title": "Announcing TypeScript 7.1 RC",
+        "publishedAt": "2026-12-04T18:47:44.000Z"
+      },
+      {
+        "sourceId": "d9a755d55a6a",
+        "siteName": "TypeScript Blog",
+        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/",
+        "title": "Announcing TypeScript 7.1 Beta",
+        "publishedAt": "2026-10-20T17:53:06.000Z"
+      },
+      {
+        "sourceId": "d9a755d55a6a",
+        "siteName": "TypeScript Blog",
+        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/",
+        "title": "Announcing TypeScript 7.0",
+        "publishedAt": "2026-07-08T15:58:29.000Z"
+      }
+    ],
+    "relevance": 8,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-10-21T08:26:19.447Z",
+    "updatedAt": "2026-12-22T09:59:00.767Z",
+    "publishedAt": "2026-12-17T21:19:39.000Z",
+    "runId": "9988a2d1-1fdb-433f-ac44-640f2fee54a9"
+  },
+  {
     "id": "34e38a91-c765-43e1-b4e9-147a0ff4da21",
     "slug": "angular-21-updates",
     "title": "Angular 21 updates",
@@ -210,6 +323,182 @@
     "updatedAt": "2026-12-18T09:21:19.053Z",
     "publishedAt": "2026-12-17T18:35:48.000Z",
     "runId": "0db164d7-0e17-47da-becd-9b7e98ea55a1"
+  },
+  {
+    "id": "47343706-3bb3-4c1f-a422-5717fa906a0c",
+    "slug": "net-11-updates",
+    "title": ".NET 11 updates",
+    "tldr": "Microsoft has released .NET 11, introducing language, runtime, and tooling updates across the ecosystem. Key additions include C# 15 union types, default CoreCLR runtime for .NET MAUI, and built-in AI development tools.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>C# 15 adds union types to enable exhaustive pattern matching and closed type definitions.</li><li>.NET MAUI migrates to CoreCLR as its default execution runtime.</li><li>ASP.NET Core adds OpenAPI 3.2 support and async validation, while server-side Device Bound Session Credentials support was removed prior to release to be reworked for .NET 12.</li><li>Built-in AI development tools now include an MCP server template and Blazor components for agent-assisted apps.</li></ul><h3>Why it matters</h3><p>.NET 11 consolidates framework runtimes under CoreCLR for cross-platform apps while introducing native AI abstractions and language-level type enhancements.</p>",
+    "tags": [
+      "dotnet",
+      "csharp",
+      "release",
+      ".net",
+      "c#",
+      "performance",
+      "security",
+      ".net 11",
+      "c# 15",
+      "cryptography"
+    ],
+    "sources": [
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/",
+        "title": "What’s new for AI in .NET 11",
+        "publishedAt": "2026-12-17T18:05:00.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v11.0.1",
+        "title": ".NET 11.0.1",
+        "publishedAt": "2026-12-09T00:23:16.000Z"
+      },
+      {
+        "sourceId": "612edc942ee0",
+        "siteName": "C# Digest",
+        "url": "https://csharpdigest.net/newsletters/2408-announcing-net-11",
+        "title": "Announcing .NET 11",
+        "publishedAt": "2026-11-15T19:35:00.000Z"
+      },
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/11/10/net-11-ships-with-csharp-15-unions-faster-tools-and-coreclr-for-maui.aspx",
+        "title": ".NET 11 Ships with C# 15 Unions, Faster Tools and CoreCLR for MAUI",
+        "publishedAt": "2026-11-10T19:01:00.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0",
+        "title": ".NET 11.0 GA",
+        "publishedAt": "2026-11-10T17:30:20.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-rc3",
+        "title": ".NET 11.0 RC 3",
+        "publishedAt": "2026-11-10T17:25:10.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
+        "title": "Announcing .NET 11",
+        "publishedAt": "2026-11-10T16:11:00.000Z"
+      },
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/10/26/microsoft-issues-out-of-band--net-security-fixes-including-new-net-11-rc.aspx",
+        "title": "Microsoft Issues Out-of-Band .NET Security Fixes, Including New .NET 11 RC",
+        "publishedAt": "2026-10-26T16:19:00.000Z"
+      },
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/10/14/net-11-rc2-adds-post-quantum-crypto-maui-csharp-ui-and-nuget-controls.aspx",
+        "title": ".NET 11 RC2 Adds Post-Quantum Crypto, .NET MAUI C# UI and NuGet Controls",
+        "publishedAt": "2026-10-14T18:01:00.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-rc2",
+        "title": ".NET 11.0 RC 2",
+        "publishedAt": "2026-10-13T22:34:41.000Z"
+      },
+      {
+        "sourceId": "612edc942ee0",
+        "siteName": "C# Digest",
+        "url": "https://csharpdigest.net/newsletters/2368-performance-improvements-in-net-11",
+        "title": "Performance improvements in .NET 11",
+        "publishedAt": "2026-09-20T18:15:00.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/performance-improvements-in-net-11/",
+        "title": "Performance Improvements in .NET 11",
+        "publishedAt": "2026-09-15T12:00:00.000Z"
+      },
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/09/14/net-11-rc1-gets-go-live-support-ahead-of-november-launch.aspx",
+        "title": ".NET 11 RC1 Gets Go-Live Support Ahead of November Launch",
+        "publishedAt": "2026-09-14T17:13:00.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-preview.7",
+        "title": ".NET 11 Preview 7",
+        "publishedAt": "2026-09-08T22:27:27.000Z"
+      },
+      {
+        "sourceId": "a34c00441c6d",
+        "siteName": ".NET releases",
+        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-rc.1",
+        "title": ".NET 11.0 RC 1",
+        "publishedAt": "2026-09-08T22:23:12.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/dotnet-11-rc-1/",
+        "title": "Announcing .NET 11 Release Candidate 1",
+        "publishedAt": "2026-09-08T21:30:00.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/explore-csharp-15/",
+        "title": "Explore new features available in C# 15 preview",
+        "publishedAt": "2026-08-24T17:00:00.000Z"
+      },
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/08/19/net-11-preview-7-turns-on-nativeaot-cli-and-msbuild-server-by-default.aspx",
+        "title": ".NET 11 Preview 7 Turns On NativeAOT CLI and MSBuild Server by Default",
+        "publishedAt": "2026-08-19T19:39:00.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/dotnet-11-preview-7/",
+        "title": ".NET 11 Preview 7 is now available!",
+        "publishedAt": "2026-08-11T18:30:00.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/coreclr-progress-and-mono-timeline-dotnet-maui/",
+        "title": "CoreCLR Progress and the Mono Timeline for .NET MAUI",
+        "publishedAt": "2026-07-14T18:30:00.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/dotnet-11-preview-6/",
+        "title": ".NET 11 Preview 6 is now available!",
+        "publishedAt": "2026-07-14T17:45:00.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-10-24T17:34:52.694Z",
+    "updatedAt": "2026-12-22T09:59:00.767Z",
+    "publishedAt": "2026-12-17T18:05:00.000Z",
+    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
   {
     "id": "a20081f4-17bf-4922-830b-43c5a798d260",
@@ -1369,175 +1658,6 @@
     "runId": "8e75bdf6-a270-4732-b8d0-edadfac01163"
   },
   {
-    "id": "47343706-3bb3-4c1f-a422-5717fa906a0c",
-    "slug": "net-11-updates",
-    "title": ".NET 11 updates",
-    "tldr": "Microsoft has released .NET 11, introducing language, runtime, and tooling updates across the ecosystem. Key additions include C# 15 union types, default CoreCLR runtime for .NET MAUI, and built-in AI development tools.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>C# 15 adds union types to enable exhaustive pattern matching and closed type definitions.</li><li>.NET MAUI migrates to CoreCLR as its default execution runtime.</li><li>ASP.NET Core adds OpenAPI 3.2 support and async validation, while server-side Device Bound Session Credentials support was removed prior to release to be reworked for .NET 12.</li><li>Built-in AI development tools now include an MCP server template and Blazor components for agent-assisted apps.</li></ul><h3>Why it matters</h3><p>.NET 11 consolidates framework runtimes under CoreCLR for cross-platform apps while introducing native AI abstractions and language-level type enhancements.</p>",
-    "tags": [
-      "dotnet",
-      "csharp",
-      "release",
-      ".net",
-      "c#",
-      "performance",
-      "security",
-      ".net 11",
-      "c# 15",
-      "cryptography"
-    ],
-    "sources": [
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v11.0.1",
-        "title": ".NET 11.0.1",
-        "publishedAt": "2026-12-09T00:23:16.000Z"
-      },
-      {
-        "sourceId": "612edc942ee0",
-        "siteName": "C# Digest",
-        "url": "https://csharpdigest.net/newsletters/2408-announcing-net-11",
-        "title": "Announcing .NET 11",
-        "publishedAt": "2026-11-15T19:35:00.000Z"
-      },
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/11/10/net-11-ships-with-csharp-15-unions-faster-tools-and-coreclr-for-maui.aspx",
-        "title": ".NET 11 Ships with C# 15 Unions, Faster Tools and CoreCLR for MAUI",
-        "publishedAt": "2026-11-10T19:01:00.000Z"
-      },
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0",
-        "title": ".NET 11.0 GA",
-        "publishedAt": "2026-11-10T17:30:20.000Z"
-      },
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-rc3",
-        "title": ".NET 11.0 RC 3",
-        "publishedAt": "2026-11-10T17:25:10.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
-        "title": "Announcing .NET 11",
-        "publishedAt": "2026-11-10T16:11:00.000Z"
-      },
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/10/26/microsoft-issues-out-of-band--net-security-fixes-including-new-net-11-rc.aspx",
-        "title": "Microsoft Issues Out-of-Band .NET Security Fixes, Including New .NET 11 RC",
-        "publishedAt": "2026-10-26T16:19:00.000Z"
-      },
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/10/14/net-11-rc2-adds-post-quantum-crypto-maui-csharp-ui-and-nuget-controls.aspx",
-        "title": ".NET 11 RC2 Adds Post-Quantum Crypto, .NET MAUI C# UI and NuGet Controls",
-        "publishedAt": "2026-10-14T18:01:00.000Z"
-      },
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-rc2",
-        "title": ".NET 11.0 RC 2",
-        "publishedAt": "2026-10-13T22:34:41.000Z"
-      },
-      {
-        "sourceId": "612edc942ee0",
-        "siteName": "C# Digest",
-        "url": "https://csharpdigest.net/newsletters/2368-performance-improvements-in-net-11",
-        "title": "Performance improvements in .NET 11",
-        "publishedAt": "2026-09-20T18:15:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/performance-improvements-in-net-11/",
-        "title": "Performance Improvements in .NET 11",
-        "publishedAt": "2026-09-15T12:00:00.000Z"
-      },
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/09/14/net-11-rc1-gets-go-live-support-ahead-of-november-launch.aspx",
-        "title": ".NET 11 RC1 Gets Go-Live Support Ahead of November Launch",
-        "publishedAt": "2026-09-14T17:13:00.000Z"
-      },
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-preview.7",
-        "title": ".NET 11 Preview 7",
-        "publishedAt": "2026-09-08T22:27:27.000Z"
-      },
-      {
-        "sourceId": "a34c00441c6d",
-        "siteName": ".NET releases",
-        "url": "https://github.com/dotnet/core/releases/tag/v11.0.0-rc.1",
-        "title": ".NET 11.0 RC 1",
-        "publishedAt": "2026-09-08T22:23:12.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/dotnet-11-rc-1/",
-        "title": "Announcing .NET 11 Release Candidate 1",
-        "publishedAt": "2026-09-08T21:30:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/explore-csharp-15/",
-        "title": "Explore new features available in C# 15 preview",
-        "publishedAt": "2026-08-24T17:00:00.000Z"
-      },
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/08/19/net-11-preview-7-turns-on-nativeaot-cli-and-msbuild-server-by-default.aspx",
-        "title": ".NET 11 Preview 7 Turns On NativeAOT CLI and MSBuild Server by Default",
-        "publishedAt": "2026-08-19T19:39:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/dotnet-11-preview-7/",
-        "title": ".NET 11 Preview 7 is now available!",
-        "publishedAt": "2026-08-11T18:30:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/coreclr-progress-and-mono-timeline-dotnet-maui/",
-        "title": "CoreCLR Progress and the Mono Timeline for .NET MAUI",
-        "publishedAt": "2026-07-14T18:30:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/dotnet-11-preview-6/",
-        "title": ".NET 11 Preview 6 is now available!",
-        "publishedAt": "2026-07-14T17:45:00.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-12-09T16:17:00.458Z",
-    "publishedAt": "2026-12-09T00:23:16.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
     "id": "f018e524-b4e2-4921-8d83-eda97eebe8d9",
     "slug": "net-10-updates",
     "title": ".NET 10 updates",
@@ -1869,53 +1989,6 @@
     "updatedAt": "2026-12-05T11:42:51.862Z",
     "publishedAt": "2026-12-05T00:00:00.000Z",
     "runId": "fd12389a-159a-4f51-ac74-9f84d5fd95c6"
-  },
-  {
-    "id": "4c2ab0a3-13a1-469b-898f-250cc94e13ed",
-    "slug": "typescript-7-1-beta-released",
-    "title": "TypeScript 7 updates",
-    "tldr": "TypeScript 7.1 RC follows the 7.1 Beta and the TypeScript 7.0 release, which introduced a Go-based native compiler offering 8x to 12x speedups. The latest updates bring ambient module import attributes, an experimental WebAssembly package, and new configuration flags.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>TypeScript 7.1 RC adds speed and memory improvements, content mapper refinements, the --disableDynamicImportExtensionRewriting flag, and an experimental WebAssembly package for browsers and WASI.</li><li>TypeScript 7.1 Beta introduced support for import attributes in ambient module declarations to help runtimes and bundlers interpret non-code imports like JSON or CSS.</li><li>TypeScript 7.0 was rewritten as a native port in Go, providing shared-memory multithreading and full build speedups between 8x and 12x alongside new Language Server Protocol support.</li></ul><h3>Why it matters</h3><p>The rewrite in Go significantly reduces compile and type-check times on large codebases. The 7.1 release stabilizes these native improvements and expands compiler support into WASI and browser environments.</p>",
-    "tags": [
-      "typescript",
-      "javascript",
-      "ecmascript",
-      "webassembly",
-      "release",
-      "compilers",
-      "go"
-    ],
-    "sources": [
-      {
-        "sourceId": "d9a755d55a6a",
-        "siteName": "TypeScript Blog",
-        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
-        "title": "Announcing TypeScript 7.1 RC",
-        "publishedAt": "2026-12-04T18:47:44.000Z"
-      },
-      {
-        "sourceId": "d9a755d55a6a",
-        "siteName": "TypeScript Blog",
-        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/",
-        "title": "Announcing TypeScript 7.1 Beta",
-        "publishedAt": "2026-10-20T17:53:06.000Z"
-      },
-      {
-        "sourceId": "d9a755d55a6a",
-        "siteName": "TypeScript Blog",
-        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/",
-        "title": "Announcing TypeScript 7.0",
-        "publishedAt": "2026-07-08T15:58:29.000Z"
-      }
-    ],
-    "relevance": 8,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-21T08:26:19.447Z",
-    "updatedAt": "2026-12-05T11:42:51.862Z",
-    "publishedAt": "2026-12-04T18:47:44.000Z",
-    "runId": "9988a2d1-1fdb-433f-ac44-640f2fee54a9"
   },
   {
     "id": "d10bba96-8e8f-4c6a-a3df-a2b92621ed37",
