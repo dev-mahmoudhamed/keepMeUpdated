@@ -1,5 +1,88 @@
 [
   {
+    "id": "e946479b-90ee-4349-91ea-c1abb460b353",
+    "slug": "vs-code-gets-new-claude-models-with-major-gains-in-computer-use",
+    "title": "VS Code Gets New Claude Models with Major Gains in Computer Use",
+    "tldr": "Claude Opus 5.6 and Sonnet 5.6 arrive in GitHub Copilot, with Anthropic reporting improved visual reasoning and computer-use performance that could benefit browser-driven agent workflows.",
+    "bodyHtml": "<p><strong>Visual Studio Magazine:</strong> Claude Opus 5.6 and Sonnet 5.6 arrive in GitHub Copilot, with Anthropic reporting improved visual reasoning and computer-use performance that could benefit browser-driven agent workflows.</p>",
+    "tags": [
+      "dotnet"
+    ],
+    "sources": [
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/12/22/vs-code-gets-new-claude-models-with-major-gains-in-computer-use.aspx",
+        "title": "VS Code Gets New Claude Models with Major Gains in Computer Use",
+        "publishedAt": "2026-12-23T01:03:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-23T09:45:18.933Z",
+    "updatedAt": "2026-12-23T09:45:18.933Z",
+    "publishedAt": "2026-12-23T01:03:00.000Z",
+    "runId": "4407c9da-bb5e-438f-ab63-186831490f7e"
+  },
+  {
+    "id": "b5bdd348-dd85-44c7-b5b5-af654cf267a3",
+    "slug": "the-workaround-that-outlived-the-problem",
+    "title": "The Workaround That Outlived the Problem",
+    "tldr": "Open almost any codebase that has been in production for a few years, and you’ll probably find a comment like this one: // Temporary workaround. Remove once the connection issue is resolved. Nobody remembers who wrote it. Nobody is quite sure whether the connection issue was ever resolved. And nobo…",
+    "bodyHtml": "<p><strong>Visual Studio Blog:</strong> Open almost any codebase that has been in production for a few years, and you’ll probably find a comment like this one: // Temporary workaround. Remove once the connection issue is resolved. Nobody remembers who wrote it. Nobody is quite sure whether the connection issue was ever resolved. And nobody wants to be the one […] The post The Workaround That Outlived the Problem appeared first on Visual Studio Blog.</p>",
+    "tags": [
+      "visualstudio",
+      "dotnet"
+    ],
+    "sources": [
+      {
+        "sourceId": "73520d89a9de",
+        "siteName": "Visual Studio Blog",
+        "url": "https://devblogs.microsoft.com/visualstudio/the-workaround-that-outlived-the-problem/",
+        "title": "The Workaround That Outlived the Problem",
+        "publishedAt": "2026-12-22T22:30:52.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-23T09:45:18.933Z",
+    "updatedAt": "2026-12-23T09:45:18.933Z",
+    "publishedAt": "2026-12-22T22:30:52.000Z",
+    "runId": "4407c9da-bb5e-438f-ab63-186831490f7e"
+  },
+  {
+    "id": "c9d76c82-7e93-4d04-9f01-259bcb8f6d38",
+    "slug": "angular-addicts-56-angular-22-3-analogjs-3-0-architecture-pitfalls-more",
+    "title": "Angular Addicts #56: Angular 22.3, AnalogJS 3.0, architecture pitfalls & more",
+    "tldr": "My favorite Angular resources of November, 2026",
+    "bodyHtml": "<p><strong>Angular Addicts:</strong> My favorite Angular resources of November, 2026</p>",
+    "tags": [
+      "angular",
+      "newsletter"
+    ],
+    "sources": [
+      {
+        "sourceId": "62354c88c0e2",
+        "siteName": "Angular Addicts",
+        "url": "https://www.angularaddicts.com/p/angular-addicts-56-angular-22-3-analogjs-3-0-architecture-pitfalls",
+        "title": "Angular Addicts #56: Angular 22.3, AnalogJS 3.0, architecture pitfalls & more",
+        "publishedAt": "2026-12-22T12:43:59.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-23T09:45:18.933Z",
+    "updatedAt": "2026-12-23T09:45:18.933Z",
+    "publishedAt": "2026-12-22T12:43:59.000Z",
+    "runId": "4407c9da-bb5e-438f-ab63-186831490f7e"
+  },
+  {
     "id": "190ffacd-2865-4a5c-a7cd-9f3c88741533",
     "slug": "qr-scanning-photo-effects-and-live-filters-in-cameraview-v9",
     "title": "QR scanning, photo effects, and live filters in CameraView v9",
@@ -11123,6 +11206,34 @@
     "runId": "1ac5e1c2-0964-48ef-be39-20b08ac64ab9"
   },
   {
+    "id": "0a205ded-60ef-47c5-b415-821ca492e0df",
+    "slug": "build-your-own-ai-agent-harness-in-c-the-mafclaw-live-series",
+    "title": "Build Your Own AI Agent Harness in C#, the MafClaw Live Series",
+    "tldr": "I am building a complete C# agent live, from a single call around an IChatClient to a production-ready, observable, governed agent, using the Microsoft Agent Framework harness in a 4-part Microsoft Reactor series. The post Build Your Own AI Agent Harness in C#, the MafClaw Live Series appeared firs…",
+    "bodyHtml": "<p><strong>.NET Blog:</strong> I am building a complete C# agent live, from a single call around an IChatClient to a production-ready, observable, governed agent, using the Microsoft Agent Framework harness in a 4-part Microsoft Reactor series. The post Build Your Own AI Agent Harness in C#, the MafClaw Live Series appeared first on .NET Blog.</p>",
+    "tags": [
+      "dotnet",
+      "csharp"
+    ],
+    "sources": [
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/build-your-own-ai-agent-harness-in-csharp-the-maf-claw-live-series/",
+        "title": "Build Your Own AI Agent Harness in C#, the MafClaw Live Series",
+        "publishedAt": "2026-09-16T21:00:00.000Z"
+      }
+    ],
+    "relevance": 5,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-12-23T09:45:18.933Z",
+    "updatedAt": "2026-12-23T09:45:18.933Z",
+    "publishedAt": "2026-09-16T21:00:00.000Z",
+    "runId": "4407c9da-bb5e-438f-ab63-186831490f7e"
+  },
+  {
     "id": "17303c25-9cfb-498b-879b-06c4ab16ca85",
     "slug": "ai-is-changing-how-we-code-it-s-also-changing-how-we-learn",
     "title": "AI Is Changing How We Code. It’s Also Changing How We Learn.",
@@ -12713,180 +12824,6 @@
     "createdAt": "2026-10-24T17:34:52.694Z",
     "updatedAt": "2026-10-24T17:34:52.694Z",
     "publishedAt": "2026-08-25T10:00:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "b3a379bb-262a-46d8-a11f-a4f0e4a18115",
-    "slug": "building-your-first-mcp-server-in-asp-net-core",
-    "title": "Building your first MCP server in ASP.NET Core",
-    "tldr": "Developers can build Model Context Protocol (MCP) servers in ASP.NET Core to allow AI assistants to seamlessly discover and execute application tools.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Model Context Protocol (MCP) provides a standardized way for AI models to interact with external software tools.</li><li>ASP.NET Core applications can act as MCP servers using dedicated NuGet packages and attribute-based tool definitions.</li><li>Endpoints are mapped to URL routes like /mcp for client communication.</li><li>The MCP Inspector tool can be used locally via Node.js to test tool discovery and execution.</li></ul><h3>Why it matters</h3><p>Implementing an MCP server lets applications expose their capabilities once so that any compatible AI client can interact with them without custom integrations.</p>",
-    "tags": [
-      "aspnetcore",
-      "mcp",
-      "ai",
-      "csharp",
-      "asp.net core",
-      "apis"
-    ],
-    "sources": [
-      {
-        "sourceId": "4ed3c18fe2b2",
-        "siteName": "elmah.io blog",
-        "url": "https://blog.elmah.io/building-your-first-mcp-server-in-asp-net-core/",
-        "title": "Building your first MCP server in ASP.NET Core",
-        "publishedAt": "2026-08-25T08:22:20.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-25T08:22:20.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "947070e8-a306-499f-8242-70ce79844d3b",
-    "slug": "aspire-13-5-adds-interactive-apphost-workflows",
-    "title": "Aspire 13.5 Adds Interactive AppHost Workflows",
-    "tldr": "Aspire 13.5 introduces updates for cloud-native tooling, including interactive AppHost workflows, dashboard terminals, TypeScript general availability, and deployment changes.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Aspire 13.5 adds interactive AppHost workflows and dashboard terminals.</li><li>TypeScript support has reached general availability.</li><li>Deployment updates are included in the latest release.</li></ul><h3>Why it matters</h3><p>These updates improve developer workflows and infrastructure management for cloud-native applications.</p>",
-    "tags": [
-      "aspire",
-      "dotnet",
-      "cloud",
-      ".net",
-      "typescript"
-    ],
-    "sources": [
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/08/24/aspire-13-5-adds-interactive-apphost-workflows.aspx",
-        "title": "Aspire 13.5 Adds Interactive AppHost Workflows",
-        "publishedAt": "2026-08-24T22:40:00.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-24T22:40:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "c7ab676f-383b-401d-9b2e-7b97e89c8681",
-    "slug": "build-your-own-ai-agent-harness-in-c-the-mafclaw-live-series",
-    "title": "Build Your Own AI Agent Harness in C#, the MafClaw Live Series",
-    "tldr": "Microsoft Agent Framework includes an agent harness that allows developers to build robust C# AI agents and deploy them to managed infrastructure in Azure using Foundry Hosted Agents.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>An agent harness provides the runtime loop needed for agents to call tools, manage memory, update plans, and request approvals.</li><li>The Microsoft Agent Framework enables building complex agents step-by-step in C#.</li><li>Foundry Hosted Agents manage container infrastructure, scaling, and session state directly in Azure.</li><li>Minimal console-based agents can be deployed to Microsoft Foundry using straightforward protocols and commands.</li></ul><h3>Why it matters</h3><p>Managed hosting layers and agent harnesses drastically reduce the overhead required to transition an AI agent from a local prototype to a scalable, production-ready cloud service.</p>",
-    "tags": [
-      ".net",
-      "csharp",
-      "ai-agents",
-      "microsoft-agent-framework",
-      "ai agents",
-      "c#",
-      "azure",
-      "microsoft foundry"
-    ],
-    "sources": [
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/build-your-own-ai-agent-harness-in-csharp-the-maf-claw-live-series/",
-        "title": "Build Your Own AI Agent Harness in C#, the MafClaw Live Series",
-        "publishedAt": "2026-09-16T21:00:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/from-dotnet-run-to-foundry-hosted-agent-in-3-lines-of-csharp/",
-        "title": "From dotnet run to Foundry Hosted Agent in 3 lines of C#",
-        "publishedAt": "2026-08-24T19:00:00.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-24T19:00:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "8007de47-d00c-4cce-82ef-3564c336392b",
-    "slug": "code-became-cheap-did-developer-knowledge-too",
-    "title": "Code Became Cheap. Did Developer Knowledge Too?",
-    "tldr": "Generative AI significantly reduces the cost of producing code, shifting developer value away from API memorization toward architectural decisions and system context. However, real-world studies show AI assistance does not guarantee immediate productivity gains.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>AI agents can rapidly inspect packages, read documentation, and write implementations, making syntax recall and routine coding less scarce.</li><li>Developer value is shifting from raw implementation speed to selection, problem definition, and assessing whether code fits into existing systems.</li><li>A 2025 randomized study by METR found experienced open-source maintainers took 19% longer to complete tasks in familiar repositories when using early-2025 AI tools.</li></ul><h3>Why it matters</h3><p>As implementation becomes automated, engineers must focus on system architecture, context evaluation, and integration trade-offs rather than rote memorization.</p>",
-    "tags": [
-      "opinion",
-      "career",
-      "ai",
-      "software engineering",
-      "architecture",
-      "productivity",
-      "developer productivity"
-    ],
-    "sources": [
-      {
-        "sourceId": "cc5b5afd9ba7",
-        "siteName": "Angular Space",
-        "url": "https://www.angularspace.com/code-became-cheap-did-developer-knowledge-too/",
-        "title": "Code Became Cheap. Did Developer Knowledge Too?",
-        "publishedAt": "2026-08-24T15:52:12.000Z"
-      },
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/code-became-cheap-did-developer-knowledge-too/",
-        "title": "Code Became Cheap. Did Developer Knowledge Too?",
-        "publishedAt": "2026-08-24T00:00:00.000Z"
-      }
-    ],
-    "relevance": 4,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-26T08:44:24.936Z",
-    "publishedAt": "2026-08-24T15:52:12.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "ff6de871-fd14-4c15-a5ce-36db7d97ff27",
-    "slug": "32nd-annual-visual-studio-magazine-reader-s-choice-awards-announced",
-    "title": "32nd Annual Visual Studio Magazine Reader's Choice Awards Announced",
-    "tldr": "Visual Studio Magazine readers have chosen their preferred third-party tools, components, and services across 43 categories in the 2026 Reader's Choice Awards.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Readers voted for their favorite third-party tools and components.</li><li>Awards span 43 separate categories.</li></ul><h3>Why it matters</h3><p>The awards highlight popular and trusted third-party solutions within the Visual Studio developer ecosystem.</p>",
-    "tags": [
-      "awards",
-      "community",
-      "visual studio",
-      "developer tools"
-    ],
-    "sources": [
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/08/24/32nd-annual-visual-studio-magazine-readers-choice-awards-announced.aspx",
-        "title": "32nd Annual Visual Studio Magazine Reader's Choice Awards Announced",
-        "publishedAt": "2026-08-24T13:30:00.000Z"
-      }
-    ],
-    "relevance": 2,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-24T13:30:00.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
