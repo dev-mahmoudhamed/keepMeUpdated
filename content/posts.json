@@ -1,12 +1,265 @@
 [
   {
+    "id": "cf07c512-b452-4ae2-97d9-b0065ec65f45",
+    "slug": "typescript-7-1-ships-with-the-api-that-7-0-left-out",
+    "title": "TypeScript 7.1 Ships With the API That 7.0 Left Out",
+    "tldr": "TypeScript 7.1 has shipped as a stable release, adding the API omitted in version 7.0. It also includes framework file code checking and performance improvements.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Adds the API that was excluded from the TypeScript 7.0 release.</li><li>Checks embedded code contained inside framework files.</li><li>Reports faster and leaner performance benchmarks compared to version 7.0.</li><li>Introduced no major features between the release candidate and the final release.</li></ul><h3>Why it matters</h3><p>Developers working with modern framework files gain embedded code validation alongside improved compiler speed and lower resource usage.</p>",
+    "tags": [
+      "typescript",
+      "javascript",
+      "tools",
+      "compilers"
+    ],
+    "sources": [
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/12/23/typescript-7-1-ships-with-the-api-that-7-0-left-out.aspx",
+        "title": "TypeScript 7.1 Ships With the API That 7.0 Left Out",
+        "publishedAt": "2026-12-23T21:46:00.000Z"
+      }
+    ],
+    "relevance": 8,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-24T10:00:30.515Z",
+    "updatedAt": "2026-12-24T10:00:30.515Z",
+    "publishedAt": "2026-12-23T21:46:00.000Z",
+    "runId": "c01d9ca7-7a0d-4891-b027-c831b641159b"
+  },
+  {
+    "id": "963a84b1-dcef-4d28-bd49-8385fc4a6e1d",
+    "slug": "angular-components-22-updates",
+    "title": "Angular components 22 updates",
+    "tldr": "Angular Components released preview version 22.4.0-next.0 alongside maintenance releases across the 22.3.x and 22.2.x series. These updates apply to the Material, CDK, and ARIA libraries.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Version 22.4.0-next.0 was published as an upcoming preview.</li><li>Maintenance releases rolled out across the 22.3.x and 22.2.x version tracks.</li><li>The package updates target Angular Material, CDK, and ARIA components.</li></ul><h3>Why it matters</h3><p>The updates provide ongoing maintenance and upcoming feature previews for core Angular UI and accessibility packages.</p>",
+    "tags": [
+      "angular",
+      "material",
+      "release",
+      "angular components",
+      "angular material",
+      "accessibility",
+      "material design",
+      "aria",
+      "frontend",
+      "cdk"
+    ],
+    "sources": [
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.4",
+        "title": "Angular components 22.4.0-next.4",
+        "publishedAt": "2026-12-23T15:13:44.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.5",
+        "title": "Angular components 22.3.5",
+        "publishedAt": "2026-12-23T15:09:32.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.3",
+        "title": "Angular components 22.4.0-next.3",
+        "publishedAt": "2026-12-16T08:37:28.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.4",
+        "title": "Angular components 22.3.4",
+        "publishedAt": "2026-12-16T08:31:29.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.2",
+        "title": "Angular components 22.4.0-next.2",
+        "publishedAt": "2026-12-10T12:32:14.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.3",
+        "title": "Angular components 22.3.3",
+        "publishedAt": "2026-12-10T12:27:59.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.1",
+        "title": "Angular components 22.4.0-next.1",
+        "publishedAt": "2026-12-02T09:55:55.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.2",
+        "title": "Angular components 22.3.2",
+        "publishedAt": "2026-12-02T09:48:13.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.1",
+        "title": "Angular components v22.3.1",
+        "publishedAt": "2026-11-25T13:18:24.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.0",
+        "title": "Angular components 22.4.0-next.0",
+        "publishedAt": "2026-11-18T09:39:45.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0",
+        "title": "Angular components 22.3.0",
+        "publishedAt": "2026-11-18T09:35:47.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-rc.0",
+        "title": "Angular components 22.3.0-rc.0",
+        "publishedAt": "2026-11-11T11:19:52.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.7",
+        "title": "Angular components 22.2.7",
+        "publishedAt": "2026-11-11T11:16:03.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.5",
+        "title": "Angular components 22.3.0-next.5",
+        "publishedAt": "2026-11-04T12:23:08.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.6",
+        "title": "Angular components 22.2.6",
+        "publishedAt": "2026-11-04T11:58:40.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.4",
+        "title": "Angular components 22.3.0-next.4",
+        "publishedAt": "2026-10-28T17:44:49.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.5",
+        "title": "Angular components 22.2.5",
+        "publishedAt": "2026-10-28T17:38:26.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.3",
+        "title": "Angular components 22.3.0-next.3",
+        "publishedAt": "2026-10-21T10:01:13.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.4",
+        "title": "Angular components 22.2.4",
+        "publishedAt": "2026-10-21T09:49:03.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.2",
+        "title": "Angular components 22.3.0-next.2",
+        "publishedAt": "2026-10-14T15:24:48.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.3",
+        "title": "Angular components 22.2.3",
+        "publishedAt": "2026-10-14T15:07:56.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.1",
+        "title": "Angular components 22.3.0-next.1",
+        "publishedAt": "2026-10-07T16:24:46.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.2",
+        "title": "Angular components 22.2.2",
+        "publishedAt": "2026-10-07T14:59:58.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.0",
+        "title": "Angular components 22.3.0-next.0",
+        "publishedAt": "2026-09-30T08:15:20.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.1",
+        "title": "Angular components 22.2.1",
+        "publishedAt": "2026-09-30T08:07:47.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.2.0",
+        "title": "Angular components 22.2.0",
+        "publishedAt": "2026-09-23T12:12:09.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.1.8",
+        "title": "Angular components 22.1.8",
+        "publishedAt": "2026-09-23T12:03:55.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-10-24T17:34:52.694Z",
+    "updatedAt": "2026-12-24T10:00:30.515Z",
+    "publishedAt": "2026-12-23T15:13:44.000Z",
+    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
+  },
+  {
     "id": "e946479b-90ee-4349-91ea-c1abb460b353",
     "slug": "vs-code-gets-new-claude-models-with-major-gains-in-computer-use",
     "title": "VS Code Gets New Claude Models with Major Gains in Computer Use",
-    "tldr": "Claude Opus 5.6 and Sonnet 5.6 arrive in GitHub Copilot, with Anthropic reporting improved visual reasoning and computer-use performance that could benefit browser-driven agent workflows.",
-    "bodyHtml": "<p><strong>Visual Studio Magazine:</strong> Claude Opus 5.6 and Sonnet 5.6 arrive in GitHub Copilot, with Anthropic reporting improved visual reasoning and computer-use performance that could benefit browser-driven agent workflows.</p>",
+    "tldr": "GitHub Copilot in VS Code has added support for Claude Opus 5.6 and Claude Sonnet 5.6. The updated models provide improved visual reasoning and computer-use capabilities.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Claude Opus 5.6 and Sonnet 5.6 are integrated into GitHub Copilot in VS Code.</li><li>Anthropic reports enhancements in visual reasoning performance.</li><li>Computer-use capabilities are updated to assist browser-driven agent workflows.</li></ul><h3>Why it matters</h3><p>The addition of newer Claude models inside VS Code enables more capable visual and browser-oriented agent automation inside developer workflows.</p>",
     "tags": [
-      "dotnet"
+      "dotnet",
+      "vs code",
+      "github copilot",
+      "claude",
+      "ai",
+      "developer tools"
     ],
     "sources": [
       {
@@ -20,9 +273,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-23T09:45:18.933Z",
-    "updatedAt": "2026-12-23T09:45:18.933Z",
+    "updatedAt": "2026-12-24T10:00:30.515Z",
     "publishedAt": "2026-12-23T01:03:00.000Z",
     "runId": "4407c9da-bb5e-438f-ab63-186831490f7e"
   },
@@ -30,11 +283,14 @@
     "id": "b5bdd348-dd85-44c7-b5b5-af654cf267a3",
     "slug": "the-workaround-that-outlived-the-problem",
     "title": "The Workaround That Outlived the Problem",
-    "tldr": "Open almost any codebase that has been in production for a few years, and you’ll probably find a comment like this one: // Temporary workaround. Remove once the connection issue is resolved. Nobody remembers who wrote it. Nobody is quite sure whether the connection issue was ever resolved. And nobo…",
-    "bodyHtml": "<p><strong>Visual Studio Blog:</strong> Open almost any codebase that has been in production for a few years, and you’ll probably find a comment like this one: // Temporary workaround. Remove once the connection issue is resolved. Nobody remembers who wrote it. Nobody is quite sure whether the connection issue was ever resolved. And nobody wants to be the one […] The post The Workaround That Outlived the Problem appeared first on Visual Studio Blog.</p>",
+    "tldr": "Temporary code workarounds often turn into permanent technical debt when underlying issues are left unresolved under deadlines. Utilizing external technical support can prevent workarounds from calcifying into core architecture.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Temporary workarounds frequently become permanent fixtures in codebases as subsequent features are built on top of them.</li><li>Survey data indicates developers spend only around 16 percent of their time writing code and lose over 10 hours weekly to inefficiencies.</li><li>Technical uncertainty leads teams to pad schedules and eliminate viable architectural choices.</li><li>Eligible Visual Studio Subscriptions provide break-fix support incidents for Microsoft technologies like Azure, SQL Server, and Windows in non-production environments.</li></ul><h3>Why it matters</h3><p>Addressing the root causes of blocking bugs early helps engineering teams avoid lasting architectural compromises and unnecessary schedule padding.</p>",
     "tags": [
       "visualstudio",
-      "dotnet"
+      "dotnet",
+      "software engineering",
+      "developer productivity",
+      "visual studio"
     ],
     "sources": [
       {
@@ -48,9 +304,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-23T09:45:18.933Z",
-    "updatedAt": "2026-12-23T09:45:18.933Z",
+    "updatedAt": "2026-12-24T10:00:30.515Z",
     "publishedAt": "2026-12-22T22:30:52.000Z",
     "runId": "4407c9da-bb5e-438f-ab63-186831490f7e"
   },
@@ -58,11 +314,14 @@
     "id": "c9d76c82-7e93-4d04-9f01-259bcb8f6d38",
     "slug": "angular-addicts-56-angular-22-3-analogjs-3-0-architecture-pitfalls-more",
     "title": "Angular Addicts #56: Angular 22.3, AnalogJS 3.0, architecture pitfalls & more",
-    "tldr": "My favorite Angular resources of November, 2026",
-    "bodyHtml": "<p><strong>Angular Addicts:</strong> My favorite Angular resources of November, 2026</p>",
+    "tldr": "The November 2026 issue of the Angular Addicts newsletter rounds up community articles and ecosystem updates. Topics include Angular 22.3, AnalogJS 3.0, and build analysis.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Highlights release announcements for Angular 22.3 and AnalogJS 3.0.</li><li>Covers technical topics including local image classification before model calls, UI token macros, and Angular build output analysis.</li><li>Includes discussions on architectural decisions in AI-generated code and the utility of Angular monorepos.</li></ul><h3>Why it matters</h3><p>The newsletter provides developers with curated resources on new framework features, tooling performance, and frontend architecture practices.</p>",
     "tags": [
       "angular",
-      "newsletter"
+      "newsletter",
+      "analogjs",
+      "frontend",
+      "javascript"
     ],
     "sources": [
       {
@@ -76,9 +335,9 @@
     "relevance": 6,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-23T09:45:18.933Z",
-    "updatedAt": "2026-12-23T09:45:18.933Z",
+    "updatedAt": "2026-12-24T10:00:30.515Z",
     "publishedAt": "2026-12-22T12:43:59.000Z",
     "runId": "4407c9da-bb5e-438f-ab63-186831490f7e"
   },
@@ -86,13 +345,17 @@
     "id": "190ffacd-2865-4a5c-a7cd-9f3c88741533",
     "slug": "qr-scanning-photo-effects-and-live-filters-in-cameraview-v9",
     "title": "QR scanning, photo effects, and live filters in CameraView v9",
-    "tldr": "Scan QR codes, resize captured photos, and filter the live viewfinder with CameraView v9.0.0 for .NET MAUI. The post QR scanning, photo effects, and live filters in CameraView v9 appeared first on .NET Blog.",
-    "bodyHtml": "<p><strong>.NET Blog:</strong> Scan QR codes, resize captured photos, and filter the live viewfinder with CameraView v9.0.0 for .NET MAUI. The post QR scanning, photo effects, and live filters in CameraView v9 appeared first on .NET Blog.</p>",
+    "tldr": "CommunityToolkit.Maui.Camera v9.0.0 introduces camera scenarios, photo resizing effects, and live viewfinder filters. The release requires Microsoft.Maui.Controls 11.0.10 or later.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Requires a minimum version of Microsoft.Maui.Controls 11.0.10 to prevent NuGet restore errors.</li><li>Introduces FrameAnalysisCameraScenario to stream live video frames to a shared C# callback in Gray8 or Bgra8888 formats.</li><li>Adds PlatformCameraScenario to allow direct hooks into native camera pipelines on Android, iOS, Mac Catalyst, and Windows.</li><li>Provides still-image effects for processing photos and preview effects for modifying the viewfinder.</li></ul><h3>Why it matters</h3><p>.NET MAUI developers gain standard abstractions to process camera frames and build features like QR scanning or image manipulation without custom native plumbing.</p>",
     "tags": [
       ".net",
       "maui",
       "mobile",
-      "libraries"
+      "libraries",
+      ".net maui",
+      "c#",
+      "mobile development",
+      "cameraview"
     ],
     "sources": [
       {
@@ -106,9 +369,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-22T09:59:00.767Z",
-    "updatedAt": "2026-12-22T09:59:00.767Z",
+    "updatedAt": "2026-12-24T10:00:30.515Z",
     "publishedAt": "2026-12-21T18:05:00.000Z",
     "runId": "cb059899-495d-4ee6-b774-2894c6716b4f"
   },
@@ -282,12 +545,15 @@
     "id": "994f2f02-1fae-4953-aacf-843bf83ab520",
     "slug": "when-your-next-development-project-can-t-wait",
     "title": "When your next development project can’t wait",
-    "tldr": "It’s late Thursday afternoon when a colleague asks if you can investigate a proposed application enhancement before Monday’s project meeting. You know the codebase well, have a few ideas you’d like to further examine, and could probably put together a proof of concept in just a few hours. But your…",
-    "bodyHtml": "<p><strong>Visual Studio Blog:</strong> It’s late Thursday afternoon when a colleague asks if you can investigate a proposed application enhancement before Monday’s project meeting. You know the codebase well, have a few ideas you’d like to further examine, and could probably put together a proof of concept in just a few hours. But your immediate challenge is getting a […] The post When your next development project can’t wait appeared first on Visual Studio Blog.</p>",
+    "tldr": "Visual Studio Subscriptions provide per-user software licensing that allows developers to set up multiple non-production environments. This structure enables rapid prototyping and compatibility testing without added software licenses.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Per-user licensing allows installations across multiple machines for development and testing without separate production licensing costs.</li><li>Subscribers gain access to current and previous versions of Microsoft software, including Windows, Windows Server, SQL Server, and Office.</li><li>Multi-version access lets developers evaluate upgrades and backward compatibility independently.</li><li>Certain subscription terms support shared development environments and qualifying stakeholder user acceptance testing.</li></ul><h3>Why it matters</h3><p>Understanding development licensing models reduces friction when standing up proof-of-concept environments and testing multi-version compatibility.</p>",
     "tags": [
       "visual studio",
       "tooling",
-      "productivity"
+      "productivity",
+      "licensing",
+      "devops",
+      "software testing"
     ],
     "sources": [
       {
@@ -301,9 +567,9 @@
     "relevance": 3,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-22T09:59:00.767Z",
-    "updatedAt": "2026-12-22T09:59:00.767Z",
+    "updatedAt": "2026-12-24T10:00:30.515Z",
     "publishedAt": "2026-12-17T23:30:25.000Z",
     "runId": "cb059899-495d-4ee6-b774-2894c6716b4f"
   },
@@ -311,8 +577,8 @@
     "id": "4c2ab0a3-13a1-469b-898f-250cc94e13ed",
     "slug": "typescript-7-1-beta-released",
     "title": "TypeScript 7 updates",
-    "tldr": "TypeScript 7.1 RC follows the 7.1 Beta and the TypeScript 7.0 release, which introduced a Go-based native compiler offering 8x to 12x speedups. The latest updates bring ambient module import attributes, an experimental WebAssembly package, and new configuration flags.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>TypeScript 7.1 RC adds speed and memory improvements, content mapper refinements, the --disableDynamicImportExtensionRewriting flag, and an experimental WebAssembly package for browsers and WASI.</li><li>TypeScript 7.1 Beta introduced support for import attributes in ambient module declarations to help runtimes and bundlers interpret non-code imports like JSON or CSS.</li><li>TypeScript 7.0 was rewritten as a native port in Go, providing shared-memory multithreading and full build speedups between 8x and 12x alongside new Language Server Protocol support.</li></ul><h3>Why it matters</h3><p>The rewrite in Go significantly reduces compile and type-check times on large codebases. The 7.1 release stabilizes these native improvements and expands compiler support into WASI and browser environments.</p>",
+    "tldr": "TypeScript 7.1 has been released following its RC and Beta phases, building on TypeScript 7.0's Go-based native compiler. It introduces import attributes for ambient modules, an experimental WebAssembly package, and new flags.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>In TypeScript 7.1, documentation for the new API and content mappers was expanded since the RC.</li><li>TypeScript 7.1 added an experimental WebAssembly package for browser and WASI environments, as well as a new --disableDynamicImportExtensionRewriting flag.</li><li>TypeScript 7.1 Beta introduced ambient module import attribute support, allowing type declarations to match runtime import requirements such as JSON, CSS, and text.</li><li>TypeScript 7.0 preceded this release and provided an 8x to 12x compilation speedup via a native Go-based compiler.</li></ul><h3>Why it matters</h3><p>The 7.1 release cycle adds type-checking precision for non-code asset imports while expanding runtime portability through WebAssembly.</p>",
     "tags": [
       "typescript",
       "javascript",
@@ -355,9 +621,9 @@
     "relevance": 8,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-10-21T08:26:19.447Z",
-    "updatedAt": "2026-12-22T09:59:00.767Z",
+    "updatedAt": "2026-12-24T10:00:30.515Z",
     "publishedAt": "2026-12-17T21:19:39.000Z",
     "runId": "9988a2d1-1fdb-433f-ac44-640f2fee54a9"
   },
@@ -411,8 +677,8 @@
     "id": "47343706-3bb3-4c1f-a422-5717fa906a0c",
     "slug": "net-11-updates",
     "title": ".NET 11 updates",
-    "tldr": "Microsoft has released .NET 11, introducing language, runtime, and tooling updates across the ecosystem. Key additions include C# 15 union types, default CoreCLR runtime for .NET MAUI, and built-in AI development tools.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>C# 15 adds union types to enable exhaustive pattern matching and closed type definitions.</li><li>.NET MAUI migrates to CoreCLR as its default execution runtime.</li><li>ASP.NET Core adds OpenAPI 3.2 support and async validation, while server-side Device Bound Session Credentials support was removed prior to release to be reworked for .NET 12.</li><li>Built-in AI development tools now include an MCP server template and Blazor components for agent-assisted apps.</li></ul><h3>Why it matters</h3><p>.NET 11 consolidates framework runtimes under CoreCLR for cross-platform apps while introducing native AI abstractions and language-level type enhancements.</p>",
+    "tldr": "Microsoft has released .NET 11 with language updates, runtime performance enhancements, and expanded AI primitives. Key features include C# 15 union types, default CoreCLR for .NET MAUI, and built-in AI tooling.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Adds C# 15 union types, faster SDK tooling, and hundreds of runtime optimizations.</li><li>.NET MAUI transitions to CoreCLR as its default runtime.</li><li>Expands the Microsoft.Extensions.AI ecosystem across vector data, data ingestion, and document extraction jobs.</li><li>Adds an MCP server template and new Blazor components designed for agent-driven applications.</li><li>ASP.NET Core gains async validation and OpenAPI 3.2 support, while device-bound session credentials were postponed to .NET 12.</li></ul><h3>Why it matters</h3><p>.NET 11 delivers major performance and language upgrades while establishing a modular foundation for AI-native application development.</p>",
     "tags": [
       "dotnet",
       "csharp",
@@ -577,9 +843,9 @@
     "relevance": 7,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-12-22T09:59:00.767Z",
+    "updatedAt": "2026-12-24T10:00:30.515Z",
     "publishedAt": "2026-12-17T18:05:00.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
@@ -1105,210 +1371,6 @@
     "updatedAt": "2026-12-17T09:30:46.280Z",
     "publishedAt": "2026-12-16T14:56:00.000Z",
     "runId": "9cdfb0d5-dd03-4b2f-a58e-7f61203f78ae"
-  },
-  {
-    "id": "963a84b1-dcef-4d28-bd49-8385fc4a6e1d",
-    "slug": "angular-components-22-updates",
-    "title": "Angular components 22 updates",
-    "tldr": "Angular Components published preview 22.4.0-next.0 alongside maintenance updates in the 22.3.x and 22.2.x series. The updates target Material, CDK, and ARIA packages.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Releases span versions up to 22.4.0-next.3 alongside 22.3.x and 22.2.x maintenance lines.</li><li>Targeted packages include Angular Material, CDK, and ARIA.</li><li>The release cycle focuses on bug fixes and accessibility support across UI libraries.</li></ul><h3>Why it matters</h3><p>Developers relying on Angular Material and CDK receive stability fixes and accessibility enhancements across current framework release branches.</p>",
-    "tags": [
-      "angular",
-      "material",
-      "release",
-      "angular components",
-      "angular material",
-      "accessibility",
-      "material design",
-      "aria",
-      "frontend",
-      "cdk"
-    ],
-    "sources": [
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.3",
-        "title": "Angular components 22.4.0-next.3",
-        "publishedAt": "2026-12-16T08:37:28.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.4",
-        "title": "Angular components 22.3.4",
-        "publishedAt": "2026-12-16T08:31:29.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.2",
-        "title": "Angular components 22.4.0-next.2",
-        "publishedAt": "2026-12-10T12:32:14.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.3",
-        "title": "Angular components 22.3.3",
-        "publishedAt": "2026-12-10T12:27:59.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.1",
-        "title": "Angular components 22.4.0-next.1",
-        "publishedAt": "2026-12-02T09:55:55.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.2",
-        "title": "Angular components 22.3.2",
-        "publishedAt": "2026-12-02T09:48:13.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.1",
-        "title": "Angular components v22.3.1",
-        "publishedAt": "2026-11-25T13:18:24.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.0",
-        "title": "Angular components 22.4.0-next.0",
-        "publishedAt": "2026-11-18T09:39:45.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0",
-        "title": "Angular components 22.3.0",
-        "publishedAt": "2026-11-18T09:35:47.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-rc.0",
-        "title": "Angular components 22.3.0-rc.0",
-        "publishedAt": "2026-11-11T11:19:52.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.7",
-        "title": "Angular components 22.2.7",
-        "publishedAt": "2026-11-11T11:16:03.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.5",
-        "title": "Angular components 22.3.0-next.5",
-        "publishedAt": "2026-11-04T12:23:08.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.6",
-        "title": "Angular components 22.2.6",
-        "publishedAt": "2026-11-04T11:58:40.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.4",
-        "title": "Angular components 22.3.0-next.4",
-        "publishedAt": "2026-10-28T17:44:49.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.5",
-        "title": "Angular components 22.2.5",
-        "publishedAt": "2026-10-28T17:38:26.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.3",
-        "title": "Angular components 22.3.0-next.3",
-        "publishedAt": "2026-10-21T10:01:13.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.4",
-        "title": "Angular components 22.2.4",
-        "publishedAt": "2026-10-21T09:49:03.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.2",
-        "title": "Angular components 22.3.0-next.2",
-        "publishedAt": "2026-10-14T15:24:48.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.3",
-        "title": "Angular components 22.2.3",
-        "publishedAt": "2026-10-14T15:07:56.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.1",
-        "title": "Angular components 22.3.0-next.1",
-        "publishedAt": "2026-10-07T16:24:46.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.2",
-        "title": "Angular components 22.2.2",
-        "publishedAt": "2026-10-07T14:59:58.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.3.0-next.0",
-        "title": "Angular components 22.3.0-next.0",
-        "publishedAt": "2026-09-30T08:15:20.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.1",
-        "title": "Angular components 22.2.1",
-        "publishedAt": "2026-09-30T08:07:47.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.2.0",
-        "title": "Angular components 22.2.0",
-        "publishedAt": "2026-09-23T12:12:09.000Z"
-      },
-      {
-        "sourceId": "3c1512ebc31b",
-        "siteName": "Angular components releases",
-        "url": "https://github.com/angular/components/releases/tag/v22.1.8",
-        "title": "Angular components 22.1.8",
-        "publishedAt": "2026-09-23T12:03:55.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-12-17T09:30:46.280Z",
-    "publishedAt": "2026-12-16T08:37:28.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
   {
     "id": "2eedb5ab-3390-4f70-ac6a-cbe913399945",
@@ -4748,15 +4810,19 @@
     "id": "3ed6b176-b980-4f53-929a-c5fbc40489d2",
     "slug": "get-ready-for-net-conf-2026",
     "title": "Get Ready for .NET Conf 2026!",
-    "tldr": ".NET Conf 2026 takes place virtually from November 10 to 13, featuring the official release of .NET 11. The schedule includes two days of Microsoft-led presentations followed by two community-organized days.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>The conference officially launches .NET 11 starting with a keynote on November 10.</li><li>Microsoft product sessions highlight developments in C#, ASP.NET Core, Blazor, .NET MAUI, Aspire, and the .NET AI stack.</li><li>Visual Studio tooling, debugging enhancements, agentic UI workflows, and the MCP C# SDK are showcased on day two.</li><li>Community Days run November 12-13, organized by a community team in coordination with the .NET Foundation board.</li></ul><h3>Why it matters</h3><p>The event marks the launch of .NET 11 and provides technical roadmaps, architecture patterns, and AI integration best practices across the .NET ecosystem.</p>",
+    "tldr": ".NET Conf 2026 is a free four-day virtual event scheduled for November 10 to 13 to mark the launch of .NET 11. The agenda splits into two days of Microsoft product team sessions and two community-managed days.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>The conference covers four virtual days from November 10 to November 13.</li><li>The first two days feature Microsoft teams presenting updates on .NET 11, C#, ASP.NET Core, Blazor, and .NET MAUI.</li><li>The final two days are community-run Community Days organized by a team alongside the .NET Foundation.</li><li>Community days feature remote presentations broadcast across multiple time zones.</li></ul><h3>Why it matters</h3><p>The conference serves as the launch platform for .NET 11 and provides technical sessions directly from framework maintainers and the developer community.</p>",
     "tags": [
       "dotnet",
       "csharp",
       ".net 11",
       "conferences",
       "c#",
-      "visual studio"
+      "visual studio",
+      ".net",
+      ".net conf",
+      "developer events",
+      "microsoft"
     ],
     "sources": [
       {
@@ -4765,6 +4831,20 @@
         "url": "https://devblogs.microsoft.com/dotnet/get-ready-for-dotnet-conf-2026/",
         "title": "Get Ready for .NET Conf 2026!",
         "publishedAt": "2026-11-03T17:30:00.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/share-your-dotnet-story/",
+        "title": "Share your .NET story with the community",
+        "publishedAt": "2026-09-14T17:05:00.000Z"
+      },
+      {
+        "sourceId": "131ee1c49b6b",
+        "siteName": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/dotnet-conf-2026-community-days-call-for-presenters/",
+        "title": ".NET Conf 2026 Community Days Call for Presenters Is Open",
+        "publishedAt": "2026-09-08T20:30:00.000Z"
       }
     ],
     "relevance": 5,
@@ -4772,7 +4852,7 @@
     "origin": "auto",
     "aiPending": false,
     "createdAt": "2026-11-04T10:43:37.447Z",
-    "updatedAt": "2026-11-08T10:04:39.315Z",
+    "updatedAt": "2026-12-24T10:00:30.515Z",
     "publishedAt": "2026-11-03T17:30:00.000Z",
     "runId": "0db164d7-0e17-47da-becd-9b7e98ea55a1"
   },
@@ -11209,11 +11289,15 @@
     "id": "0a205ded-60ef-47c5-b415-821ca492e0df",
     "slug": "build-your-own-ai-agent-harness-in-c-the-mafclaw-live-series",
     "title": "Build Your Own AI Agent Harness in C#, the MafClaw Live Series",
-    "tldr": "I am building a complete C# agent live, from a single call around an IChatClient to a production-ready, observable, governed agent, using the Microsoft Agent Framework harness in a 4-part Microsoft Reactor series. The post Build Your Own AI Agent Harness in C#, the MafClaw Live Series appeared firs…",
-    "bodyHtml": "<p><strong>.NET Blog:</strong> I am building a complete C# agent live, from a single call around an IChatClient to a production-ready, observable, governed agent, using the Microsoft Agent Framework harness in a 4-part Microsoft Reactor series. The post Build Your Own AI Agent Harness in C#, the MafClaw Live Series appeared first on .NET Blog.</p>",
+    "tldr": "A four-part live streaming series demonstrates building an AI agent in C# using the Microsoft Agent Framework harness. The series covers evolving a basic chat client into an observable, governed agent.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Demonstrates wrapping an IChatClient with the Microsoft Agent Framework harness to manage orchestration loops.</li><li>The harness provides automated function invocation, durable memory, planning with todo lists, approvals, and OpenTelemetry tracing.</li><li>Tool schemas are automatically generated directly from C# method signatures and descriptions.</li><li>Uses a personal finance education scenario across four stages to explore tool execution, durable storage, shell execution, and governance.</li></ul><h3>Why it matters</h3><p>The Agent Framework harness abstracts complex orchestration loops, allowing developers to implement governed AI agent features with standard C# code.</p>",
     "tags": [
       "dotnet",
-      "csharp"
+      "csharp",
+      "ai",
+      "c#",
+      ".net",
+      "microsoft agent framework"
     ],
     "sources": [
       {
@@ -11227,9 +11311,9 @@
     "relevance": 5,
     "status": "published",
     "origin": "auto",
-    "aiPending": true,
+    "aiPending": false,
     "createdAt": "2026-12-23T09:45:18.933Z",
-    "updatedAt": "2026-12-23T09:45:18.933Z",
+    "updatedAt": "2026-12-24T10:00:30.515Z",
     "publishedAt": "2026-09-16T21:00:00.000Z",
     "runId": "4407c9da-bb5e-438f-ab63-186831490f7e"
   },
@@ -12715,115 +12799,6 @@
     "createdAt": "2026-10-24T17:34:52.694Z",
     "updatedAt": "2026-10-24T17:34:52.694Z",
     "publishedAt": "2026-08-26T16:00:47.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "148d5552-732c-4a1b-9ba2-cc531119cbad",
-    "slug": "share-your-net-story-with-the-community",
-    "title": "Share your .NET story with the community",
-    "tldr": ".NET Conf 2026 is scheduled for November 10-12 to launch .NET 11, featuring community-run Community Days and previewing new language and runtime capabilities.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>.NET Conf 2026 will take place virtually from November 10-12, featuring the release of .NET 11.</li><li>The final two days will be entirely community-led, including talk selection, production, and hosting.</li><li>.NET 11 previews include C# 15 union types, CoreCLR migration for .NET MAUI on mobile and desktop, and default OpenAPI 3.2 support.</li><li>Version 2.0 of the official MCP C# SDK has been released with a stateless-by-default protocol for scaling AI tools.</li></ul><h3>Why it matters</h3><p>The upcoming release of .NET 11 and the expansion of community-driven event production highlight continued evolution and open collaboration within the .NET ecosystem.</p>",
-    "tags": [
-      ".net",
-      "dotnet-conf",
-      "community",
-      "c#",
-      "conferences",
-      "releases"
-    ],
-    "sources": [
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/share-your-dotnet-story/",
-        "title": "Share your .NET story with the community",
-        "publishedAt": "2026-09-14T17:05:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/dotnet-conf-2026-community-days-call-for-presenters/",
-        "title": ".NET Conf 2026 Community Days Call for Presenters Is Open",
-        "publishedAt": "2026-09-08T20:30:00.000Z"
-      },
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/dotnet-conf-2026/",
-        "title": ".NET Conf 2026 – Save the Date",
-        "publishedAt": "2026-08-25T16:28:27.000Z"
-      }
-    ],
-    "relevance": 3,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-25T16:28:27.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "87f8efe1-88f0-4c0a-8c9a-e60922e3e227",
-    "slug": "visual-studio-august-update-work-smarter-across-models-and-branches",
-    "title": "Visual Studio August Update – Work Smarter Across Models and Branches",
-    "tldr": "The Visual Studio August Update introduces thinking effort controls for Copilot models, organization-wide custom agents, and full Git worktree and submodule integration. The release also improves in-editor Copilot usage tracking.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Copilot model thinking effort can now be adjusted to Low, Medium, or High via the model picker to balance reasoning depth, latency, and token consumption.</li><li>GitHub organization and enterprise owners can publish custom agents centrally, which Visual Studio discovers and exposes automatically in eligible repositories.</li><li>In-editor Copilot usage details and threshold notifications can be viewed directly from the prompt box context window.</li><li>Native Git worktree support enables developers to check out and work on multiple branches simultaneously in isolated directories.</li><li>Git submodules receive dedicated UI in the Git Repository window with automated discovery, remaining read-only until multi-repository activation is enabled.</li></ul><h3>Why it matters</h3><p>This update reduces context switching by integrating branch parallelization directly into the IDE while giving organizations unified control over Copilot agent configurations and token usage.</p>",
-    "tags": [
-      "visualstudio",
-      "dotnet",
-      "visual studio",
-      "git",
-      "github copilot",
-      "developer tools"
-    ],
-    "sources": [
-      {
-        "sourceId": "73520d89a9de",
-        "siteName": "Visual Studio Blog",
-        "url": "https://devblogs.microsoft.com/visualstudio/visual-studio-august-update-work-smarter-across-models-and-branches/",
-        "title": "Visual Studio August Update – Work Smarter Across Models and Branches",
-        "publishedAt": "2026-08-25T16:00:00.000Z"
-      }
-    ],
-    "relevance": 5,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-29T09:43:28.322Z",
-    "updatedAt": "2026-10-29T09:43:28.322Z",
-    "publishedAt": "2026-08-25T16:00:00.000Z",
-    "runId": "e2a5e3a6-e0ca-4a84-80fb-3d8241100aac"
-  },
-  {
-    "id": "4d4b43cb-ecfc-4053-9de0-ac8b257d360c",
-    "slug": "finding-the-total-number-of-processors-on-a-machine-with-net",
-    "title": "Finding the total number of processors on a machine with .NET",
-    "tldr": "Because modern .NET APIs return process-specific rather than host-wide CPU counts, developers must rely on native platform P/Invokes and file parsing to find total machine processors.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Environment.ProcessorCount in modern .NET returns processors available to the process rather than the host machine.</li><li>Resource monitoring NuGet packages do not expose the total number of host processors.</li><li>Windows requires a P/Invoke call to GetActiveProcessorCount() to retrieve total host CPUs.</li><li>macOS uses sysctlbyname and Linux reads from /sys/devices/system/cpu/online to obtain processor data.</li></ul><h3>Why it matters</h3><p>Recognizing the behavior of process affinity and container boundaries in modern .NET helps developers choose the correct low-level approach when hardware-level CPU counts are strictly required.</p>",
-    "tags": [
-      "dotnet",
-      "performance",
-      ".net",
-      "os",
-      "interop"
-    ],
-    "sources": [
-      {
-        "sourceId": "145884eb4af6",
-        "siteName": "Andrew Lock – .NET Escapades",
-        "url": "https://andrewlock.net/finding-the-total-number-of-processors-on-a-machine-with-dotnet/",
-        "title": "Finding the total number of processors on a machine with .NET",
-        "publishedAt": "2026-08-25T10:00:00.000Z"
-      }
-    ],
-    "relevance": 5,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-25T10:00:00.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
