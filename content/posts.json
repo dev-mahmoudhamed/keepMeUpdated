@@ -1,5 +1,39 @@
 [
   {
+    "id": "8fab5b76-09ac-4fac-8962-47ac53abefa7",
+    "slug": "microsoft-ships-winapp-cli-0-9-with-devtools-and-hot-reload-for-microsoft-ui-rea",
+    "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+    "tldr": "Microsoft has released WinApp CLI 0.9.0 in public preview, introducing experimental DevTools, Hot Reload, and profiling support for Microsoft.UI.Reactor. The release also adds a documentation search command, audio capture for UI recordings, and packaging enhancements.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Introduces experimental DevTools, Hot Reload via winapp run --watch, and render profiling for Microsoft.UI.Reactor 0.1.0-preview.17+ on .NET 8 or later.</li><li>Adds the winapp ask command to perform plain-text searches across local WinUI samples and Microsoft Learn.</li><li>Enhances winapp ui record with AAC audio capture and default 400-pixel padding to prevent flyout clipping.</li><li>Improves packaging and performance tools, including single-run MSIX version overrides, certificate generation controls, and non-admin profiling for AppContainer apps.</li><li>Fixes bugs related to Windows 10 DevTools attach, MSIX registration, and UI Automation, while removing a vulnerable System.Text.Json dependency.</li></ul><h3>Why it matters</h3><p>The release expands developer tooling for Windows app development by bringing live-state inspection, hot reloading, and profiling directly to Microsoft.UI.Reactor workflows. It also streamlines CI packaging and automated UI testing with enhanced recording and non-administrator performance analysis.</p>",
+    "tags": [
+      "windows",
+      "dotnet",
+      "cli",
+      "winui",
+      "winapp cli",
+      "microsoft",
+      ".net",
+      "microsoft.ui.reactor"
+    ],
+    "sources": [
+      {
+        "sourceId": "655eccbecb12",
+        "siteName": "InfoQ .NET",
+        "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=.NET",
+        "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+        "publishedAt": "2026-12-24T09:46:00.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-25T10:06:56.614Z",
+    "updatedAt": "2026-12-25T10:06:56.614Z",
+    "publishedAt": "2026-12-24T09:46:00.000Z",
+    "runId": "3226538b-b430-4059-8437-94eefa44148a"
+  },
+  {
     "id": "cf07c512-b452-4ae2-97d9-b0065ec65f45",
     "slug": "typescript-7-1-ships-with-the-api-that-7-0-left-out",
     "title": "TypeScript 7.1 Ships With the API That 7.0 Left Out",
@@ -12653,152 +12687,6 @@
     "createdAt": "2026-10-24T17:34:52.694Z",
     "updatedAt": "2026-10-24T17:34:52.694Z",
     "publishedAt": "2026-08-27T14:00:09.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "089a0412-2e17-4951-8efd-63f5cfdae2ea",
-    "slug": "angular-addicts-52-angular-addicts-52-angular-22-1-copilotkit-mcp-apps-signal-fo",
-    "title": "Angular Addicts #52: Angular Addicts #52: Angular 22.1, CopilotKit, MCP Apps, Signal Form Validators & more",
-    "tldr": "The 52nd issue of the Angular Addicts newsletter rounds up the ecosystem's recent updates, including Angular 22.1 and Nx 23.1. It also highlights new tools like CopilotKit support for Angular alongside guides for agent workflows and signal form validators.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Covers framework updates including the release of Angular 22.1 and Nx 23.1 with TypeScript 6 support and per-run performance reports.</li><li>Highlights CopilotKit support for Angular to enable agent integration and MCP apps with interactive chat interfaces.</li><li>Shares developer guides on bundle size optimization, multi-language validation, and async HTTP validators for Signal Forms.</li></ul><h3>Why it matters</h3><p>It consolidates key advancements in the Angular ecosystem, focusing on AI agent integration, modern tooling upgrades, and signal-based patterns.</p>",
-    "tags": [
-      "angular",
-      "community",
-      "nx",
-      "copilotkit",
-      "signals",
-      "newsletter",
-      "typescript",
-      "ai"
-    ],
-    "sources": [
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/angular-addicts-52-angular-addicts-52-angular-22-1-copilotkit-mcp-apps/",
-        "title": "Angular Addicts #52: Angular Addicts #52: Angular 22.1, CopilotKit, MCP Apps, Signal Form Validators & more",
-        "publishedAt": "2026-08-27T00:00:00.000Z"
-      },
-      {
-        "sourceId": "62354c88c0e2",
-        "siteName": "Angular Addicts",
-        "url": "https://www.angularaddicts.com/p/angular-addicts-52-copilot-kit-mcp-apps",
-        "title": "Angular Addicts #52: Angular Addicts #52: Angular 22.1, CopilotKit, MCP Apps, Signal Form Validators & more",
-        "publishedAt": "2026-08-27T07:39:52.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-26T08:44:24.936Z",
-    "updatedAt": "2026-11-14T10:00:45.539Z",
-    "publishedAt": "2026-08-27T00:00:00.000Z",
-    "runId": "70dc8a98-8b0e-4a27-9dda-5a0b2560802b"
-  },
-  {
-    "id": "e8b1a445-de46-443c-9aff-979766887765",
-    "slug": "microsoft-formalizes-vs-code-agent-host-as-open-architecture-for-persistent-ai-s",
-    "title": "Microsoft Formalizes VS Code Agent Host as Open Architecture for Persistent AI Sessions",
-    "tldr": "Microsoft is detailing the architecture behind persistent agent sessions in VS Code and opening its Agent Host Protocol to third-party clients.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Microsoft is documenting the underlying architecture for persistent agent sessions.</li><li>The Agent Host Protocol is being opened up for third-party client integrations.</li></ul><h3>Why it matters</h3><p>Opening the Agent Host Protocol allows third-party clients to interact with persistent AI agent sessions, fostering a more extensible ecosystem.</p>",
-    "tags": [
-      "vscode",
-      "ai",
-      "architecture",
-      "vs code",
-      "ai agents"
-    ],
-    "sources": [
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/08/26/microsoft-formalizes-vs-code-agent-host-as-open-architecture-for-persistent-ai-sessions.aspx",
-        "title": "Microsoft Formalizes VS Code Agent Host as Open Architecture for Persistent AI Sessions",
-        "publishedAt": "2026-08-26T18:30:00.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-26T18:30:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "dc2714e4-26b6-4614-8ea1-dd782af4e5ce",
-    "slug": "the-best-api-integration-platforms-for-saas-apps-and-agents-in-2026",
-    "title": "The best API integration platforms for SaaS apps and agents in 2026",
-    "tldr": "A technical assessment compares six embedded integration platforms for SaaS applications, evaluating SDK fit, integration depth, and backend control for TypeScript and Angular stacks.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Nango is recommended for teams requiring full code control, custom integration logic, and access to over 900 pre-built APIs.</li><li>Merge offers unified APIs best suited for standard, fixed data models over provider-specific customizations.</li><li>Paragon and Prismatic provide visual and low-code workflow builders, while Apideck focuses on unified categories and Pipedream Connect targets rapid prototyping.</li></ul><h3>Why it matters</h3><p>Deploying embedded integration infrastructure prevents engineering teams from spending critical roadmap time on auth flows, rate limiting, and webhook plumbing across individual third-party enterprise tools.</p>",
-    "tags": [
-      "api",
-      "angular",
-      "saas",
-      "agents",
-      "apis",
-      "integration",
-      "typescript",
-      "integrations"
-    ],
-    "sources": [
-      {
-        "sourceId": "cc5b5afd9ba7",
-        "siteName": "Angular Space",
-        "url": "https://www.angularspace.com/best-api-integration-platforms-for-saas-and-agents/",
-        "title": "The best API integration platforms for SaaS apps and agents in 2026",
-        "publishedAt": "2026-08-26T17:40:00.000Z"
-      },
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/the-best-api-integration-platforms-for-saas-apps-and-agents-in-2026/",
-        "title": "The best API integration platforms for SaaS apps and agents in 2026",
-        "publishedAt": "2026-08-26T00:00:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-27T08:50:24.755Z",
-    "publishedAt": "2026-08-26T17:40:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "f949ecaf-19ee-44dd-b2c8-afc1701ce84b",
-    "slug": "the-visual-studio-debugger-agentic-workflow-gets-a-test-driven-upgrade",
-    "title": "The Visual Studio Debugger Agentic Workflow Gets a Test-Driven Upgrade",
-    "tldr": "The Visual Studio Debugger Agent now includes a Test-Driven Investigation workflow to automatically create or identify failing tests for hard-to-reproduce bugs.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>The Debugger Agent can automatically generate or find focused tests to capture intermittent or hard-to-reproduce bugs.</li><li>It uses the failing test to step through breakpoints, evaluate runtime state, and test potential causes.</li><li>After a fix is approved, the agent reruns the test to validate the resolution and check for regressions.</li><li>Developers retain full control to review tests, steer investigations, and approve final changes.</li></ul><h3>Why it matters</h3><p>Automating test-driven investigation bridges the gap between vague bug reports and verified fixes, reducing the manual effort required to diagnose elusive runtime errors.</p>",
-    "tags": [
-      "visual-studio",
-      "debugger",
-      "ai-agents",
-      "testing",
-      "visual studio",
-      "debugging",
-      "ai agents"
-    ],
-    "sources": [
-      {
-        "sourceId": "73520d89a9de",
-        "siteName": "Visual Studio Blog",
-        "url": "https://devblogs.microsoft.com/visualstudio/the-visual-studio-debugger-agentic-workflow-gets-a-test-driven-upgrade/",
-        "title": "The Visual Studio Debugger Agentic Workflow Gets a Test-Driven Upgrade",
-        "publishedAt": "2026-08-26T16:00:47.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-26T16:00:47.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
