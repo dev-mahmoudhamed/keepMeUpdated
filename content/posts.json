@@ -1,5 +1,38 @@
 [
   {
+    "id": "4f4b5bcc-38c6-422a-8b9d-45d24b53d667",
+    "slug": "what-software-engineers-should-learn-in-2027",
+    "title": "What Software Engineers Should Learn in 2027",
+    "tldr": "Software engineering workflows are shifting toward delegating code generation entirely to AI agents while engineers focus on system design and validation. Automated tests and architectural patterns serve as the primary guardrails to verify agent-generated code across multiple language implementations.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Developers are transitioning from manually writing code to directing AI agents through system specifications, business rules, and pre-existing code repositories.</li><li>Design patterns remain critical for structuring agent outputs, and automated testing serves as the definitive source of truth to ensure correctness and handle issues like concurrency and idempotency.</li><li>Engineers can use AI agents to generate functioning applications in languages they do not know, such as Rust, while relying on familiar language implementations (like .NET) to establish baseline conformance tests and benchmarks.</li><li>Tooling is emerging to address agent overhead, such as utility applications built to clean up leftover git worktrees, dev servers, and Docker containers.</li></ul><h3>Why it matters</h3><p>As AI agents handle routine coding, developer responsibilities shift from syntax familiarity to high-level architecture, verification, and automated testing. This enables faster prototyping across multiple languages but places higher reliance on robust testing frameworks to catch edge cases.</p>",
+    "tags": [
+      "career",
+      "ai",
+      "ai coding agents",
+      "software architecture",
+      "automated testing",
+      ".net",
+      "rust"
+    ],
+    "sources": [
+      {
+        "sourceId": "3958049ea454",
+        "siteName": "Milan Jovanović",
+        "url": "https://milanjovanovic.tech/blog/what-software-engineers-should-learn-in-2027",
+        "title": "What Software Engineers Should Learn in 2027",
+        "publishedAt": "2026-12-26T00:00:00.000Z"
+      }
+    ],
+    "relevance": 4,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-26T09:38:50.592Z",
+    "updatedAt": "2026-12-26T09:38:50.592Z",
+    "publishedAt": "2026-12-26T00:00:00.000Z",
+    "runId": "57ea67b7-da0a-4d68-be6f-0eb05ed4d1a0"
+  },
+  {
     "id": "8fab5b76-09ac-4fac-8962-47ac53abefa7",
     "slug": "microsoft-ships-winapp-cli-0-9-with-devtools-and-hot-reload-for-microsoft-ui-rea",
     "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
@@ -9457,6 +9490,38 @@
     "runId": "70dc8a98-8b0e-4a27-9dda-5a0b2560802b"
   },
   {
+    "id": "944b8990-69d4-4d2b-9376-07a2105366d9",
+    "slug": "new-tools-new-workflows-and-the-value-of-the-visual-studio-subscription-what-we",
+    "title": "New tools, new workflows and the value of the Visual Studio Subscription: What we learned at VSLive! San Diego",
+    "tldr": "Observations from VSLive! San Diego show experienced developers adopting multi-tool AI workflows while pairing AI code generation with traditional hands-on learning. The shift increases development speed while refocusing engineering time on validating code quality, architecture, and security.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Experienced developers are combining multiple AI tools rather than relying on a single solution, integrating them alongside existing developer environments.</li><li>AI is frequently used early in workflows for research, troubleshooting, and exploring solutions, though developers still rely heavily on documentation, samples, and direct experimentation.</li><li>Faster code generation has shifted developer workloads toward reviewing and validating code for security, maintainability, and architectural fit.</li><li>Developers identify time constraints and the rapid pace of change as the primary barriers to acquiring new technical skills.</li></ul><h3>Why it matters</h3><p>Accelerated AI code generation changes the daily responsibilities of software engineers from writing code to evaluating generated outputs. Teams must invest more effort into architecture reviews, security validation, and continuous learning to manage increased code volumes.</p>",
+    "tags": [
+      "visual studio",
+      "events",
+      "dotnet",
+      "ai tools",
+      "developer workflow",
+      "software development"
+    ],
+    "sources": [
+      {
+        "sourceId": "73520d89a9de",
+        "siteName": "Visual Studio Blog",
+        "url": "https://devblogs.microsoft.com/visualstudio/new-tools-new-workflows-and-the-value-of-the-visual-studio-subscription-what-we-learned-at-vslive-san-diego/",
+        "title": "New tools, new workflows and the value of the Visual Studio Subscription: What we learned at VSLive! San Diego",
+        "publishedAt": "2026-10-14T14:00:25.000Z"
+      }
+    ],
+    "relevance": 3,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-26T09:38:50.592Z",
+    "updatedAt": "2026-12-26T09:38:50.592Z",
+    "publishedAt": "2026-10-14T14:00:25.000Z",
+    "runId": "57ea67b7-da0a-4d68-be6f-0eb05ed4d1a0"
+  },
+  {
     "id": "bb84386d-cd89-4a20-a86d-d623b5886026",
     "slug": "net-10-0-13-released-across-runtime-asp-net-core-and-ef-core",
     "title": ".NET 10.0.13 Released Across Runtime, ASP.NET Core, and EF Core",
@@ -12583,110 +12648,6 @@
     "createdAt": "2026-10-24T17:34:52.694Z",
     "updatedAt": "2026-10-27T08:50:24.755Z",
     "publishedAt": "2026-08-28T11:01:01.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "bc7f731a-e669-4043-a6b8-7de9102dda6a",
-    "slug": "how-uno-platform-uses-net-mcp-and-ai-to-build-high-quality-apps",
-    "title": "How Uno Platform uses .NET, MCP, and AI to build high quality apps",
-    "tldr": "Uno Platform built two Model Context Protocol (MCP) servers in C#—one for documentation grounding and one for controlling a running app—to improve AI-assisted cross-platform .NET development.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>The stateless public docs server provides versioned framework documentation and agent rules via HTTP.</li><li>The stateful app server runs locally as a .NET tool via stdio to interact with the Uno DevServer.</li><li>The app server allows AI agents to start apps, capture screenshots, inspect the XML visual tree, and trigger UI automation actions.</li><li>Combining documentation lookup with runtime visual verification closes the gap between generating compiling code and functional UI correctness.</li></ul><h3>Why it matters</h3><p>Giving AI agents both documentation context and live application inspection tools enables them to accurately build and verify cross-platform apps.</p>",
-    "tags": [
-      ".net",
-      "uno-platform",
-      "mcp",
-      "ai",
-      "uno platform",
-      "agents"
-    ],
-    "sources": [
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/how-uno-platform-uses-dotnet-mcp-ai-to-build-high-quality-apps/",
-        "title": "How Uno Platform uses .NET, MCP, and AI to build high quality apps",
-        "publishedAt": "2026-08-27T17:00:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-27T17:00:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "72664fc1-a9ec-4a26-9c56-620d31f6cf1f",
-    "slug": "vs-code-tries-rubber-duck-for-ai-second-opinions",
-    "title": "VS Code Tries Rubber Duck for AI Second Opinions",
-    "tldr": "VS Code 1.135 integrates GitHub Copilot's cross-model critic into Agent Host sessions alongside external session continuation and enhanced token reporting.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Brings GitHub Copilot's cross-model critic into Agent Host sessions for AI second opinions.</li><li>Supports external session continuation for ongoing workflows.</li><li>Includes refinements to the Agents window.</li><li>Provides more detailed token-usage reporting.</li></ul><h3>Why it matters</h3><p>Cross-model validation improves the accuracy and reliability of AI agent interactions inside the development environment.</p>",
-    "tags": [
-      "vscode",
-      "copilot",
-      "ai",
-      "vs code",
-      "github copilot",
-      "development tools"
-    ],
-    "sources": [
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/08/27/vs-code-tries-rubber-duck-for-ai-second-opinions.aspx",
-        "title": "VS Code Tries Rubber Duck for AI Second Opinions",
-        "publishedAt": "2026-08-27T15:55:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-27T15:55:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "d3f213e5-1b72-484e-98a3-0431c9d718d8",
-    "slug": "new-tools-new-workflows-and-the-value-of-the-visual-studio-subscription-what-we",
-    "title": "New Tools, New Workflows and the Value of the Visual Studio Subscription: What We Learned at VSLive! San Diego",
-    "tldr": "Recent developer conferences highlight the integration of AI tools alongside traditional workflows, emphasizing that AI is increasingly used for research, planning, and debugging. Experts stress that AI adoption must be balanced with foundational software development practices and .NET modernization.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Developers are expanding their toolkits by combining traditional development environments with AI experiences like GitHub Copilot.</li><li>AI is commonly used as an early step for researching unfamiliar topics, understanding existing code, and troubleshooting.</li><li>Events like VSLive! emphasize that speed, stability, debugging, and usability remain critical alongside AI innovation.</li><li>.NET application modernization continues actively alongside the adoption of AI-assisted development.</li></ul><h3>Why it matters</h3><p>Understanding how developers blend modern AI tools with traditional workflows helps teams design more effective and practical development environments without sacrificing core engineering fundamentals.</p>",
-    "tags": [
-      "visual-studio",
-      "conference",
-      "vslive",
-      "ai",
-      "visual studio",
-      ".net",
-      "developer tools"
-    ],
-    "sources": [
-      {
-        "sourceId": "73520d89a9de",
-        "siteName": "Visual Studio Blog",
-        "url": "https://devblogs.microsoft.com/visualstudio/new-tools-new-workflows-and-the-value-of-the-visual-studio-subscription-what-we-learned-at-vslive-san-diego/",
-        "title": "New Tools, New Workflows and the Value of the Visual Studio Subscription: What We Learned at VSLive! San Diego",
-        "publishedAt": "2026-10-14T14:00:25.000Z"
-      },
-      {
-        "sourceId": "73520d89a9de",
-        "siteName": "Visual Studio Blog",
-        "url": "https://devblogs.microsoft.com/visualstudio/vslive-hq-content-sandiego-and-orlando-mentions/",
-        "title": "VSLive! @ Microsoft HQ: Developer Takeaways and Must-Watch Sessions",
-        "publishedAt": "2026-08-27T14:00:09.000Z"
-      }
-    ],
-    "relevance": 2,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-08-27T14:00:09.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
