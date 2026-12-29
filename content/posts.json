@@ -1,5 +1,45 @@
 [
   {
+    "id": "c81028fa-41aa-4efa-b86c-4d0599854084",
+    "slug": "resharper-2026-updates",
+    "title": "ReSharper 2026 updates",
+    "tldr": "ReSharper 2026.3 adds support for Claude Agent and Codex alongside Junie, plus day-one compatibility with .NET 11 and C# 15. The release also improves code analysis, decompilation of runtime-async methods, and test runner support.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Claude Agent and Codex join Junie in the AI Assistant window via the Agent Client Protocol (ACP), capable of executing ReSharper refactorings like Rename.</li><li>AI capabilities require a JetBrains AI subscription (or free Junie Lite); personal subscriptions and BYOK are not supported in this release.</li><li>Full C# 15 support is provided, including union types, closed hierarchies, collection expression arguments, extension indexers, and memory safety previews.</li><li>The decompiler presents preview .NET 11 runtime-async methods as regular async methods, and the test runner adds support for xUnit v3 4.0 and NUnit 5.0.</li></ul><h3>Why it matters</h3><p>Visual Studio developers can now orchestrate multiple third-party AI agents that execute native refactoring commands directly in their IDE. It also ensures immediate readiness for latest C# 15 features and the .NET 11 release.</p>",
+    "tags": [
+      "dotnet",
+      "rider",
+      "resharper",
+      "visual studio",
+      ".net 11",
+      "c# 15",
+      "ai"
+    ],
+    "sources": [
+      {
+        "sourceId": "b2ecdce82e12",
+        "siteName": "JetBrains .NET Blog",
+        "url": "https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1/",
+        "title": "ReSharper 2026.3.2.1 Is Here!",
+        "publishedAt": "2026-12-28T11:06:33.000Z"
+      },
+      {
+        "sourceId": "b2ecdce82e12",
+        "siteName": "JetBrains .NET Blog",
+        "url": "https://blog.jetbrains.com/dotnet/2026/11/10/resharper-2026-3-release/",
+        "title": "ReSharper 2026.3: Claude Agent and Codex in Visual Studio, .NET 11 and C# 15 Support, and More",
+        "publishedAt": "2026-11-10T21:43:46.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": true,
+    "createdAt": "2026-11-11T10:37:44.751Z",
+    "updatedAt": "2026-12-29T10:41:39.894Z",
+    "publishedAt": "2026-12-28T11:06:33.000Z",
+    "runId": "e8db9072-5d3e-4c88-ba83-6f007ab6e491"
+  },
+  {
     "id": "4f4b5bcc-38c6-422a-8b9d-45d24b53d667",
     "slug": "what-software-engineers-should-learn-in-2027",
     "title": "What Software Engineers Should Learn in 2027",
@@ -3871,39 +3911,6 @@
     "updatedAt": "2026-11-11T10:37:44.751Z",
     "publishedAt": "2026-11-10T21:45:33.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "c81028fa-41aa-4efa-b86c-4d0599854084",
-    "slug": "resharper-2026-updates",
-    "title": "ReSharper 2026 updates",
-    "tldr": "ReSharper 2026.3 adds support for Claude Agent and Codex alongside Junie, plus day-one compatibility with .NET 11 and C# 15. The release also improves code analysis, decompilation of runtime-async methods, and test runner support.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Claude Agent and Codex join Junie in the AI Assistant window via the Agent Client Protocol (ACP), capable of executing ReSharper refactorings like Rename.</li><li>AI capabilities require a JetBrains AI subscription (or free Junie Lite); personal subscriptions and BYOK are not supported in this release.</li><li>Full C# 15 support is provided, including union types, closed hierarchies, collection expression arguments, extension indexers, and memory safety previews.</li><li>The decompiler presents preview .NET 11 runtime-async methods as regular async methods, and the test runner adds support for xUnit v3 4.0 and NUnit 5.0.</li></ul><h3>Why it matters</h3><p>Visual Studio developers can now orchestrate multiple third-party AI agents that execute native refactoring commands directly in their IDE. It also ensures immediate readiness for latest C# 15 features and the .NET 11 release.</p>",
-    "tags": [
-      "dotnet",
-      "rider",
-      "resharper",
-      "visual studio",
-      ".net 11",
-      "c# 15",
-      "ai"
-    ],
-    "sources": [
-      {
-        "sourceId": "b2ecdce82e12",
-        "siteName": "JetBrains .NET Blog",
-        "url": "https://blog.jetbrains.com/dotnet/2026/11/10/resharper-2026-3-release/",
-        "title": "ReSharper 2026.3: Claude Agent and Codex in Visual Studio, .NET 11 and C# 15 Support, and More",
-        "publishedAt": "2026-11-10T21:43:46.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-11-11T10:37:44.751Z",
-    "updatedAt": "2026-11-11T10:37:44.751Z",
-    "publishedAt": "2026-11-10T21:43:46.000Z",
-    "runId": "e8db9072-5d3e-4c88-ba83-6f007ab6e491"
   },
   {
     "id": "0aa4c82c-f290-4094-b7cf-bad4aca3dabc",
