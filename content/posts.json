@@ -1,147 +1,10 @@
 [
   {
-    "id": "c81028fa-41aa-4efa-b86c-4d0599854084",
-    "slug": "resharper-2026-updates",
-    "title": "ReSharper 2026 updates",
-    "tldr": "ReSharper 2026.3 adds support for Claude Agent and Codex alongside Junie, plus day-one compatibility with .NET 11 and C# 15. The release also improves code analysis, decompilation of runtime-async methods, and test runner support.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Claude Agent and Codex join Junie in the AI Assistant window via the Agent Client Protocol (ACP), capable of executing ReSharper refactorings like Rename.</li><li>AI capabilities require a JetBrains AI subscription (or free Junie Lite); personal subscriptions and BYOK are not supported in this release.</li><li>Full C# 15 support is provided, including union types, closed hierarchies, collection expression arguments, extension indexers, and memory safety previews.</li><li>The decompiler presents preview .NET 11 runtime-async methods as regular async methods, and the test runner adds support for xUnit v3 4.0 and NUnit 5.0.</li></ul><h3>Why it matters</h3><p>Visual Studio developers can now orchestrate multiple third-party AI agents that execute native refactoring commands directly in their IDE. It also ensures immediate readiness for latest C# 15 features and the .NET 11 release.</p>",
-    "tags": [
-      "dotnet",
-      "rider",
-      "resharper",
-      "visual studio",
-      ".net 11",
-      "c# 15",
-      "ai"
-    ],
-    "sources": [
-      {
-        "sourceId": "b2ecdce82e12",
-        "siteName": "JetBrains .NET Blog",
-        "url": "https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1/",
-        "title": "ReSharper 2026.3.2.1 Is Here!",
-        "publishedAt": "2026-12-28T11:06:33.000Z"
-      },
-      {
-        "sourceId": "b2ecdce82e12",
-        "siteName": "JetBrains .NET Blog",
-        "url": "https://blog.jetbrains.com/dotnet/2026/11/10/resharper-2026-3-release/",
-        "title": "ReSharper 2026.3: Claude Agent and Codex in Visual Studio, .NET 11 and C# 15 Support, and More",
-        "publishedAt": "2026-11-10T21:43:46.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": true,
-    "createdAt": "2026-11-11T10:37:44.751Z",
-    "updatedAt": "2026-12-29T10:41:39.894Z",
-    "publishedAt": "2026-12-28T11:06:33.000Z",
-    "runId": "e8db9072-5d3e-4c88-ba83-6f007ab6e491"
-  },
-  {
-    "id": "4f4b5bcc-38c6-422a-8b9d-45d24b53d667",
-    "slug": "what-software-engineers-should-learn-in-2027",
-    "title": "What Software Engineers Should Learn in 2027",
-    "tldr": "Software engineering workflows are shifting toward delegating code generation entirely to AI agents while engineers focus on system design and validation. Automated tests and architectural patterns serve as the primary guardrails to verify agent-generated code across multiple language implementations.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Developers are transitioning from manually writing code to directing AI agents through system specifications, business rules, and pre-existing code repositories.</li><li>Design patterns remain critical for structuring agent outputs, and automated testing serves as the definitive source of truth to ensure correctness and handle issues like concurrency and idempotency.</li><li>Engineers can use AI agents to generate functioning applications in languages they do not know, such as Rust, while relying on familiar language implementations (like .NET) to establish baseline conformance tests and benchmarks.</li><li>Tooling is emerging to address agent overhead, such as utility applications built to clean up leftover git worktrees, dev servers, and Docker containers.</li></ul><h3>Why it matters</h3><p>As AI agents handle routine coding, developer responsibilities shift from syntax familiarity to high-level architecture, verification, and automated testing. This enables faster prototyping across multiple languages but places higher reliance on robust testing frameworks to catch edge cases.</p>",
-    "tags": [
-      "career",
-      "ai",
-      "ai coding agents",
-      "software architecture",
-      "automated testing",
-      ".net",
-      "rust"
-    ],
-    "sources": [
-      {
-        "sourceId": "3958049ea454",
-        "siteName": "Milan Jovanović",
-        "url": "https://milanjovanovic.tech/blog/what-software-engineers-should-learn-in-2027",
-        "title": "What Software Engineers Should Learn in 2027",
-        "publishedAt": "2026-12-26T00:00:00.000Z"
-      }
-    ],
-    "relevance": 4,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-12-26T09:38:50.592Z",
-    "updatedAt": "2026-12-26T09:38:50.592Z",
-    "publishedAt": "2026-12-26T00:00:00.000Z",
-    "runId": "57ea67b7-da0a-4d68-be6f-0eb05ed4d1a0"
-  },
-  {
-    "id": "8fab5b76-09ac-4fac-8962-47ac53abefa7",
-    "slug": "microsoft-ships-winapp-cli-0-9-with-devtools-and-hot-reload-for-microsoft-ui-rea",
-    "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
-    "tldr": "Microsoft has released WinApp CLI 0.9.0 in public preview, introducing experimental DevTools, Hot Reload, and profiling support for Microsoft.UI.Reactor. The release also adds a documentation search command, audio capture for UI recordings, and packaging enhancements.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Introduces experimental DevTools, Hot Reload via winapp run --watch, and render profiling for Microsoft.UI.Reactor 0.1.0-preview.17+ on .NET 8 or later.</li><li>Adds the winapp ask command to perform plain-text searches across local WinUI samples and Microsoft Learn.</li><li>Enhances winapp ui record with AAC audio capture and default 400-pixel padding to prevent flyout clipping.</li><li>Improves packaging and performance tools, including single-run MSIX version overrides, certificate generation controls, and non-admin profiling for AppContainer apps.</li><li>Fixes bugs related to Windows 10 DevTools attach, MSIX registration, and UI Automation, while removing a vulnerable System.Text.Json dependency.</li></ul><h3>Why it matters</h3><p>The release expands developer tooling for Windows app development by bringing live-state inspection, hot reloading, and profiling directly to Microsoft.UI.Reactor workflows. It also streamlines CI packaging and automated UI testing with enhanced recording and non-administrator performance analysis.</p>",
-    "tags": [
-      "windows",
-      "dotnet",
-      "cli",
-      "winui",
-      "winapp cli",
-      "microsoft",
-      ".net",
-      "microsoft.ui.reactor"
-    ],
-    "sources": [
-      {
-        "sourceId": "655eccbecb12",
-        "siteName": "InfoQ .NET",
-        "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=.NET",
-        "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
-        "publishedAt": "2026-12-24T09:46:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-12-25T10:06:56.614Z",
-    "updatedAt": "2026-12-25T10:06:56.614Z",
-    "publishedAt": "2026-12-24T09:46:00.000Z",
-    "runId": "3226538b-b430-4059-8437-94eefa44148a"
-  },
-  {
-    "id": "cf07c512-b452-4ae2-97d9-b0065ec65f45",
-    "slug": "typescript-7-1-ships-with-the-api-that-7-0-left-out",
-    "title": "TypeScript 7.1 Ships With the API That 7.0 Left Out",
-    "tldr": "TypeScript 7.1 has shipped as a stable release, adding the API omitted in version 7.0. It also includes framework file code checking and performance improvements.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Adds the API that was excluded from the TypeScript 7.0 release.</li><li>Checks embedded code contained inside framework files.</li><li>Reports faster and leaner performance benchmarks compared to version 7.0.</li><li>Introduced no major features between the release candidate and the final release.</li></ul><h3>Why it matters</h3><p>Developers working with modern framework files gain embedded code validation alongside improved compiler speed and lower resource usage.</p>",
-    "tags": [
-      "typescript",
-      "javascript",
-      "tools",
-      "compilers"
-    ],
-    "sources": [
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/12/23/typescript-7-1-ships-with-the-api-that-7-0-left-out.aspx",
-        "title": "TypeScript 7.1 Ships With the API That 7.0 Left Out",
-        "publishedAt": "2026-12-23T21:46:00.000Z"
-      }
-    ],
-    "relevance": 8,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-12-24T10:00:30.515Z",
-    "updatedAt": "2026-12-24T10:00:30.515Z",
-    "publishedAt": "2026-12-23T21:46:00.000Z",
-    "runId": "c01d9ca7-7a0d-4891-b027-c831b641159b"
-  },
-  {
     "id": "963a84b1-dcef-4d28-bd49-8385fc4a6e1d",
     "slug": "angular-components-22-updates",
     "title": "Angular components 22 updates",
-    "tldr": "Angular Components released preview version 22.4.0-next.0 alongside maintenance releases across the 22.3.x and 22.2.x series. These updates apply to the Material, CDK, and ARIA libraries.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Version 22.4.0-next.0 was published as an upcoming preview.</li><li>Maintenance releases rolled out across the 22.3.x and 22.2.x version tracks.</li><li>The package updates target Angular Material, CDK, and ARIA components.</li></ul><h3>Why it matters</h3><p>The updates provide ongoing maintenance and upcoming feature previews for core Angular UI and accessibility packages.</p>",
+    "tldr": "Angular Components released preview versions alongside maintenance updates for existing lines. These releases target the Material, CDK, and ARIA libraries.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Preview releases were issued under the 22.4.0-next.x track.</li><li>Maintenance updates were deployed across the 22.3.x and 22.2.x series.</li><li>The updates apply to Angular Material, CDK, and ARIA component packages.</li></ul><h3>Why it matters</h3><p>The releases provide upcoming preview builds and maintenance fixes for developers building web applications with Angular's core UI component libraries.</p>",
     "tags": [
       "angular",
       "material",
@@ -155,6 +18,20 @@
       "cdk"
     ],
     "sources": [
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.4.0-next.5",
+        "title": "Angular components 22.4.0-next.5",
+        "publishedAt": "2026-12-30T08:09:43.000Z"
+      },
+      {
+        "sourceId": "3c1512ebc31b",
+        "siteName": "Angular components releases",
+        "url": "https://github.com/angular/components/releases/tag/v22.3.6",
+        "title": "Angular components 22.3.6",
+        "publishedAt": "2026-12-30T08:06:05.000Z"
+      },
       {
         "sourceId": "3c1512ebc31b",
         "siteName": "Angular components releases",
@@ -350,9 +227,148 @@
     "origin": "auto",
     "aiPending": false,
     "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-12-24T10:00:30.515Z",
-    "publishedAt": "2026-12-23T15:13:44.000Z",
+    "updatedAt": "2026-12-30T10:29:25.261Z",
+    "publishedAt": "2026-12-30T08:09:43.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
+  },
+  {
+    "id": "c81028fa-41aa-4efa-b86c-4d0599854084",
+    "slug": "resharper-2026-updates",
+    "title": "ReSharper 2026 updates",
+    "tldr": "JetBrains has updated ReSharper with stability improvements in version 2026.3.2.1 and expanded AI agent capabilities across 2026.3. The update addresses Visual Studio freezes, introduces custom API key support, and integrates coding agents.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>ReSharper 2026.3.2.1 fixes Visual Studio 2026 freezes tied to modal dialog shortcuts, tool window resizing, and closing crashes.</li><li>Version 2026.3.2.1 enables users to bring their own API keys for Claude, Codex, and Junie, with direct routing through Anthropic, OpenAI, LiteLLM, OpenRouter, or custom providers.</li><li>ReSharper 2026.3 brings Claude Agent and Codex into Visual Studio via the Agent Client Protocol alongside Junie, plus introduces a Search skill for agents.</li><li>The 2026.3 release adds support for .NET 11, C# 15, xUnit v3 4.0, and NUnit 5.0.</li><li>A free Junie Lite model tier is available for users signed into a JetBrains Account.</li></ul><h3>Why it matters</h3><p>These updates resolve critical Visual Studio stability issues while allowing developers to leverage multiple AI coding agents with flexible API key and gateway configurations directly within their IDE workflows.</p>",
+    "tags": [
+      "dotnet",
+      "rider",
+      "resharper",
+      "visual studio",
+      ".net 11",
+      "c# 15",
+      "ai",
+      "jetbrains",
+      ".net"
+    ],
+    "sources": [
+      {
+        "sourceId": "b2ecdce82e12",
+        "siteName": "JetBrains .NET Blog",
+        "url": "https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1/",
+        "title": "ReSharper 2026.3.2.1 Is Here!",
+        "publishedAt": "2026-12-28T11:06:33.000Z"
+      },
+      {
+        "sourceId": "b2ecdce82e12",
+        "siteName": "JetBrains .NET Blog",
+        "url": "https://blog.jetbrains.com/dotnet/2026/11/10/resharper-2026-3-release/",
+        "title": "ReSharper 2026.3: Claude Agent and Codex in Visual Studio, .NET 11 and C# 15 Support, and More",
+        "publishedAt": "2026-11-10T21:43:46.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-11-11T10:37:44.751Z",
+    "updatedAt": "2026-12-30T10:29:25.261Z",
+    "publishedAt": "2026-12-28T11:06:33.000Z",
+    "runId": "e8db9072-5d3e-4c88-ba83-6f007ab6e491"
+  },
+  {
+    "id": "4f4b5bcc-38c6-422a-8b9d-45d24b53d667",
+    "slug": "what-software-engineers-should-learn-in-2027",
+    "title": "What Software Engineers Should Learn in 2027",
+    "tldr": "Software engineering workflows are shifting toward delegating code generation entirely to AI agents while engineers focus on system design and validation. Automated tests and architectural patterns serve as the primary guardrails to verify agent-generated code across multiple language implementations.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Developers are transitioning from manually writing code to directing AI agents through system specifications, business rules, and pre-existing code repositories.</li><li>Design patterns remain critical for structuring agent outputs, and automated testing serves as the definitive source of truth to ensure correctness and handle issues like concurrency and idempotency.</li><li>Engineers can use AI agents to generate functioning applications in languages they do not know, such as Rust, while relying on familiar language implementations (like .NET) to establish baseline conformance tests and benchmarks.</li><li>Tooling is emerging to address agent overhead, such as utility applications built to clean up leftover git worktrees, dev servers, and Docker containers.</li></ul><h3>Why it matters</h3><p>As AI agents handle routine coding, developer responsibilities shift from syntax familiarity to high-level architecture, verification, and automated testing. This enables faster prototyping across multiple languages but places higher reliance on robust testing frameworks to catch edge cases.</p>",
+    "tags": [
+      "career",
+      "ai",
+      "ai coding agents",
+      "software architecture",
+      "automated testing",
+      ".net",
+      "rust"
+    ],
+    "sources": [
+      {
+        "sourceId": "3958049ea454",
+        "siteName": "Milan Jovanović",
+        "url": "https://milanjovanovic.tech/blog/what-software-engineers-should-learn-in-2027",
+        "title": "What Software Engineers Should Learn in 2027",
+        "publishedAt": "2026-12-26T00:00:00.000Z"
+      }
+    ],
+    "relevance": 4,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-26T09:38:50.592Z",
+    "updatedAt": "2026-12-26T09:38:50.592Z",
+    "publishedAt": "2026-12-26T00:00:00.000Z",
+    "runId": "57ea67b7-da0a-4d68-be6f-0eb05ed4d1a0"
+  },
+  {
+    "id": "8fab5b76-09ac-4fac-8962-47ac53abefa7",
+    "slug": "microsoft-ships-winapp-cli-0-9-with-devtools-and-hot-reload-for-microsoft-ui-rea",
+    "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+    "tldr": "Microsoft has released WinApp CLI 0.9.0 in public preview, introducing experimental DevTools, Hot Reload, and profiling support for Microsoft.UI.Reactor. The release also adds a documentation search command, audio capture for UI recordings, and packaging enhancements.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Introduces experimental DevTools, Hot Reload via winapp run --watch, and render profiling for Microsoft.UI.Reactor 0.1.0-preview.17+ on .NET 8 or later.</li><li>Adds the winapp ask command to perform plain-text searches across local WinUI samples and Microsoft Learn.</li><li>Enhances winapp ui record with AAC audio capture and default 400-pixel padding to prevent flyout clipping.</li><li>Improves packaging and performance tools, including single-run MSIX version overrides, certificate generation controls, and non-admin profiling for AppContainer apps.</li><li>Fixes bugs related to Windows 10 DevTools attach, MSIX registration, and UI Automation, while removing a vulnerable System.Text.Json dependency.</li></ul><h3>Why it matters</h3><p>The release expands developer tooling for Windows app development by bringing live-state inspection, hot reloading, and profiling directly to Microsoft.UI.Reactor workflows. It also streamlines CI packaging and automated UI testing with enhanced recording and non-administrator performance analysis.</p>",
+    "tags": [
+      "windows",
+      "dotnet",
+      "cli",
+      "winui",
+      "winapp cli",
+      "microsoft",
+      ".net",
+      "microsoft.ui.reactor"
+    ],
+    "sources": [
+      {
+        "sourceId": "655eccbecb12",
+        "siteName": "InfoQ .NET",
+        "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=.NET",
+        "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+        "publishedAt": "2026-12-24T09:46:00.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-25T10:06:56.614Z",
+    "updatedAt": "2026-12-25T10:06:56.614Z",
+    "publishedAt": "2026-12-24T09:46:00.000Z",
+    "runId": "3226538b-b430-4059-8437-94eefa44148a"
+  },
+  {
+    "id": "cf07c512-b452-4ae2-97d9-b0065ec65f45",
+    "slug": "typescript-7-1-ships-with-the-api-that-7-0-left-out",
+    "title": "TypeScript 7.1 Ships With the API That 7.0 Left Out",
+    "tldr": "TypeScript 7.1 has shipped as a stable release, adding the API omitted in version 7.0. It also includes framework file code checking and performance improvements.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Adds the API that was excluded from the TypeScript 7.0 release.</li><li>Checks embedded code contained inside framework files.</li><li>Reports faster and leaner performance benchmarks compared to version 7.0.</li><li>Introduced no major features between the release candidate and the final release.</li></ul><h3>Why it matters</h3><p>Developers working with modern framework files gain embedded code validation alongside improved compiler speed and lower resource usage.</p>",
+    "tags": [
+      "typescript",
+      "javascript",
+      "tools",
+      "compilers"
+    ],
+    "sources": [
+      {
+        "sourceId": "b5b21e937170",
+        "siteName": "Visual Studio Magazine",
+        "url": "https://visualstudiomagazine.com/articles/2026/12/23/typescript-7-1-ships-with-the-api-that-7-0-left-out.aspx",
+        "title": "TypeScript 7.1 Ships With the API That 7.0 Left Out",
+        "publishedAt": "2026-12-23T21:46:00.000Z"
+      }
+    ],
+    "relevance": 8,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-24T10:00:30.515Z",
+    "updatedAt": "2026-12-24T10:00:30.515Z",
+    "publishedAt": "2026-12-23T21:46:00.000Z",
+    "runId": "c01d9ca7-7a0d-4891-b027-c831b641159b"
   },
   {
     "id": "e946479b-90ee-4349-91ea-c1abb460b353",
@@ -12452,69 +12468,6 @@
     "createdAt": "2026-10-24T17:34:52.694Z",
     "updatedAt": "2026-10-27T08:50:24.755Z",
     "publishedAt": "2026-09-01T14:00:06.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "0431b981-a185-4f1b-8fc6-ad8aaca4899f",
-    "slug": "using-multiline-parameters-for-aspire-and-asp-net-core-with-user-secrets-and-azu",
-    "title": "Using multiline Parameters for Aspire and ASP.NET Core with user secrets and Azure default deployments",
-    "tldr": "A workaround using Base64 encoding enables multi-line configuration parameters, such as PEM certificate files, to work properly in .NET Aspire across deployments and user secrets.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Multi-line configurations like PEM files fail by default in .NET Aspire.</li><li>A Base64 encoding layer can be implemented between Aspire parameters and the app.</li><li>A ConfigConverter helper class decodes the parameter inside ASP.NET Core applications.</li><li>Aspire host projects pass the encoded values via environment methods.</li></ul><h3>Why it matters</h3><p>Provides a reliable method to manage multi-line security secrets and certificates in .NET Aspire applications without manual server configuration.</p>",
-    "tags": [
-      "aspire",
-      "aspnetcore",
-      "azure",
-      "configuration",
-      ".net aspire",
-      "asp.net core",
-      "security"
-    ],
-    "sources": [
-      {
-        "sourceId": "6752279e1d66",
-        "siteName": "Damien Bowden",
-        "url": "https://damienbod.com/2026/09/01/using-multiline-parameters-for-aspire-and-asp-net-core-with-user-secrets-and-azure-default-deployments/",
-        "title": "Using multiline Parameters for Aspire and ASP.NET Core with user secrets and Azure default deployments",
-        "publishedAt": "2026-09-01T06:02:53.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-09-01T06:02:53.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "5f07a213-5391-4db5-8f2d-e6a3352039d8",
-    "slug": "back-to-basics-javascript-and-timezones",
-    "title": "Back to Basics: JavaScript and Timezones",
-    "tldr": "A guide reviews JavaScript date management, explaining how native Date objects internally store dates as UTC instants while defaulting to local timezones for display.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Dates are fundamentally stored as UTC values representing instants in time.</li><li>Standard display methods (like toString) automatically adjust output to the local timezone or daylight saving time.</li><li>JavaScript utilizes official IANA Time Zones (e.g., America/Los_Angeles) rather than short abbreviations.</li><li>Intl.DateTimeFormat allows explicit control over custom locales and specific target timezones.</li></ul><h3>Why it matters</h3><p>Properly managing UTC versus local time prevents timezone bugs and display inconsistencies when passing data between servers and browsers.</p>",
-    "tags": [
-      "javascript",
-      "dates",
-      "web",
-      "timezones"
-    ],
-    "sources": [
-      {
-        "sourceId": "d1237fd7e6fe",
-        "siteName": "Rick Strahl's Web Log",
-        "url": "https://weblog.west-wind.com/posts/2026/Sep/01/JavaScript-and-Timezones",
-        "title": "Back to Basics: JavaScript and Timezones",
-        "publishedAt": "2026-09-01T00:00:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-09-01T00:00:00.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
