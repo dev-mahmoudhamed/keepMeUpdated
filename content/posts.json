@@ -665,6 +665,38 @@
     "runId": "55edaa52-a3fe-4eee-b680-caf39998d975"
   },
   {
+    "id": "4d7064ca-36ab-4946-815c-12c36515923e",
+    "slug": "is-the-cheaper-model-really-more-cost-efficient-claude-haiku-5-5-vs-sonnet-5-5",
+    "title": "Is the Cheaper Model Really More Cost-Efficient? Claude Haiku 5.5 vs Sonnet 5.5",
+    "tldr": "A benchmark evaluating Claude Sonnet 5.5 and Haiku 5.5 in Claude Code on an Angular 22 frontend found Haiku was 1.8x cheaper but 2 to 3 times slower. Both models achieved similar pass rates against 69 end-to-end tests, though Haiku triggered auto-compaction frequently and made four times as many tool calls.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Tested across 30 identical runs (15 each) using Claude Code 2.1.278 against 69 Playwright acceptance tests on an Angular 22 app.</li><li>Haiku averaged $0.56 per run versus $1.00 for Sonnet, but averaged 15.5 minutes compared to Sonnet's 5.2 minutes.</li><li>Haiku generated roughly 4x more tool calls and triggered context auto-compaction in 12 of 15 runs, compared to zero runs for Sonnet.</li><li>Both models produced roughly 1,600 lines of code per run without noticeable bloat, but Haiku exhibited a lower worst-case test pass rate (10 of 69 versus 12 of 15 passing all for Sonnet).</li></ul><h3>Why it matters</h3><p>Token pricing alone does not dictate total agentic engineering cost or efficiency. For large interactive tasks, slower execution and extra tool-call overhead from smaller models may offset token savings through higher latency and context compaction.</p>",
+    "tags": [
+      "ai",
+      "benchmarks",
+      "claude",
+      "tooling",
+      "anthropic",
+      "angular"
+    ],
+    "sources": [
+      {
+        "sourceId": "17470cea5951",
+        "siteName": "Angular in Depth",
+        "url": "https://angularindepth.com/article/is-the-cheaper-model-really-more-cost-efficient-claude-haiku-5-5-vs-so/",
+        "title": "Is the Cheaper Model Really More Cost-Efficient? Claude Haiku 5.5 vs Sonnet 5.5",
+        "publishedAt": "2026-12-18T00:00:00.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-31T10:28:42.205Z",
+    "updatedAt": "2026-12-31T10:28:42.205Z",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "runId": "e59e5bca-1bcb-4931-ae90-ef0d827e4974"
+  },
+  {
     "id": "994f2f02-1fae-4953-aacf-843bf83ab520",
     "slug": "when-your-next-development-project-can-t-wait",
     "title": "When your next development project can’t wait",
@@ -1266,6 +1298,37 @@
     "runId": "bfa62b96-caf3-48cd-863a-9aa8ade702a2"
   },
   {
+    "id": "c366aea2-52ef-4ecd-b1d7-17932c19402f",
+    "slug": "the-risk-of-inherited-trust-how-ai-integrations-bypass-existing-application-secu",
+    "title": "The Risk of Inherited Trust: How AI Integrations Bypass Existing Application Security Assumptions",
+    "tldr": "Integrating AI agents with shared service identities can bypass traditional frontend controls like route guards and interceptors, introducing risks of inherited trust. Applications require dedicated backend authorization checks that evaluate the initiating user's context rather than trusting the AI service credential.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Frontend mechanisms such as Angular route guards and HTTP interceptors do not act as security boundaries for AI agent operations.</li><li>Agents that interact via tool-calling APIs under unified service identities can retrieve data or invoke endpoints outside a human user's intended permissions.</li><li>Backend systems must distinguish authentication from authorization and evaluate the end-user's actual permissions instead of relying solely on the agent's service identity.</li></ul><h3>Why it matters</h3><p>As teams connect RAG pipelines and autonomous agents to existing enterprise APIs, relying on client-side routing and generic backend service tokens creates unauthorized data exposure paths that bypass standard security assumptions.</p>",
+    "tags": [
+      "security",
+      "ai",
+      "architecture",
+      "ai agents",
+      "angular"
+    ],
+    "sources": [
+      {
+        "sourceId": "17470cea5951",
+        "siteName": "Angular in Depth",
+        "url": "https://angularindepth.com/article/the-risk-of-inherited-trust-how-ai-integrations-bypass-existing-applic/",
+        "title": "The Risk of Inherited Trust: How AI Integrations Bypass Existing Application Security Assumptions",
+        "publishedAt": "2026-12-17T00:00:00.000Z"
+      }
+    ],
+    "relevance": 7,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-31T10:28:42.205Z",
+    "updatedAt": "2026-12-31T10:28:42.205Z",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "runId": "e59e5bca-1bcb-4931-ae90-ef0d827e4974"
+  },
+  {
     "id": "f0d4a3d6-0970-4f2c-b6d7-987345e346c8",
     "slug": "angular-cli-22-2-4-released",
     "title": "Angular CLI 22 updates",
@@ -1580,14 +1643,15 @@
     "id": "a4f41aae-79e5-43f2-829b-515e03977538",
     "slug": "small-things-ai-can-improve-inside-your-angular-app",
     "title": "Small Things AI Can Improve Inside Your Angular App",
-    "tldr": "A guide demonstrates integrating AI models into Angular applications for subtle UX features without requiring conversational chat widgets. It covers using a Node.js proxy and Angular Signals for tasks like automated image alt-text generation and natural language filtering.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Architects a client interface (AiProvider) backed by a thin Node.js proxy to protect API tokens when connecting to models like Gemini.</li><li>Uses an attribute directive to generate missing accessibility alt text automatically for images.</li><li>Converts natural language input into structured filter forms using Angular Signals and resources.</li><li>Applies AI models to perform intelligent form validation based on input quality rather than basic syntax checks.</li></ul><h3>Why it matters</h3><p>Demonstrates practical approaches for incorporating LLMs into frontend applications as invisible UX enhancements rather than intrusive chatbots, utilizing modern Angular state primitives like Signals.</p>",
+    "tldr": "Angular applications can incorporate focused AI capabilities directly into components instead of relying on generic chat widgets. Implementations rely on thin backend proxies for API security alongside Angular primitives like attribute directives and Signals.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>An abstract AiProvider service interface enables switching between cloud APIs, local setups, or browser-based AI runtimes.</li><li>A lightweight Node.js proxy keeps model API keys off the client application.</li><li>AI can be packaged into custom attribute directives to automatically populate missing image alt-text for accessibility.</li><li>Angular Signals can convert natural-language user queries into strictly typed filter parameters for data tables.</li></ul><h3>Why it matters</h3><p>Embedding AI transparently into standard UI primitives enhances user experience and accessibility without forcing users into disruptive conversational or chatbot workflows.</p>",
     "tags": [
       "angular",
       "ai",
       "frontend",
       "typescript",
-      "accessibility"
+      "accessibility",
+      "signals"
     ],
     "sources": [
       {
@@ -1596,6 +1660,13 @@
         "url": "https://www.angularspace.com/small-things-ai-can-improve-inside-your-angular-app/",
         "title": "Small Things AI Can Improve Inside Your Angular App",
         "publishedAt": "2026-12-15T13:45:01.000Z"
+      },
+      {
+        "sourceId": "17470cea5951",
+        "siteName": "Angular in Depth",
+        "url": "https://angularindepth.com/article/small-things-ai-can-improve-inside-your-angular-app/",
+        "title": "Small Things AI Can Improve Inside Your Angular App",
+        "publishedAt": "2026-12-15T00:00:00.000Z"
       }
     ],
     "relevance": 4,
@@ -1603,7 +1674,7 @@
     "origin": "auto",
     "aiPending": false,
     "createdAt": "2026-12-15T22:52:15.491Z",
-    "updatedAt": "2026-12-15T22:52:15.491Z",
+    "updatedAt": "2026-12-31T10:28:42.205Z",
     "publishedAt": "2026-12-15T13:45:01.000Z",
     "runId": "be78b661-8096-4d85-9cce-b357cf957edb"
   },
@@ -1774,13 +1845,16 @@
     "id": "4df6942b-79b8-4adf-bc16-78f204d3fb13",
     "slug": "wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-m",
     "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
-    "tldr": "The Angular team recapped key year-end developments around Angular 22. Focus areas include highlights of version 22, resource snapshots, and signal-first architecture.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Covers year-end milestones and highlights for the Angular 22 release.</li><li>Discusses resource snapshots.</li><li>Emphasizes signal-first development patterns.</li></ul><h3>Why it matters</h3><p>Tracks the broader architectural focus of the Angular team as the framework shifts deeper into reactive and signal-driven patterns.</p>",
+    "tldr": "Angular's year-end community review highlights new capabilities in Angular 22, including default OnPush and stable Signal Forms. Additional ecosystem guides demonstrate managing reactive states via ResourceSnapshot and integrating AI templates via Dependency Injection.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Angular 22 stabilizes Signal Forms and sets the OnPush change detection strategy as the default.</li><li>ResourceSnapshot and resourceFromSnapshots() offer fine-grained UI controls over loading and error states while preserving background data during fetches.</li><li>Functional route guards are featured as modern alternatives for route protection and navigation control.</li><li>Community guides detail using Angular's Dependency Injection to manage Firebase Server Prompt Templates for structured AI integration.</li></ul><h3>Why it matters</h3><p>The continuous evolution of Angular toward pull-based reactivity and signal-centric primitives simplifies asynchronous state management and stabilizes newer form architectures across production applications.</p>",
     "tags": [
       "angular",
       "javascript",
       "frontend",
-      "signals"
+      "signals",
+      "angular 22",
+      "reactivity",
+      "web development"
     ],
     "sources": [
       {
@@ -1789,6 +1863,13 @@
         "url": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
         "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
         "publishedAt": "2026-12-11T15:01:06.000Z"
+      },
+      {
+        "sourceId": "17470cea5951",
+        "siteName": "Angular in Depth",
+        "url": "https://angularindepth.com/article/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-sign/",
+        "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
+        "publishedAt": "2026-12-11T00:00:00.000Z"
       }
     ],
     "relevance": 6,
@@ -1796,7 +1877,7 @@
     "origin": "auto",
     "aiPending": false,
     "createdAt": "2026-12-11T19:15:38.716Z",
-    "updatedAt": "2026-12-11T19:15:38.716Z",
+    "updatedAt": "2026-12-31T10:28:42.205Z",
     "publishedAt": "2026-12-11T15:01:06.000Z",
     "runId": "fd094655-134f-4943-8aaf-ab656f5210c9"
   },
@@ -1926,6 +2007,39 @@
     "runId": "8e75bdf6-a270-4732-b8d0-edadfac01163"
   },
   {
+    "id": "6541c9b4-8ee7-43b7-a6c8-6bf418a37010",
+    "slug": "from-dom-scraping-to-contracts-webmcp-in-angular-part-2",
+    "title": "From DOM Scraping to Contracts: WebMCP in Angular (Part 2)",
+    "tldr": "Angular 22 introduces experimental APIs to expose page capabilities directly to AI agents via the WebMCP draft standard. The APIs tie agent tool lifecycles and DI contexts directly to Angular's injection hierarchy instead of relying on DOM scraping.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Support is provided through provideExperimentalWebMcpTools, declareExperimentalWebMcpTool, and provideExperimentalWebMcpForms.</li><li>WebMCP tools map their lifecycle to their host injector, allowing tools to resolve dependencies via standard Angular inject() contexts.</li><li>Browsers require document.modelContext or the @w3c/webmcp-polyfill before application bootstrap for tool registration to execute.</li><li>Multiple tool definitions cannot be mixed in a single array under provideExperimentalWebMcpTools due to shared input schema typing constraints; distinct registrations are required per tool.</li></ul><h3>Why it matters</h3><p>WebMCP shifts web AI interactions from brittle screen and DOM scraping to structured, typed tool calling, granting agents programmatic and scope-aware access to frontend application functions.</p>",
+    "tags": [
+      "angular",
+      "mcp",
+      "ai",
+      "angular 22",
+      "webmcp",
+      "ai agents",
+      "api"
+    ],
+    "sources": [
+      {
+        "sourceId": "17470cea5951",
+        "siteName": "Angular in Depth",
+        "url": "https://angularindepth.com/article/from-dom-scraping-to-contracts-webmcp-in-angular-part-2/",
+        "title": "From DOM Scraping to Contracts: WebMCP in Angular (Part 2)",
+        "publishedAt": "2026-12-09T00:00:00.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-31T10:28:42.205Z",
+    "updatedAt": "2026-12-31T10:28:42.205Z",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "runId": "e59e5bca-1bcb-4931-ae90-ef0d827e4974"
+  },
+  {
     "id": "f018e524-b4e2-4921-8d83-eda97eebe8d9",
     "slug": "net-10-updates",
     "title": ".NET 10 updates",
@@ -2039,14 +2153,17 @@
     "id": "b791bddd-bed5-4651-8ab5-0f3fc5096e19",
     "slug": "full-stack-agentic-ui-angular-ag-ui-and-google-adk",
     "title": "Full-Stack Agentic UI: Angular, AG-UI, and Google ADK",
-    "tldr": "The AG-UI protocol was created by CopilotKit to standardize event streaming between frontends and differing AI agent frameworks. It prevents tight coupling between client applications and backend libraries like Google ADK or LangGraph.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Backend agent frameworks format responses differently, such as ADK's content.parts or LangGraph's node graphs, leading to frontend integration friction.</li><li>AG-UI establishes a standardized JSON schema and event stream protocol designed specifically for end-user frontend interfaces.</li><li>In protocol division, MCP connects agents to tools, A2A connects agents to agents, and AG-UI connects agents to human users.</li><li>The architecture is implemented in a reference weather application using Angular, CopilotKit, and a Google ADK TypeScript backend.</li></ul><h3>Why it matters</h3><p>Standardizing frontend-to-agent communication prevents client applications from locking into a specific backend agent framework and simplifies dynamic generative UI development.</p>",
+    "tldr": "Different agent frameworks stream conflicting event and data structures to the client, creating maintenance overhead and tight coupling. The AG-UI protocol establishes a standardized bridge between frontend applications and varied backend AI runtimes.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Major agent frameworks use disparate streaming schemas: Google ADK uses Gemini-style content parts, LangGraph uses graph nodes, and OpenAI Agents SDK uses another format.</li><li>Attempting to support multiple agent backends natively forces frontends to write and maintain complex parser logic.</li><li>The AG-UI protocol standardizes event streaming to decouple client UIs from the underlying backend agent framework.</li></ul><h3>Why it matters</h3><p>Standardizing frontend-to-agent communication prevents client applications from locking into specific agent SDKs, easing UI development for agentic and generative interfaces.</p>",
     "tags": [
       "angular",
       "ag-ui",
       "ai agents",
       "google adk",
-      "copilotkit"
+      "copilotkit",
+      "frontend",
+      "architecture",
+      "protocols"
     ],
     "sources": [
       {
@@ -2055,6 +2172,13 @@
         "url": "https://www.angularspace.com/full-stack-agentic-ui-angular-ag-ui-and-google-adk/",
         "title": "Full-Stack Agentic UI: Angular, AG-UI, and Google ADK",
         "publishedAt": "2026-12-08T12:53:33.000Z"
+      },
+      {
+        "sourceId": "17470cea5951",
+        "siteName": "Angular in Depth",
+        "url": "https://angularindepth.com/article/full-stack-agentic-ui-angular-ag-ui-and-google-adk/",
+        "title": "Full-Stack Agentic UI: Angular, AG-UI, and Google ADK",
+        "publishedAt": "2026-12-08T00:00:00.000Z"
       }
     ],
     "relevance": 5,
@@ -2062,7 +2186,7 @@
     "origin": "auto",
     "aiPending": false,
     "createdAt": "2026-12-08T14:08:43.236Z",
-    "updatedAt": "2026-12-09T16:17:00.458Z",
+    "updatedAt": "2026-12-31T10:28:42.205Z",
     "publishedAt": "2026-12-08T12:53:33.000Z",
     "runId": "b6ff8d89-cb5b-490d-affb-0347834edcf0"
   },
@@ -2288,6 +2412,39 @@
     "updatedAt": "2026-12-05T11:42:51.862Z",
     "publishedAt": "2026-12-04T18:05:00.000Z",
     "runId": "fd12389a-159a-4f51-ac74-9f84d5fd95c6"
+  },
+  {
+    "id": "ce80cb2c-3150-4df9-828d-114a8d8b7542",
+    "slug": "case-study-building-a-crm-with-ai-agents-at-every-stage",
+    "title": "Case Study: Building a CRM with AI Agents at Every Stage",
+    "tldr": "A case study on developing an enterprise CRM using AI agents demonstrated efficiency gains across ticket creation, specification auditing, and continuous QA. The core bottleneck shifted from writing code to obtaining client decisions and clarifying requirements.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Autonomous agents generated Jira tickets from transcripts, audited specifications for conflicting requirements, and produced code and mockups.</li><li>An automated QA agent performed continuous testing across existing modules without requiring a dedicated QA engineer.</li><li>Human oversight remained essential: agents proposed solutions and flagged conflicts, but project managers and developers held final approval and merge authority.</li><li>Teams minimized downtime by having developers make interim decisions that agents could revise rapidly if client requirements differed.</li></ul><h3>Why it matters</h3><p>Deploying AI agents accelerates pure implementation to the point that organizational workflows, specification clarity, and human decision-making latencies become the primary operational constraints.</p>",
+    "tags": [
+      "ai",
+      "case-study",
+      "ai agents",
+      "software engineering",
+      "qa",
+      "project management",
+      "case study"
+    ],
+    "sources": [
+      {
+        "sourceId": "17470cea5951",
+        "siteName": "Angular in Depth",
+        "url": "https://angularindepth.com/article/case-study-building-a-crm-with-ai-agents-at-every-stage/",
+        "title": "Case Study: Building a CRM with AI Agents at Every Stage",
+        "publishedAt": "2026-12-04T00:00:00.000Z"
+      }
+    ],
+    "relevance": 4,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-31T10:28:42.205Z",
+    "updatedAt": "2026-12-31T10:28:42.205Z",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "runId": "e59e5bca-1bcb-4931-ae90-ef0d827e4974"
   },
   {
     "id": "a6223791-6b40-434a-ae38-de4915b2314c",
@@ -2970,6 +3127,39 @@
     "updatedAt": "2026-11-25T12:28:15.938Z",
     "publishedAt": "2026-11-24T08:00:51.000Z",
     "runId": "575ae6be-78f0-4f1a-996a-3284b5aaf9f8"
+  },
+  {
+    "id": "19516eb9-0207-478c-ae4b-6f96549b3a86",
+    "slug": "best-practices-for-implementing-and-scaling-ai-in-your-team",
+    "title": "Best practices for implementing and scaling AI in your team",
+    "tldr": "Successfully scaling AI within development teams requires standardizing tools, sharing context within codebases, and adopting Spec-Driven Development. Establishing baseline practices helps reduce context loss, duplicate code, and inconsistent outputs.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Teams should establish an AI maturity baseline and appoint dedicated AI champions to drive internal adoption.</li><li>Standardizing toolsets, shared repository context files, review schemas, and prompts prevents repetitive context provisioning.</li><li>Spec-Driven Development keeps project specifications inside the agent synced with sources like Jira, Slack, and meeting notes.</li><li>Deterministic linters and tests should precede LLM code reviews, alongside tracking code duplication in CI to limit agent-generated sprawl.</li></ul><h3>Why it matters</h3><p>Ungoverned AI adoption often causes context fragmentation and code maintainability issues. Establishing standardized repos, shared contexts, and automated quality gates ensures code quality as usage expands.</p>",
+    "tags": [
+      "ai",
+      "practices",
+      "management",
+      "software engineering",
+      "devops",
+      "best practices",
+      "spec-driven development"
+    ],
+    "sources": [
+      {
+        "sourceId": "17470cea5951",
+        "siteName": "Angular in Depth",
+        "url": "https://angularindepth.com/article/best-practices-for-implementing-and-scaling-ai-in-your-team/",
+        "title": "Best practices for implementing and scaling AI in your team",
+        "publishedAt": "2026-11-24T00:00:00.000Z"
+      }
+    ],
+    "relevance": 4,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-31T10:28:42.205Z",
+    "updatedAt": "2026-12-31T10:28:42.205Z",
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "runId": "e59e5bca-1bcb-4931-ae90-ef0d827e4974"
   },
   {
     "id": "a975c34a-2bad-4469-a457-5989e7783cbd",
@@ -11471,6 +11661,37 @@
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   },
   {
+    "id": "0d9d8e75-a730-449a-9cb8-be6bde9e554d",
+    "slug": "today-i-will-improve-test-coverage",
+    "title": "Today I will… improve test coverage",
+    "tldr": "Developers can improve application unit test coverage by pairing Visual Studio's Code Coverage analyzer with GitHub Copilot's Test Agent. The workflow identifies coverage gaps and automates test suite generation at both class and solution levels.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Visual Studio's Analyze Code Coverage tool provides an initial baseline to identify missing test projects and unverified classes.</li><li>The GitHub Copilot Test Agent can generate standalone test projects, dependencies, mocks, and test cases targeting specific classes.</li><li>Using the #solution context allows the Test Agent to evaluate the entire solution, automatically skipping untestable artifacts like enum files.</li><li>In the highlighted demonstration, solution-wide test coverage increased from 37% to 81%.</li></ul><h3>Why it matters</h3><p>Combining automated coverage diagnostics with agentic test generation eliminates the manual overhead of stubbing test fixtures, making high test coverage practical across legacy or untested codebases.</p>",
+    "tags": [
+      "testing",
+      "visual studio",
+      "dotnet",
+      "github copilot",
+      "code quality"
+    ],
+    "sources": [
+      {
+        "sourceId": "73520d89a9de",
+        "siteName": "Visual Studio Blog",
+        "url": "https://devblogs.microsoft.com/visualstudio/today-i-will-improve-test-coverage/",
+        "title": "Today I will… improve test coverage",
+        "publishedAt": "2026-09-15T16:00:21.000Z"
+      }
+    ],
+    "relevance": 4,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2026-12-31T10:28:42.205Z",
+    "updatedAt": "2026-12-31T10:28:42.205Z",
+    "publishedAt": "2026-09-15T16:00:21.000Z",
+    "runId": "e59e5bca-1bcb-4931-ae90-ef0d827e4974"
+  },
+  {
     "id": "e138d8b2-0c13-4982-80ec-491ce3ed367e",
     "slug": "experimental-support-for-device-bound-session-credentials-dbsc-in-asp-net-core-e",
     "title": "Experimental support for Device Bound Session Credentials (DBSC) in ASP.NET Core: Exploring the .NET 11 preview - Part 8",
@@ -12316,158 +12537,5 @@
     "updatedAt": "2026-12-11T19:15:38.716Z",
     "publishedAt": "2026-09-02T14:00:12.000Z",
     "runId": "8e75bdf6-a270-4732-b8d0-edadfac01163"
-  },
-  {
-    "id": "2e14c46a-5bd3-415a-b677-c6d8b6b3abf6",
-    "slug": "getting-started-with-rag-in-asp-net-core",
-    "title": "Getting started with RAG in ASP.NET Core",
-    "tldr": "A beginner-friendly guide demonstrates how to build a basic Retrieval-Augmented Generation (RAG) pipeline in an ASP.NET Core Web API using keyword matching instead of vector embeddings.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Implements a three-step RAG flow: retrieve, augment, and generate.</li><li>Uses an in-memory document store with keyword scoring to simulate retrieval.</li><li>Avoids complex vector databases and embeddings for initial learning simplicity.</li><li>Demonstrates how to pass retrieved context to an abstracted AI client service.</li></ul><h3>Why it matters</h3><p>Understanding foundational RAG concepts helps .NET developers integrate internal knowledge bases into applications to mitigate AI hallucinations.</p>",
-    "tags": [
-      "aspnetcore",
-      "rag",
-      "ai",
-      "asp.net core",
-      "web api"
-    ],
-    "sources": [
-      {
-        "sourceId": "4ed3c18fe2b2",
-        "siteName": "elmah.io blog",
-        "url": "https://blog.elmah.io/getting-started-with-rag-in-asp-net-core/",
-        "title": "Getting started with RAG in ASP.NET Core",
-        "publishedAt": "2026-09-02T06:44:26.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-09-02T06:44:26.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "889a1733-2f23-43a0-8dd2-66f00e5fa6bc",
-    "slug": "customizing-angular-aria-tabs-quickly-with-google-antigravity-cli",
-    "title": "Customizing Angular Aria Tabs Quickly with Google Antigravity CLI",
-    "tldr": "An experiment tested the resilience of Angular Aria tabs by applying a complex neumorphic visual redesign using the Google Antigravity CLI coding agent. The test examined whether accessibility and keyboard interactions could survive heavy CSS modification.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>The project tested Angular Aria's headless accessible tab patterns under an extreme neumorphic visual restyling.</li><li>Google Antigravity's autonomous /goal command executed the visual overhaul based on an image benchmark.</li><li>The baseline tabs component maintained a 100 Lighthouse accessibility rating prior to the automated visual overhaul.</li></ul><h3>Why it matters</h3><p>Proving that accessible primitive suites like Angular Aria can endure drastic visual redesigns confirms their suitability for heavily custom enterprise design systems.</p>",
-    "tags": [
-      "angular",
-      "a11y",
-      "cli",
-      "tabs",
-      "ui components",
-      "angular aria",
-      "accessibility",
-      "google antigravity",
-      "css"
-    ],
-    "sources": [
-      {
-        "sourceId": "0d2eacde2168",
-        "siteName": "Angular Blog",
-        "url": "https://blog.angular.dev/customizing-angular-aria-tabs-quickly-with-google-antigravity-cli-39ff8e0271a4?source=rss----447683c3d9a3---4",
-        "title": "Customizing Angular Aria Tabs Quickly with Google Antigravity CLI",
-        "publishedAt": "2026-09-02T01:50:59.000Z"
-      },
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/customizing-angular-aria-tabs-quickly-with-google-antigravity-cli/",
-        "title": "Customizing Angular Aria Tabs Quickly with Google Antigravity CLI",
-        "publishedAt": "2026-09-02T00:00:00.000Z"
-      }
-    ],
-    "relevance": 5,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-27T08:50:24.755Z",
-    "publishedAt": "2026-09-02T01:50:59.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "6066a3b5-3a1e-49a9-8ca7-6fdeb5a4716b",
-    "slug": "today-i-will-improve-test-coverage",
-    "title": "Today I will… improve test coverage",
-    "tldr": "Visual Studio updates highlight methods to improve test coverage using GitHub Copilot's Test Agent and streamline GitHub pull request reviews directly inside the IDE.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Code coverage analysis identifies testing gaps across entire solutions.</li><li>GitHub Copilot's Test Agent can automatically generate test classes and cases for missing paths.</li><li>Visual Studio provides a dedicated view for listing, filtering, and reviewing GitHub pull requests.</li><li>Developers can view file diffs, leave inline comments, approve, and merge PRs without leaving the IDE.</li></ul><h3>Why it matters</h3><p>Using native IDE integrations for AI test generation and pull request management keeps developers focused within their primary environment.</p>",
-    "tags": [
-      "visual-studio",
-      "github",
-      "testing",
-      "code-review",
-      "visual studio",
-      "github copilot",
-      "pull requests"
-    ],
-    "sources": [
-      {
-        "sourceId": "73520d89a9de",
-        "siteName": "Visual Studio Blog",
-        "url": "https://devblogs.microsoft.com/visualstudio/today-i-will-improve-test-coverage/",
-        "title": "Today I will… improve test coverage",
-        "publishedAt": "2026-09-15T16:00:21.000Z"
-      },
-      {
-        "sourceId": "73520d89a9de",
-        "siteName": "Visual Studio Blog",
-        "url": "https://devblogs.microsoft.com/visualstudio/today-i-will-review-github-prs/",
-        "title": "Today I will… review GitHub PRs",
-        "publishedAt": "2026-09-01T16:00:27.000Z"
-      }
-    ],
-    "relevance": 5,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-09-01T16:00:27.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "510ec857-097a-4b9f-9c72-ca993b1c9b38",
-    "slug": "want-to-speak-at-a-conferences-here-s-what-i-ve-learned",
-    "title": "Want to Speak at a Conferences? Here’s What I’ve Learned",
-    "tldr": "An experienced conference speaker outlines practical recommendations for developers entering technical speaking, advising candidates to draw from daily problem-solving rather than searching for revolutionary topics.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Standard day-to-day software development solutions and hard-earned troubleshooting experiences often hold significant value for other developers.</li><li>Preparing a submission for a Call for Papers (CFP) requires framing the talk abstract around clear value for attendees rather than pure innovation.</li><li>Speaking anxiety is standard across all career stages and is typically managed through familiarity with the chosen topic.</li></ul><h3>Why it matters</h3><p>Developers often hesitate to present because they assume common operational knowledge is universal; sharing concrete, production-tested solutions fills critical knowledge gaps for peers.</p>",
-    "tags": [
-      "career",
-      "public-speaking",
-      "conference",
-      "speaking",
-      "public speaking",
-      "angular",
-      "conferences"
-    ],
-    "sources": [
-      {
-        "sourceId": "cc5b5afd9ba7",
-        "siteName": "Angular Space",
-        "url": "https://www.angularspace.com/want-to-speak-at-a-conferences-heres-what-ive-learned/",
-        "title": "Want to Speak at a Conferences? Here’s What I’ve Learned",
-        "publishedAt": "2026-09-01T14:00:06.000Z"
-      },
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/want-to-speak-at-a-conferences-heres-what-ive-learned/",
-        "title": "Want to Speak at a Conferences? Here’s What I’ve Learned",
-        "publishedAt": "2026-09-01T00:00:00.000Z"
-      }
-    ],
-    "relevance": 2,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-27T08:50:24.755Z",
-    "publishedAt": "2026-09-01T14:00:06.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
   }
 ]
