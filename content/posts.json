@@ -1,5 +1,38 @@
 [
   {
+    "id": "3cae807b-eba5-4c19-a352-f142407d1174",
+    "slug": "how-would-you-send-100-million-happy-new-year-messages-at-midnight",
+    "title": "How Would You Send 100 Million Happy New Year Messages at Midnight?",
+    "tldr": "A system design approach for delivering 100 million scheduled midnight messages pre-writes records directly into recipients' inboxes with scheduled delivery timestamps. By querying read replicas that filter out unreached delivery times, systems avoid massive database write spikes at midnight.",
+    "bodyHtml": "<h3>Key points</h3><ul><li>Messages are written to a PostgreSQL primary as they are scheduled during the day (~1,200 writes/second), resulting in zero inbox writes at midnight.</li><li>PostgreSQL read replicas query by delivery timestamp, making scheduled messages visible at midnight without requiring table updates.</li><li>A single PostgreSQL primary paired with four or five read replicas can handle 1,200 writes per second and 50,000 reads per second without sharding.</li><li>Notification queues are partitioned across 100 partitions using consistent hashing by recipient ID to prevent lock contention.</li></ul><h3>Why it matters</h3><p>Synchronized events like New Year's greetings create severe traffic spikes that can degrade database performance. Decoupling data storage from push notification delivery prevents database write bottlenecks during concentrated peak loads.</p>",
+    "tags": [
+      "system-design",
+      "architecture",
+      "distributed-systems",
+      "system design",
+      "postgresql",
+      "distributed systems",
+      "databases"
+    ],
+    "sources": [
+      {
+        "sourceId": "3958049ea454",
+        "siteName": "Milan Jovanović",
+        "url": "https://milanjovanovic.tech/blog/system-design-scheduled-messages-at-midnight",
+        "title": "How Would You Send 100 Million Happy New Year Messages at Midnight?",
+        "publishedAt": "2027-01-02T00:00:00.000Z"
+      }
+    ],
+    "relevance": 6,
+    "status": "published",
+    "origin": "auto",
+    "aiPending": false,
+    "createdAt": "2027-01-02T10:05:57.902Z",
+    "updatedAt": "2027-01-02T10:05:57.902Z",
+    "publishedAt": "2027-01-02T00:00:00.000Z",
+    "runId": "ceea07b2-5262-4663-bd02-df38139cb319"
+  },
+  {
     "id": "963a84b1-dcef-4d28-bd49-8385fc4a6e1d",
     "slug": "angular-components-22-updates",
     "title": "Angular components 22 updates",
@@ -12301,138 +12334,5 @@
     "updatedAt": "2026-10-24T17:34:52.694Z",
     "publishedAt": "2026-09-05T00:00:00.000Z",
     "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "8b818a9d-78d0-4e56-b785-d600b2283408",
-    "slug": "agentic-engineering-summer-2026-updates",
-    "title": "Agentic Engineering: Summer 2026 updates",
-    "tldr": "An end-of-summer update for agentic Angular development details shifting preferences in the model, harness, and app layers. The new model trio features Fable 5, GPT-5.6 Sol, and GLM-5.3 Flash.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Fable 5 is recommended as the primary orchestrator for frontend and Angular development.</li><li>GPT-5.6 Sol is utilized as a cost-effective sub-agent.</li><li>T3 Code has emerged as the preferred open-source application, alongside Codex for computer use.</li><li>Quarterly updates highlight how quickly AI models and recommendations evolve in production.</li></ul><h3>Why it matters</h3><p>Rapid changes in LLM releases require developers to continuously re-evaluate their AI tooling stacks to maintain efficient workflows.</p>",
-    "tags": [
-      "angular",
-      "architecture",
-      "ai",
-      "llm",
-      "agentic engineering"
-    ],
-    "sources": [
-      {
-        "sourceId": "6b4f9823bf00",
-        "siteName": "Angular Architects",
-        "url": "https://www.angulararchitects.io/en/blog/ae-skills-for-angular/",
-        "title": "Agentic Engineering: Skills for Angular Development",
-        "publishedAt": "2026-09-04T08:16:59.000Z"
-      },
-      {
-        "sourceId": "6b4f9823bf00",
-        "siteName": "Angular Architects",
-        "url": "https://www.angulararchitects.io/en/blog/ae-summer-2026-update-for-angular/",
-        "title": "Agentic Engineering: Summer 2026 Update",
-        "publishedAt": "2026-08-29T12:22:56.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-09-04T08:16:59.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "4d056660-0bfa-44ee-889e-39627afa2811",
-    "slug": "agentic-engineering-skills-for-angular-development",
-    "title": "Agentic Engineering: Skills for Angular Development",
-    "tldr": "Agentic engineering utilizes modular, versioned 'skills'—self-contained Markdown instructions that activate only when triggered—to encode developer workflows without cluttering LLM context windows.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Skills exist as modular Markdown directories that stay dormant until specifically triggered, saving LLM context space compared to broad instruction files.</li><li>Reusable skills encode team conventions, check sequences, and execution steps that survive across new base model generations.</li><li>The ng-agentic-skills repository maintains an open catalog of 27 development skills across a structured Git commit history.</li></ul><h3>Why it matters</h3><p>Frontier models understand general framework syntax but lack team-specific procedural habits. Skill modules allow teams to systematically standardize automated agent behavior across tasks.</p>",
-    "tags": [
-      "angular",
-      "community",
-      "ai",
-      "agentic engineering",
-      "llm",
-      "tooling"
-    ],
-    "sources": [
-      {
-        "sourceId": "17470cea5951",
-        "siteName": "Angular in Depth",
-        "url": "https://angularindepth.com/article/agentic-engineering-skills-for-angular-development/",
-        "title": "Agentic Engineering: Skills for Angular Development",
-        "publishedAt": "2026-09-04T00:00:00.000Z"
-      }
-    ],
-    "relevance": 5,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-26T08:44:24.936Z",
-    "updatedAt": "2026-10-27T08:50:24.755Z",
-    "publishedAt": "2026-09-04T00:00:00.000Z",
-    "runId": "70dc8a98-8b0e-4a27-9dda-5a0b2560802b"
-  },
-  {
-    "id": "84409107-6d8e-4edf-9523-89da9a65739e",
-    "slug": "uno-platform-studio-3-1-adds-ui-previews-xaml-snippets-and-more-ai-context",
-    "title": "Uno Platform Studio 3.1 Adds UI Previews, XAML Snippets and More AI Context",
-    "tldr": "Uno Platform Studio 3.1 introduces isolated UI previews, reusable XAML snippets, targeted AI prompting, and a new default design system.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Adds isolated UI previews for better component testing.</li><li>Includes reusable XAML snippets to accelerate layout creation.</li><li>Improves targeted AI prompting for browser-based agentic workflows.</li><li>Introduces a new default design system.</li></ul><h3>Why it matters</h3><p>These updates enhance browser-based and agentic .NET development workflows with better UI previewing and snippet reuse.</p>",
-    "tags": [
-      "uno platform",
-      "dotnet",
-      "ui",
-      ".net",
-      "ai"
-    ],
-    "sources": [
-      {
-        "sourceId": "b5b21e937170",
-        "siteName": "Visual Studio Magazine",
-        "url": "https://visualstudiomagazine.com/articles/2026/09/03/uno-platform-studio-3-1-adds-ui-previews-xaml-snippets-and-more-ai-context.aspx",
-        "title": "Uno Platform Studio 3.1 Adds UI Previews, XAML Snippets and More AI Context",
-        "publishedAt": "2026-09-03T18:37:00.000Z"
-      }
-    ],
-    "relevance": 6,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-10-24T17:34:52.694Z",
-    "updatedAt": "2026-10-24T17:34:52.694Z",
-    "publishedAt": "2026-09-03T18:37:00.000Z",
-    "runId": "48e5d915-938e-4251-b85b-2e1c9ca64799"
-  },
-  {
-    "id": "ad5ef737-1dc9-468f-beb5-e2336b3894c4",
-    "slug": "test-what-you-ship-mstest-and-native-aot",
-    "title": "Test what you ship: MSTest and Native AOT",
-    "tldr": "Starting with version 4.4, MSTest allows test projects to compile and run as Native AOT binaries using compile-time source generation. This exposes trimming and reflection issues directly in CI before deployment.",
-    "bodyHtml": "<h3>Key points</h3><ul><li>Source generation inspects test classes, generates invocation delegates, and preserves trim targets before code trimming occurs.</li><li>Native testing uncovers failures in reflection-based APIs, such as default System.Text.Json usage, which pass in standard managed tests.</li><li>Tests retain traditional [TestClass] and [TestMethod] attributes without requiring test code rewrites.</li><li>Teams can enforce test-count parity checks between managed and native test runs to prevent silently skipped tests in CI pipelines.</li></ul><h3>Why it matters</h3><p>Standard managed test runs can hide runtime failures caused by trimming or Native AOT compilation; compiling the tests themselves with Native AOT ensures code executes under identical runtime constraints as production binaries.</p>",
-    "tags": [
-      ".net",
-      "mstest",
-      "testing",
-      "aot",
-      "native aot",
-      "trimming"
-    ],
-    "sources": [
-      {
-        "sourceId": "131ee1c49b6b",
-        "siteName": ".NET Blog",
-        "url": "https://devblogs.microsoft.com/dotnet/mstest-source-generation/",
-        "title": "Test what you ship: MSTest and Native AOT",
-        "publishedAt": "2026-09-03T18:00:00.000Z"
-      }
-    ],
-    "relevance": 7,
-    "status": "published",
-    "origin": "auto",
-    "aiPending": false,
-    "createdAt": "2026-12-05T11:42:51.862Z",
-    "updatedAt": "2026-12-05T11:42:51.862Z",
-    "publishedAt": "2026-09-03T18:00:00.000Z",
-    "runId": "fd12389a-159a-4f51-ac74-9f84d5fd95c6"
   }
 ]
